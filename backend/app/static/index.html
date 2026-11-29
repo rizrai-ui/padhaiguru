@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PadhaiGuru</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<style>
+:root{--bg:#f6f7fc;--ink:#18214d;--mute:#59628a;--card:#fff;--line:#d9def0;--acc:#f4b400;--onacc:#2a2000;--ok:#17744a;--bad:#b3261e}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1330;--ink:#eef0ff;--mute:#a3abd4;--card:#171d42;--line:#2b3365;--acc:#ffc928;--ok:#5fd394;--bad:#ff8a80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans Devanagari","Segoe UI",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:16px 16px 48px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-size:1.35rem;margin:0}
+.set{display:flex;gap:8px}
+select,input,button{font:inherit;color:inherit}
+select,input{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.hero{margin-top:20px;padding:28px 16px 20px;text-align:center;border-radius:18px;background:var(--card);border:1px solid var(--line);background-image:repeating-linear-gradient(transparent 0 33px,var(--line) 33px 34px)}
+.hero p{margin:0 0 18px;font-size:1.1rem;font-weight:600;background:var(--card);display:inline-block;padding:0 8px}
+#mic{width:112px;height:112px;border-radius:50%;border:0;background:var(--acc);color:var(--onacc);cursor:pointer;display:grid;place-items:center;margin:0 auto;position:relative}
+#mic svg{width:48px;height:48px}
+#mic.on::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid var(--acc);animation:ring 1.2s ease-out infinite}
+@keyframes ring{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+@media(prefers-reduced-motion:reduce){#mic.on::after{animation:none}}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+#status{min-height:1.6em;margin:14px 0 0;color:var(--mute)}
+.ask{display:flex;gap:8px;margin-top:12px}.ask input{flex:1;min-width:0}
+.btn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:8px 14px;cursor:pointer}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+#notice{margin-top:12px;font-size:.85rem;color:var(--mute)}
+#answer{margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);border-left:5px solid #d8453b;border-radius:14px;padding:4px 18px 14px;margin-bottom:14px}
+.card h2{font-size:1.25rem;margin:14px 0 4px}.card h3{font-size:.95rem;margin:14px 0 0;color:var(--mute)}.card p{margin:2px 0}
+.vis{margin-top:10px;overflow-x:auto;text-align:center}
+.flow{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px 4px;align-items:center}
+.flow li{border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.flow li+li::before{content:"\2192";margin-right:8px;color:var(--mute)}
+.src{font-size:.8rem;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.speeds{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.speeds button{background:var(--card);border:0;padding:8px 10px;cursor:pointer;border-right:1px solid var(--line)}
+.speeds button:last-child{border:0}.speeds button.sel{background:var(--ink);color:var(--bg)}
+#quiz .ask{align-items:center}
+.mini{width:44px;height:44px;border-radius:50%;border:0;background:var(--acc);color:var(--onacc);cursor:pointer;flex:none}
+.mini.on{outline:3px solid var(--ink)}
+#fb.ok{color:var(--ok)}#fb.bad{color:var(--bad)}#fb{font-weight:600}
+.s{cursor:pointer;border-radius:4px}.s:hover{background:color-mix(in srgb,var(--acc) 30%,transparent)}.s.now{background:color-mix(in srgb,var(--acc) 45%,transparent)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>PadhaiGuru</h1>
+  <div class="set">
+    <select id="lang" aria-label="Language"></select>
+    <select id="cls" aria-label="Class"></select>
+  </div>
+</header>
+
+<section class="hero">
+  <p id="tap"></p>
+  <button id="mic" aria-label="Speak your question"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm6-4a6 6 0 0 1-12 0H4a8 8 0 0 0 7 7.93V22h2v-3.07A8 8 0 0 0 20 11z"/></svg></button>
+  <p id="status" role="status" style="display:block;padding:0"></p>
+  <div class="ask"><input id="q" aria-label="Your question"><button class="btn" id="go"></button></div>
+</section>
+<div id="notice"></div>
+
+<section id="answer" hidden>
+  <div class="bar" id="player" hidden>
+    <button class="btn" id="play"></button>
+    <div class="speeds" id="speeds" aria-label="Speed"></div>
+    <button class="btn alt" id="copy"></button>
+    <button class="btn alt" id="toggle"></button>
+  </div>
+  <div id="cards"></div>
+  <div class="card" id="quiz" hidden>
+    <h3 id="qlabel"></h3><p id="qq"></p>
+    <div class="ask"><button class="mini" id="qmic" aria-label="Answer by voice">&#127908;</button><input id="qa" aria-label="Your answer"><button class="btn" id="check"></button></div>
+    <p id="fb" role="status"></p>
+  </div>
+</section>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const BCP = {en:'en-IN',hi:'hi-IN',ta:'ta-IN',te:'te-IN',bn:'bn-IN',mr:'mr-IN',gu:'gu-IN',kn:'kn-IN',ml:'ml-IN',pa:'pa-IN'};
+const TXT = {
+  en:{hint:'Tip: tap any sentence to hear it from there.',tap:'Tap the mic and ask your doubt',listening:'Listening… tap again to stop',thinking:'Thinking…',ask:'Ask',ph:'Or type your question here',
+      unclear:"I couldn't hear that clearly. Please say it again.",play:'Play',pause:'Pause',copy:'Copy',copied:'Copied',hide:'Hide text',show:'Show text',
+      expl:'Explanation',ex:'Example',rem:'Remember',quiz:'Quick check',check:'Check',ans:'Your answer',blocked:'Microphone is blocked. Allow it in your browser, or type your question.',
+      nosr:'This browser cannot recognise speech. Use Chrome, or type your question.',offline:'Cannot reach the app server. Check that it is running.',switching:'Switching to the browser microphone. Please speak again.'},
+  hi:{hint:'सुझाव: किसी भी वाक्य को दबाइए, वहीं से सुनाई देगा।',tap:'माइक दबाकर अपना सवाल पूछिए',listening:'सुन रहा हूँ… रोकने के लिए फिर दबाइए',thinking:'सोच रहा हूँ…',ask:'पूछिए',ph:'या यहाँ सवाल लिखिए',
+      unclear:'आवाज़ साफ़ नहीं आई। कृपया दोबारा बोलिए।',play:'चलाइए',pause:'रोकिए',copy:'कॉपी',copied:'कॉपी हो गया',hide:'टेक्स्ट छिपाइए',show:'टेक्स्ट दिखाइए',
+      expl:'समझिए',ex:'उदाहरण',rem:'याद रखिए',quiz:'जाँचिए',check:'जाँचें',ans:'आपका उत्तर',blocked:'माइक बंद है। ब्राउज़र में अनुमति दें, या सवाल लिखें।',
+      nosr:'इस ब्राउज़र में बोलकर पूछना नहीं चलता। Chrome इस्तेमाल करें, या सवाल लिखें।',offline:'ऐप सर्वर से जुड़ नहीं पाया। जाँचिए कि वह चल रहा है।',switching:'अब ब्राउज़र के माइक से सुनूँगा। कृपया दोबारा बोलिए।'}
+};
+const store = {get:k=>{try{return localStorage.getItem(k)}catch{return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
+let health = null, lang = store.get('lang') || 'hi', cls = +(store.get('cls') || 8);
+let answer = null, audio = null, mode = null, rate = 1, lastSegs = [], lastLang = 'en', curSegs = [], curLang = 'en', curIdx = 0, resumeAt = null, answerSegs = [], cache = {}, speakId = 0, stopFn = null, listening = false;
+const t = k => (TXT[lang] || TXT.en)[k] || TXT.en[k];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const status = s => $('status').textContent = s;
+
+function applyLabels() {
+  $('tap').textContent = t('tap'); $('go').textContent = t('ask'); $('q').placeholder = t('ph');
+  $('copy').textContent = t('copy'); $('check').textContent = t('check'); $('qa').placeholder = t('ans');
+  $('toggle').textContent = $('cards').hidden ? t('show') : t('hide'); $('qlabel').textContent = t('quiz');
+  setPlay(false);
+}
+function setPlay(on) { $('play').textContent = on ? t('pause') : t('play'); }
+
+/* ---------- listening: server STT if configured, else the browser's own ---------- */
+function listenBrowser(target) {
+  return new Promise((resolve, reject) => {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) return reject(new Error('nosr'));
+    const r = new SR(); r.lang = BCP[lang] || 'en-IN'; r.interimResults = true;
+    let text = ''; stopFn = () => r.stop();
+    r.onresult = e => { text = [...e.results].map(x => x[0].transcript).join(' '); target.value = text; };
+    r.onerror = e => reject(new Error(e.error));
+    r.onend = () => resolve(text.trim());
+    r.start();
+  });
+}
+async function listenServer() {
+  const stream = await navigator.mediaDevices.getUserMedia({audio: true});
+  const chunks = [], rec = new MediaRecorder(stream);
+  rec.ondataavailable = e => chunks.push(e.data);
+  const done = new Promise(r => rec.onstop = r);
+  rec.start(); stopFn = () => rec.state !== 'inactive' && rec.stop();
+  const timer = setTimeout(stopFn, 15000);
+  await done; clearTimeout(timer); stream.getTracks().forEach(x => x.stop());
+  const form = new FormData();
+  form.append('audio', new Blob(chunks, {type: rec.mimeType}), 'speech.webm'); form.append('lang', lang);
+  const res = await fetch('/api/transcribe', {method: 'POST', body: form});
+  const data = await res.json();
+  if (!res.ok) { const e = new Error(data.error || 'stt'); e.fallback = data.fallback === 'browser'; e.msg = data.message; throw e; }
+  return data.text;
+}
+async function getSpeech(target) {
+  if (health && health.stt.ready && window.MediaRecorder) {
+    try { return await listenServer(); }
+    catch (e) { if (!e.fallback) throw e; status(t('switching')); }
+  }
+  return listenBrowser(target);
+}
+async function capture(btn, target) {
+  if (listening) { stopFn && stopFn(); return null; }
+  listening = true; btn.classList.add('on'); status(t('listening'));
+  try { return await getSpeech(target); }
+  catch (e) {
+    const m = {'not-allowed':'blocked', 'service-not-allowed':'blocked', nosr:'nosr', 'no-speech':'unclear'}[e.message];
+    status(e.msg || (m ? t(m) : t('unclear'))); return null;
+  } finally { listening = false; btn.classList.remove('on'); }
+}
+
+/* ---------- asking ---------- */
+async function post(url, body) {
+  const r = await fetch(url, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)});
+  return r.json();
+}
+async function ask(q) {
+  q = q.trim(); if (!q) return;
+  stopSpeech(); resetSpeed(); status(t('thinking'));
+  let d;
+  try { d = await post('/api/ask', {question: q, lang, class_level: cls}); }
+  catch { status(t('offline')); return; }
+  status('');
+  if (!d.found) {
+    const ml = lang === 'hi' ? 'hi' : 'en';
+    showOnly(`<div class="card"><p>${esc(d.message)}</p></div>`, true);
+    speak(toSegs(d.message), ml); return;
+  }
+  answer = d; render(d); speak(answerSegs, d.language_used);
+}
+function showOnly(html, plain) {
+  $('answer').hidden = false; $('cards').hidden = false; $('cards').innerHTML = html;
+  $('player').hidden = false; $('copy').hidden = !!plain; $('toggle').hidden = !!plain; $('quiz').hidden = true; applyLabels();
+}
+function render(d) {
+  const hi = d.language_used === 'hi', L = (e, h) => hi ? h : e;
+  const segs = [d.topic];
+  const para = x => toSegs(x).map(z => `<span class="s" data-i="${segs.push(z) - 1}" tabindex="0">${esc(z)}</span>`).join(' ');
+  let h = `<div class="card"><h2 class="s" data-i="0" tabindex="0">${esc(d.topic)}</h2>
+    <h3>${L('Explanation', 'समझिए')}</h3><p>${para(d.simple_explanation)}</p>`;
+  if (d.visual && d.visual.type === 'equation') h += '<div class="vis" id="eq"></div>';
+  if (d.visual && d.visual.type === 'flow') h += '<ol class="flow">' + d.visual.steps.map(s => `<li>${esc(s)}</li>`).join('') + '</ol>';
+  h += `<h3>${L('Example', 'उदाहरण')}</h3><p>${para(d.real_world_analogy)}</p>
+    <h3>${L('Remember', 'याद रखिए')}</h3><p><b>${para(d.key_takeaway)}</b></p>
+    <p class="src">${d.mode === 'llm' ? 'AI answer' : 'Demo answer'}: ${d.sources.map(s => `${esc(s.subject)}, class ${s.class}`).join(' / ')}<br>${t('hint')}</p></div>`;
+  showOnly(h); answerSegs = segs;
+  const eq = $('eq');
+  if (eq) { if (window.katex) katex.render(d.visual.latex, eq, {throwOnError: false, displayMode: true}); else eq.textContent = d.visual.latex; }
+  $('player').hidden = false; $('quiz').hidden = false;
+  $('qq').textContent = d.active_recall_question; $('qa').value = ''; $('fb').textContent = '';
+}
+
+/* ---------- speaking: server TTS if configured, else the browser voice ---------- */
+const toSegs = t => (t.match(/[^.!?।]+[.!?।]*/g) || [t]).map(x => x.trim()).filter(Boolean);
+const joinSegs = segs => segs.map(x => /[.!?।]$/.test(x) ? x : x + '.').join(' ');
+let ttsState = 'idle', ttsToken = 0, ttsKeep = [];
+function markNow(i) {
+  document.querySelectorAll('.s.now').forEach(x => x.classList.remove('now'));
+  const el = i == null ? null : document.querySelector(`.s[data-i="${i}"]`);
+  if (el) el.classList.add('now');
+}
+function stopSpeech() {
+  speakId++; ttsToken++; if (audio) { audio.pause(); audio = null; }
+  if ('speechSynthesis' in window) { speechSynthesis.cancel(); speechSynthesis.resume(); }  // resume() clears Chrome's stuck "paused" state
+  mode = null; ttsState = 'idle'; setPlay(false); markNow(null);
+}
+function browserSpeak(segs, l, from = 0) {
+  if (!('speechSynthesis' in window)) return;
+  const token = ++ttsToken;
+  speechSynthesis.cancel(); speechSynthesis.resume();
+  const parts = segs.slice(from);  // one utterance per sentence: long ones get cut off by some Chrome voices
+  ttsKeep = parts.map((part, i) => {
+    const u = new SpeechSynthesisUtterance(part); u.lang = BCP[l] || 'en-IN'; u.rate = rate;
+    u.onstart = () => { if (token === ttsToken) { curIdx = from + i; if (curSegs === answerSegs) markNow(curIdx); } };
+    if (i === parts.length - 1) u.onend = () => {
+      if (token !== ttsToken) return;
+      ttsState = 'idle'; setPlay(false); markNow(null); if (curSegs === lastSegs) resumeAt = null;
+    };
+    return u;
+  });
+  ttsKeep.forEach(u => speechSynthesis.speak(u));
+  mode = 'tts'; ttsState = 'playing'; setPlay(true);
+}
+// segs = sentences to read; from = first sentence; time = seconds into the audio clip (server voice)
+async function speak(segs, l, feedback, from = 0, time = 0) {
+  if (feedback && curSegs === lastSegs && lastSegs.length) {  // quiz feedback is interrupting the answer: remember where
+    const active = mode === 'audio' ? audio && !audio.ended : mode === 'tts' && ttsState !== 'idle';
+    if (active) resumeAt = {idx: curIdx, time: audio ? audio.currentTime : 0};
+  }
+  stopSpeech(); const id = speakId; curSegs = segs; curLang = l; curIdx = from;
+  if (!feedback) { lastSegs = segs; lastLang = l; resumeAt = null; }
+  if (health && health.tts.ready) {
+    try {
+      const key = l + '|' + joinSegs(segs), whole = !feedback && from === 0;
+      let src = whole && cache.key === key ? cache.src : null;
+      if (!src) {
+        const r = await fetch('/api/tts', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({text: joinSegs(segs.slice(from)), lang: l})});
+        if (r.ok) { const d = await r.json(); src = `data:${d.mime};base64,${d.audio_base64}`; if (whole) cache = {key, src}; }
+      }
+      if (id !== speakId) return;
+      if (src) {
+        audio = new Audio(src); audio.playbackRate = rate;
+        if (time) audio.addEventListener('loadedmetadata', () => { audio.currentTime = time; }, {once: true});
+        audio.onplay = () => setPlay(true); audio.onpause = () => setPlay(false);
+        audio.onended = () => { setPlay(false); if (curSegs === lastSegs) resumeAt = null; };
+        mode = 'audio'; await audio.play(); return;
+      }
+    } catch {}
+  }
+  if (id === speakId) browserSpeak(segs, l, from);
+}
+$('play').onclick = () => {
+  if (mode === 'audio' && audio && !audio.ended) audio.paused ? audio.play() : audio.pause();
+  else if (mode === 'tts' && ttsState === 'playing' && speechSynthesis.speaking) { speechSynthesis.pause(); ttsState = 'paused'; setPlay(false); }
+  else if (mode === 'tts' && ttsState === 'paused') { speechSynthesis.resume(); ttsState = 'playing'; setPlay(true); }
+  else if (lastSegs.length) { const r = resumeAt; speak(lastSegs, lastLang, false, r ? r.idx : 0, r ? r.time : 0); }  // continue where the answer was interrupted
+};
+function startFrom(e) { const el = e.target.closest('.s'); if (el && answer) speak(answerSegs, answer.language_used, false, +el.dataset.i); }
+$('cards').onclick = startFrom;
+$('cards').onkeydown = e => { if (e.key === 'Enter') startFrom(e); };
+[0.5, 0.75, 1, 1.25, 1.5].forEach(x => {
+  const b = document.createElement('button'); b.textContent = x === 1 ? '1x' : x + 'x';
+  b.setAttribute('aria-label', 'Speed ' + x); if (x === 1) b.className = 'sel';
+  b.onclick = () => {
+    rate = x; [...$('speeds').children].forEach(c => c.classList.toggle('sel', c === b));
+    if (audio) audio.playbackRate = x; else if (mode === 'tts' && speechSynthesis.speaking) browserSpeak(curSegs, curLang, curIdx);
+  };
+  $('speeds').appendChild(b);
+});
+
+function resetSpeed() { rate = 1; [...$('speeds').children].forEach(c => c.classList.toggle('sel', c.textContent === '1x')); }
+
+/* ---------- buttons ---------- */
+$('mic').onclick = async () => { const text = await capture($('mic'), $('q')); if (text) { $('q').value = text; ask(text); } else if (text === '') status(t('unclear')); };
+$('go').onclick = () => ask($('q').value);
+$('q').onkeydown = e => { if (e.key === 'Enter') ask($('q').value); };
+$('copy').onclick = async () => {
+  if (!answer) return;
+  const txt = [answer.topic, answer.simple_explanation, answer.real_world_analogy, answer.key_takeaway].join('\n\n');
+  try { await navigator.clipboard.writeText(txt); $('copy').textContent = t('copied'); setTimeout(applyLabels, 1500); } catch {}
+};
+$('toggle').onclick = () => { $('cards').hidden = !$('cards').hidden; applyLabels(); };
+async function checkQuiz(text) {
+  if (!text || !answer) return;
+  const d = await post('/api/quiz-check', {student_answer: text, expected_answer: answer.expected_answer, accept: answer.accept, lang: answer.language_used});
+  $('fb').textContent = d.feedback; $('fb').className = d.correct ? 'ok' : 'bad'; resetSpeed(); speak(toSegs(d.feedback), answer.language_used, true);
+}
+$('check').onclick = () => checkQuiz($('qa').value);
+$('qa').onkeydown = e => { if (e.key === 'Enter') checkQuiz($('qa').value); };
+$('qmic').onclick = async () => { const text = await capture($('qmic'), $('qa')); if (text) { $('qa').value = text; checkQuiz(text); } };
+
+/* ---------- start-up ---------- */
+async function init() {
+  try { health = await (await fetch('/api/health')).json(); } catch { status(t('offline')); }
+  const names = health ? health.languages : {hi: 'Hindi', en: 'English'};
+  $('lang').innerHTML = Object.entries(names).map(([c, n]) => `<option value="${c}">${n}</option>`).join('');
+  $('cls').innerHTML = [6, 7, 8, 9, 10].map(n => `<option value="${n}">Class ${n}</option>`).join('');
+  $('lang').value = lang; $('cls').value = cls;
+  $('lang').onchange = e => { lang = e.target.value; store.set('lang', lang); applyLabels(); };
+  $('cls').onchange = e => { cls = +e.target.value; store.set('cls', cls); };
+  if (health) $('notice').textContent = health.notices.join(' ');
+  applyLabels();
+}
+init();
+</script>
+</body>
+</html>

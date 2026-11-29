@@ -4,6 +4,7 @@ No embeddings and no API key: each note carries multilingual keywords
 (English, Hindi and Hinglish spellings) and we score a question by
 IDF-weighted word overlap. Good enough for a prototype and easy to explain.
 """
+import difflib
 import json
 import math
 import re
@@ -55,9 +56,23 @@ for _terms in _TERMS:
         _DF[_t] = _DF.get(_t, 0) + 1
 
 
+_VOCAB = sorted(set().union(*_KEYWORDS))
+
+
+def _expand(tokens: list) -> set:
+    """Keep known words; map near-misses (speech-to-text spellings) to the closest keyword."""
+    out = set()
+    for t in tokens:
+        if t not in _DF and len(t) >= 4:
+            close = difflib.get_close_matches(t, _VOCAB, n=1, cutoff=0.8)
+            t = close[0] if close else t
+        out.add(t)
+    return out
+
+
 def search(query: str, k: int = 2) -> list:
     """Return up to k (score, chunk) pairs, best first, above MIN_SCORE."""
-    q_tokens = set(tokenize(query))
+    q_tokens = _expand(tokenize(query))
     n = len(CHUNKS)
     scored = []
     for chunk, terms, kws in zip(CHUNKS, _TERMS, _KEYWORDS):

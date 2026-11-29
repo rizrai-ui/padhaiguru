@@ -62,3 +62,18 @@ def test_quiz_check():
     ok = client.post("/api/quiz-check", json={"student_answer": "it is oxygen", "expected_answer": "Oxygen", "accept": ["oxygen"], "lang": "en"}).json()
     bad = client.post("/api/quiz-check", json={"student_answer": "nitrogen", "expected_answer": "Oxygen", "accept": ["oxygen"], "lang": "en"}).json()
     assert ok["correct"] is True and bad["correct"] is False
+
+
+def test_english_words_spelled_in_devanagari_still_match():
+    # Chrome's Hindi recogniser writes spoken English words in Devanagari
+    body = client.post("/api/ask", json={"question": "टेल मी समथिंग अबाउट फोटोसिंथेसिस", "lang": "hi"}).json()
+    assert body["found"] and body["sources"][0]["id"] == "photosynthesis"
+
+
+def test_quiz_accepts_devanagari_spelling_and_near_misses():
+    from app.quiz import is_correct
+    assert is_correct("कंडेन्सेशन", ["condensation", "कंडेन्सेशन"])
+    assert is_correct("it is condensasion", ["condensation"])      # near miss
+    assert is_correct("हीट", ["heat", "हीट"])
+    assert not is_correct("100", ["10"])                           # short answers stay exact
+    assert not is_correct("", ["10"])

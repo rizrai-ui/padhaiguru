@@ -8,13 +8,15 @@ Endpoints
   POST /api/quiz-check   checks the student's spoken answer to the recall question
 """
 import logging
+from pathlib import Path
 
 from fastapi import FastAPI, File, Form, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import demo, llm, rag, stt, tts
+from . import demo, llm, quiz, rag, stt, tts
 from .config import LANGUAGES, ProviderNotConfigured, settings
 
 log = logging.getLogger("padhaiguru")
@@ -170,6 +172,10 @@ def quiz_check(req: QuizRequest):
     lang = req.lang if req.lang in LANGUAGES else "en"
     said = req.student_answer.strip().lower()
     accepted = [a.strip().lower() for a in (req.accept or [req.expected_answer]) if a and a.strip()]
-    correct = bool(said) and any(a in said for a in accepted)
+    correct = quiz.is_correct(said, accepted)
     feedback = _text(QUIZ_RIGHT, lang) if correct else _text(QUIZ_WRONG, lang, answer=req.expected_answer)
     return {"correct": correct, "feedback": feedback}
+
+
+# The web page lives in app/static. Mounted last so every /api route above wins.
+app.mount("/", StaticFiles(directory=Path(__file__).parent / "static", html=True), name="web")

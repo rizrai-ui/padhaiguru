@@ -9,7 +9,7 @@ Built for the Scaler x Wispr Flow "Build for Bharat" hackathon (Round 2).
 
     docker compose up --build
 
-API: http://localhost:8000/api/health. Without keys the app runs in demo mode: answers come from the built-in
+Open http://localhost:8000 for the app (API health check: /api/health). Without keys the app runs in demo mode: answers come from the built-in
 study notes and the browser's own speech recognition and voice are used.
 
 ## Optional keys
