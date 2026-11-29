@@ -1,0 +1,88 @@
+[
+  {
+    "id": "friction",
+    "subject": "Science",
+    "class": 8,
+    "keywords": ["friction", "gharshan", "gharshan", "rubbing", "rough", "heat", "घर्षण", "रगड़", "कर्षण"],
+    "en": {
+      "topic": "Friction",
+      "simple_explanation": "Friction is a force that acts between two surfaces rubbing against each other and tries to stop their motion. The tiny bumps on the surfaces catch on one another. The energy spent moving against this force turns into heat, so useful movement energy is lost.",
+      "real_world_analogy": "Rub your palms together on a cold morning and they get warm. That warmth is movement energy turned into heat by friction.",
+      "key_takeaway": "Friction opposes motion and turns movement energy into heat.",
+      "quiz": {"question": "When you rub your palms together, which form of energy do you get?", "expected": "Heat", "accept": ["heat", "warm", "thermal"]}
+    },
+    "hi": {
+      "topic": "घर्षण (Friction)",
+      "simple_explanation": "घर्षण वह बल है जो आपस में रगड़ खाती दो सतहों के बीच लगता है और उनकी गति को रोकने की कोशिश करता है। सतहों के छोटे-छोटे उभार आपस में अटकते हैं। इस बल के विरुद्ध चलने में जो ऊर्जा लगती है वह गर्मी में बदल जाती है, इसलिए गति की उपयोगी ऊर्जा कम हो जाती है।",
+      "real_world_analogy": "ठंडी सुबह में हथेलियाँ रगड़ने पर वे गर्म हो जाती हैं। यह गर्मी घर्षण से बनती है।",
+      "key_takeaway": "घर्षण गति का विरोध करता है और गति की ऊर्जा को गर्मी में बदल देता है।",
+      "quiz": {"question": "हथेलियाँ रगड़ने पर हमें कौन-सी ऊर्जा मिलती है?", "expected": "गर्मी (ऊष्मा)", "accept": ["गर्मी", "ऊष्मा", "गरमी", "heat"]}
+    }
+  },
+  {
+    "id": "photosynthesis",
+    "subject": "Science",
+    "class": 7,
+    "keywords": ["photosynthesis", "chlorophyll", "prakash sanshleshan", "sanshleshan", "leaves", "plants food", "प्रकाश", "संश्लेषण", "क्लोरोफिल", "पत्तियाँ"],
+    "en": {
+      "topic": "Photosynthesis",
+      "simple_explanation": "Photosynthesis is how green plants make their own food. The chlorophyll in the leaves absorbs sunlight. The plant takes in carbon dioxide from the air and water from the soil, and turns them into glucose, which is its food, and oxygen.",
+      "real_world_analogy": "A leaf works like a small kitchen: sunlight is the stove, water and carbon dioxide are the ingredients, and glucose is the cooked meal.",
+      "key_takeaway": "Plants use sunlight, water and carbon dioxide to make food and release oxygen.",
+      "quiz": {"question": "Which gas do plants release during photosynthesis?", "expected": "Oxygen", "accept": ["oxygen", "o2", "ऑक्सीजन"]},
+      "visual": {"type": "equation", "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{sunlight}} C_6H_{12}O_6 + 6O_2"}
+    },
+    "hi": {
+      "topic": "प्रकाश संश्लेषण (Photosynthesis)",
+      "simple_explanation": "प्रकाश संश्लेषण वह क्रिया है जिससे हरे पौधे अपना भोजन खुद बनाते हैं। पत्तियों में मौजूद क्लोरोफिल सूर्य का प्रकाश सोखता है। पौधा हवा से कार्बन डाइऑक्साइड और मिट्टी से पानी लेता है, और इनसे ग्लूकोज़ यानी भोजन तथा ऑक्सीजन बनाता है।",
+      "real_world_analogy": "पत्ती एक छोटी रसोई जैसी है: धूप चूल्हा है, पानी और कार्बन डाइऑक्साइड सामग्री हैं और ग्लूकोज़ तैयार खाना है।",
+      "key_takeaway": "पौधे धूप, पानी और कार्बन डाइऑक्साइड से भोजन बनाते हैं और ऑक्सीजन छोड़ते हैं।",
+      "quiz": {"question": "प्रकाश संश्लेषण में पौधे कौन-सी गैस छोड़ते हैं?", "expected": "ऑक्सीजन", "accept": ["ऑक्सीजन", "ओक्सीजन", "oxygen", "o2"]},
+      "visual": {"type": "equation", "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{सूर्य का प्रकाश}} C_6H_{12}O_6 + 6O_2"}
+    }
+  },
+  {
+    "id": "pythagoras",
+    "subject": "Maths",
+    "class": 8,
+    "keywords": ["pythagoras", "pythagorean", "hypotenuse", "right angled", "right-angled", "triangle", "पाइथागोरस", "कर्ण", "त्रिभुज", "समकोण"],
+    "en": {
+      "topic": "Pythagoras theorem",
+      "simple_explanation": "In a right-angled triangle, the longest side is called the hypotenuse. The square of the hypotenuse is equal to the sum of the squares of the other two sides.",
+      "real_world_analogy": "A 5 metre ladder placed 3 metres away from a wall reaches 4 metres high on the wall, because 3 squared plus 4 squared equals 5 squared.",
+      "key_takeaway": "For a right-angled triangle, a squared plus b squared equals c squared, where c is the hypotenuse.",
+      "quiz": {"question": "If the two shorter sides are 6 and 8, what is the hypotenuse?", "expected": "10", "accept": ["10", "ten", "दस"]},
+      "visual": {"type": "equation", "latex": "a^2 + b^2 = c^2"}
+    },
+    "hi": {
+      "topic": "पाइथागोरस प्रमेय",
+      "simple_explanation": "समकोण त्रिभुज में सबसे लंबी भुजा को कर्ण कहते हैं। कर्ण का वर्ग, बाकी दोनों भुजाओं के वर्गों के योग के बराबर होता है।",
+      "real_world_analogy": "5 मीटर की सीढ़ी दीवार से 3 मीटर दूर रखी हो तो वह दीवार पर 4 मीटर की ऊँचाई तक पहुँचती है, क्योंकि 3 का वर्ग जमा 4 का वर्ग बराबर 5 का वर्ग होता है।",
+      "key_takeaway": "समकोण त्रिभुज में a का वर्ग जमा b का वर्ग बराबर c का वर्ग, जहाँ c कर्ण है।",
+      "quiz": {"question": "अगर दो छोटी भुजाएँ 6 और 8 हों तो कर्ण कितना होगा?", "expected": "10", "accept": ["10", "दस", "ten"]},
+      "visual": {"type": "equation", "latex": "a^2 + b^2 = c^2"}
+    }
+  },
+  {
+    "id": "water-cycle",
+    "subject": "Geography",
+    "class": 7,
+    "keywords": ["water cycle", "evaporation", "condensation", "rain", "clouds", "precipitation", "jal chakra", "baarish", "जल चक्र", "वाष्पीकरण", "संघनन", "वर्षा", "बादल"],
+    "en": {
+      "topic": "Water cycle",
+      "simple_explanation": "The water cycle is the endless journey of water between the earth and the sky. The Sun heats water in rivers and seas so it rises as vapour. High up the vapour cools and forms clouds, then falls as rain, and the water flows back into rivers and seas.",
+      "real_world_analogy": "It is like boiling water in a closed pot. Steam rises, collects as droplets on the lid, and drips back down.",
+      "key_takeaway": "Water keeps moving: evaporation, condensation, rain and collection.",
+      "quiz": {"question": "What is it called when water vapour cools and forms clouds?", "expected": "Condensation", "accept": ["condensation", "condense", "संघनन"]},
+      "visual": {"type": "flow", "steps": ["Evaporation", "Condensation", "Rain", "Collection in rivers and seas"]}
+    },
+    "hi": {
+      "topic": "जल चक्र (Water cycle)",
+      "simple_explanation": "जल चक्र पानी की वह लगातार चलने वाली यात्रा है जो धरती और आसमान के बीच होती है। सूरज की गर्मी से नदियों और समुद्र का पानी भाप बनकर ऊपर उठता है। ऊपर ठंडा होकर वह बादल बनाता है, बारिश के रूप में गिरता है और फिर नदियों व समुद्र में लौट जाता है।",
+      "real_world_analogy": "यह बंद बर्तन में पानी उबालने जैसा है। भाप ऊपर उठती है, ढक्कन पर बूँदें बनती हैं और वापस नीचे टपक जाती हैं।",
+      "key_takeaway": "पानी लगातार घूमता रहता है: वाष्पीकरण, संघनन, वर्षा और संग्रह।",
+      "quiz": {"question": "जब भाप ठंडी होकर बादल बनाती है तो उसे क्या कहते हैं?", "expected": "संघनन", "accept": ["संघनन", "condensation", "condense"]},
+      "visual": {"type": "flow", "steps": ["वाष्पीकरण", "संघनन", "वर्षा", "नदियों और समुद्र में संग्रह"]}
+    }
+  }
+]

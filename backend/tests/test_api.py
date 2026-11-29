@@ -1,0 +1,64 @@
+"""Run with:  cd backend && pip install -r requirements-dev.txt && pytest
+These tests run with NO keys, exactly like the judges' machines."""
+import pytest
+from fastapi.testclient import TestClient
+
+from app.main import app
+
+client = TestClient(app)
+
+
+@pytest.fixture(autouse=True)
+def no_keys(monkeypatch):
+    for name in ("SARVAM_API_KEY", "OPENAI_API_KEY", "STT_PROVIDER", "TTS_PROVIDER", "LLM_PROVIDER"):
+        monkeypatch.delenv(name, raising=False)
+
+
+def test_health_works_without_keys():
+    body = client.get("/api/health").json()
+    assert body["status"] == "ok"
+    assert body["demo_mode"] is True
+    assert len(body["notices"]) == 3
+
+
+def test_hinglish_question_finds_friction():
+    r = client.post("/api/ask", json={"question": "Sir, yeh friction energy loss kaise create karta hai?", "lang": "hi"})
+    body = r.json()
+    assert body["found"] and body["sources"][0]["id"] == "friction"
+    assert "घर्षण" in body["topic"]
+
+
+def test_hindi_question_finds_photosynthesis_with_equation():
+    body = client.post("/api/ask", json={"question": "प्रकाश संश्लेषण क्या होता है", "lang": "hi"}).json()
+    assert body["found"] and body["visual"]["type"] == "equation"
+
+
+def test_unknown_topic_is_honest():
+    body = client.post("/api/ask", json={"question": "who won the cricket world cup", "lang": "en"}).json()
+    assert body["found"] is False and body["reason"] == "not_found"
+
+
+def test_empty_question_asks_to_repeat():
+    body = client.post("/api/ask", json={"question": " ", "lang": "hi"}).json()
+    assert body["found"] is False and body["reason"] == "unclear"
+
+
+def test_unsupported_language_falls_back_to_english_notes():
+    body = client.post("/api/ask", json={"question": "what is the water cycle", "lang": "ta"}).json()
+    assert body["found"] and body["language_used"] == "en"
+
+
+def test_transcribe_without_key_points_to_browser():
+    r = client.post("/api/transcribe", files={"audio": ("a.webm", b"1234", "audio/webm")}, data={"lang": "hi"})
+    assert r.status_code == 503 and r.json()["fallback"] == "browser"
+
+
+def test_tts_without_key_points_to_browser():
+    r = client.post("/api/tts", json={"text": "namaste", "lang": "hi"})
+    assert r.status_code == 503 and r.json()["error"] == "tts_key_not_set"
+
+
+def test_quiz_check():
+    ok = client.post("/api/quiz-check", json={"student_answer": "it is oxygen", "expected_answer": "Oxygen", "accept": ["oxygen"], "lang": "en"}).json()
+    bad = client.post("/api/quiz-check", json={"student_answer": "nitrogen", "expected_answer": "Oxygen", "accept": ["oxygen"], "lang": "en"}).json()
+    assert ok["correct"] is True and bad["correct"] is False
