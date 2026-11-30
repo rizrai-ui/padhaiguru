@@ -5,6 +5,15 @@ and get a simple explanation, an everyday example, a spoken answer and a quick v
 
 Built for the Scaler x Wispr Flow "Build for Bharat" hackathon (Round 2).
 
+## Quick start (no keys needed)
+
+1. git clone https://github.com/rizrai-ui/padhaiguru.git
+2. cd padhaiguru
+3. docker compose up --build
+4. Open http://localhost:8000 in Chrome
+
+Live demo: https://padhaiguru.onrender.com (may take about a minute to wake up on the first visit)
+
 ## Run it (no keys needed)
 
     docker compose up --build
