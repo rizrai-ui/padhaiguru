@@ -14,10 +14,6 @@ Built for the Scaler x Wispr Flow "Build for Bharat" hackathon (Round 2).
 
 Live demo: https://padhaiguru.onrender.com (may take about a minute to wake up on the first visit)
 
-## Run it (no keys needed)
-
-    docker compose up --build
-
 Open http://localhost:8000 for the app (API health check: /api/health). Without keys the app runs in demo mode: answers come from the built-in
 study notes and the browser's own speech recognition and voice are used.
 
