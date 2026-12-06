@@ -9,6 +9,7 @@ Endpoints
 """
 import logging
 from pathlib import Path
+from typing import Literal
 
 from fastapi import FastAPI, File, Form, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
@@ -16,7 +17,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import demo, llm, quiz, rag, stt, tts
+from . import demo, feedback, llm, quiz, rag, stt, tts
 from .config import LANGUAGES, ProviderNotConfigured, settings
 
 log = logging.getLogger("padhaiguru")
@@ -175,6 +176,30 @@ def quiz_check(req: QuizRequest):
     correct = quiz.is_correct(said, accepted)
     feedback = _text(QUIZ_RIGHT, lang) if correct else _text(QUIZ_WRONG, lang, answer=req.expected_answer)
     return {"correct": correct, "feedback": feedback}
+
+
+@app.get("/api/suggestions")
+def suggestions(class_level: int = 8, lang: str = "en", recent: str = ""):
+    ids = [x for x in recent.split(",") if x]
+    return {"topics": rag.suggest(class_level, lang if lang in ("en", "hi") else "en", ids)}
+
+
+class FeedbackRequest(BaseModel):
+    rating: Literal["up", "down"]
+    reason: str = Field("", max_length=100)
+    comment: str = Field("", max_length=1000)
+    question: str = Field("", max_length=500)
+    topic: str = Field("", max_length=200)
+    mode: str = Field("", max_length=30)
+    lang: str = Field("", max_length=5)
+    class_level: int = 0
+    sources: list = []
+
+
+@app.post("/api/feedback")
+def send_feedback(req: FeedbackRequest):
+    feedback.save(req.model_dump())
+    return {"ok": True}
 
 
 # The web page lives in app/static. Mounted last so every /api route above wins.

@@ -77,3 +77,24 @@ def test_quiz_accepts_devanagari_spelling_and_near_misses():
     assert is_correct("हीट", ["heat", "हीट"])
     assert not is_correct("100", ["10"])                           # short answers stay exact
     assert not is_correct("", ["10"])
+
+
+def test_feedback_is_saved(monkeypatch, tmp_path):
+    target = tmp_path / "feedback.jsonl"
+    monkeypatch.setenv("FEEDBACK_FILE", str(target))
+    r = client.post("/api/feedback", json={"rating": "down", "reason": "Not what I asked", "question": "what is friction", "lang": "en"})
+    assert r.status_code == 200 and r.json() == {"ok": True}
+    assert "Not what I asked" in target.read_text(encoding="utf-8")
+    assert client.post("/api/feedback", json={"rating": "maybe"}).status_code == 422
+
+
+def test_suggestions_are_short_deduplicated_and_in_the_requested_language():
+    en = client.get("/api/suggestions", params={"class_level": 8, "lang": "en"}).json()["topics"]
+    hi = client.get("/api/suggestions", params={"class_level": 8, "lang": "hi"}).json()["topics"]
+    assert 1 <= len(en) <= 4 and len(en) == len({x["id"] for x in en})
+    assert any("घर्षण" in x["topic"] for x in hi)
+
+
+def test_recent_topics_come_first():
+    top = client.get("/api/suggestions", params={"class_level": 8, "lang": "en", "recent": "water-cycle,unknown-id"}).json()["topics"]
+    assert top[0]["id"] == "water-cycle" and "unknown-id" not in [x["id"] for x in top]

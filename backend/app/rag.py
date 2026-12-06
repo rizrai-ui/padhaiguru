@@ -7,6 +7,7 @@ IDF-weighted word overlap. Good enough for a prototype and easy to explain.
 import difflib
 import json
 import math
+import random
 import re
 from pathlib import Path
 
@@ -88,3 +89,13 @@ def search(query: str, k: int = 2) -> list:
 
 def topics(lang: str = "en") -> list:
     return [c.get(lang, c["en"])["topic"] for c in CHUNKS]
+
+
+def suggest(class_level: int, lang: str = "en", recent_ids=(), n: int = 4) -> list:
+    """Up to n topics: the student's recent ones first, then those nearest their class (ties shuffled).
+    Returned as {id, topic} so the same lesson never appears twice in two languages."""
+    by_id = {c["id"]: c for c in CHUNKS}
+    first = [by_id[i] for i in dict.fromkeys(recent_ids) if i in by_id][:2]
+    taken = {c["id"] for c in first}
+    rest = sorted((c for c in CHUNKS if c["id"] not in taken), key=lambda c: (abs(c.get("class", class_level) - class_level), random.random()))
+    return [{"id": c["id"], "topic": c.get(lang, c["en"])["topic"], "subject": c["subject"]} for c in (first + rest)[:n]]
