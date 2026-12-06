@@ -1,9 +1,12 @@
 """Text-to-speech through Sarvam. Long answers are split, spoken in pieces,
 and joined into one WAV so the frontend has a single clip to pause and speed up."""
 import base64
+import hashlib
 import io
+import os
 import re
 import wave
+from pathlib import Path
 
 import httpx
 
@@ -11,6 +14,19 @@ from .config import LANGUAGES, ProviderNotConfigured, settings
 
 SARVAM_TTS_URL = "https://api.sarvam.ai/text-to-speech"
 MAX_CHARS = 450  # keep each request small; Sarvam limits text per call
+CACHE_DIR = Path(os.getenv("TTS_CACHE_DIR", "/tmp/padhaiguru_tts_cache"))
+
+
+def pronounce_for_tts(text: str, lang: str) -> str:
+    """Turn math symbols (², ³, +, =, ×) into spoken words so TTS reads them clearly."""
+    hi = lang == "hi"
+    text = re.sub(r"\)\s*²", ") whole squared" if not hi else ") का वर्ग", text)
+    text = re.sub(r"²", " squared" if not hi else " का वर्ग", text)
+    text = re.sub(r"³", " cubed" if not hi else " का घन", text)
+    text = text.replace("×", " times " if not hi else " गुणा ")
+    text = text.replace("+", " plus " if not hi else " जमा ")
+    text = text.replace("=", " equals " if not hi else " बराबर ")
+    return re.sub(r"\s{2,}", " ", text).strip()
 
 
 def split_text(text: str, limit: int = MAX_CHARS) -> list:
@@ -54,9 +70,15 @@ async def synthesize(text: str, lang: str) -> dict:
         raise ProviderNotConfigured("tts_key_not_set")
 
     code = LANGUAGES.get(lang, LANGUAGES["en"])[0]
+    spoken = pronounce_for_tts(text, lang)
+    key = hashlib.sha256(f"{code}|{s.tts_model}|{s.tts_speaker}|{spoken}".encode()).hexdigest()
+    cached = CACHE_DIR / f"{key}.wav"
+    if cached.exists():
+        return {"audio_base64": base64.b64encode(cached.read_bytes()).decode(), "mime": "audio/wav", "cached": True}
+
     clips = []
     async with httpx.AsyncClient(timeout=45) as client:
-        for piece in split_text(text):
+        for piece in split_text(spoken):
             payload = {
                 "text": piece,
                 "target_language_code": code,
@@ -66,4 +88,10 @@ async def synthesize(text: str, lang: str) -> dict:
             resp = await client.post(SARVAM_TTS_URL, headers={"api-subscription-key": s.sarvam_key}, json=payload)
             resp.raise_for_status()
             clips.append(base64.b64decode(resp.json()["audios"][0]))
-    return {"audio_base64": base64.b64encode(merge_wavs(clips)).decode(), "mime": "audio/wav"}
+    merged = merge_wavs(clips)
+    try:
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        cached.write_bytes(merged)
+    except OSError:
+        pass
+    return {"audio_base64": base64.b64encode(merged).decode(), "mime": "audio/wav", "cached": False}

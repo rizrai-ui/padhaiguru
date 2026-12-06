@@ -111,3 +111,11 @@ def test_pythagoras_and_water_cycle_have_scenes():
     wc = client.post("/api/ask", json={"question": "water cycle", "lang": "en"}).json()
     assert py["visual"]["type"] == "steps" and py["visual"]["scene"] == "pythagoras"
     assert wc["visual"]["type"] == "flow" and wc["visual"]["scene"] == "water-cycle"
+
+
+def test_tts_pronounces_math_symbols():
+    from app.tts import pronounce_for_tts
+    en = pronounce_for_tts("(a + b)² = a² + 2ab + b²", "en")
+    hi = pronounce_for_tts("(a + b)² = a² + 2ab + b²", "hi")
+    assert "whole squared" in en and "equals" in en and "a squared" in en and "²" not in en
+    assert "का वर्ग" in hi and "बराबर" in hi and "जमा" in hi and "²" not in hi
