@@ -93,7 +93,7 @@ h1{font-size:2.1rem;font-weight:800;letter-spacing:-.5px;line-height:1.1;margin:
 #dock{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;justify-content:normal;padding-left:22px;padding-right:22px}
 #dockMic{justify-self:start}.fbg{flex-direction:column;justify-self:end;gap:8px}#dock .fbg button{width:40px;height:40px}
 #brand{position:sticky;top:0;z-index:8;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0;background:var(--bg)}
-#brand img{height:64px;width:auto;border-radius:14px;display:block}#brand h1{margin:0}
+#brand img{height:54px;width:auto;border-radius:14px;display:block}#brand h1{margin:0}
 body.answered #brand{flex-direction:row;justify-content:center;gap:10px;height:52px;padding:0}
 body.answered #brand img{height:34px;border-radius:9px}body.answered #brand h1{font-size:1.35rem}
 body.answered .bar{top:52px}
@@ -115,6 +115,7 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 #dock #play{position:relative}#dock #play.speaking::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:3px solid var(--acc);animation:ring 1.4s ease-out infinite}
 @media(prefers-reduced-motion:reduce){#mic.busy::before,#dockMic.busy::before,#dock #play.speaking::after{animation:none}}
 #quiz{scroll-margin-bottom:150px}body.typing #dock{display:none}
+body.answered header{display:none}  /* language and class are changed from the ask screen */
 [hidden]{display:none!important}
 </style>
 </head>
@@ -176,17 +177,17 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 const $ = id => document.getElementById(id);
 const BCP = {en:'en-IN',hi:'hi-IN',ta:'ta-IN',te:'te-IN',bn:'bn-IN',mr:'mr-IN',gu:'gu-IN',kn:'kn-IN',ml:'ml-IN',pa:'pa-IN'};
 const TXT = {
-  en:{hint:'Tip: tap any sentence to hear it from there.',mhint:'Tap to speak · Voice or text',quizopt:'Quick check (optional)',skip:'Skip, ask next question',nextq:'Ask next question',askagain:'Ask again',thanks:'Thanks for your feedback',fbtitle:'What went wrong?',fbsend:'Send',fbcancel:'Cancel',fbhelp:'Tell us more: speak or type (optional)',r1:'Not what I asked',r2:'Hard to follow',r3:'Too easy',r4:'Wrong or confusing',r5:'Could not hear it well',tryask:'Try asking about:',saved:'Saved',tap:'Tap the mic and ask your doubt',listening:'Listening… speak your doubt',thinking:'Looking through the lesson notes…',ask:'Ask',ph:'Or type your question here',
+  en:{hint:'Tip: tap any sentence to hear it from there.',mhint:'Tap to speak · Voice or text',quizopt:'Quick check (optional)',skip:'Skip, ask next question',nextq:'Ask next question',askagain:'Ask again',thanks:'Thanks for your feedback',fbtitle:'What went wrong?',fbsend:'Send',fbcancel:'Cancel',fbhelp:'Tell us more: speak or type (optional)',r1:'Not what I asked',r2:'Hard to follow',r3:'Too easy',r4:'Wrong or confusing',r5:'Could not hear it well',tryask:'Try asking about:',saved:'Saved',tap:'Ask your doubt',listening:'Listening… speak your doubt',thinking:'Looking through the lesson notes…',ask:'Ask',ph:'Or type your question here',
       unclear:"I couldn't hear that clearly. Please say it again.",play:'Play',pause:'Pause',copy:'Copy',copied:'Copied',hide:'Hide text',show:'Show text',
       expl:'Explanation',ex:'Example',rem:'Remember',quiz:'Quick check',check:'Check',ans:'Your answer',blocked:'Microphone is blocked. Allow it in your browser, or type your question.',
       nosr:'This browser cannot recognise speech. Use Chrome, or type your question.',offline:'Cannot reach the app server. Check that it is running.',switching:'Switching to the browser microphone. Please speak again.'},
-  hi:{hint:'सुझाव: किसी भी वाक्य को दबाइए, वहीं से सुनाई देगा।',mhint:'बोलने के लिए दबाएँ · आवाज़ या लिखकर',quizopt:'जाँचिए (ज़रूरी नहीं)',skip:'छोड़िए, अगला सवाल पूछिए',nextq:'अगला सवाल पूछिए',askagain:'फिर पूछिए',thanks:'आपके सुझाव के लिए धन्यवाद',fbtitle:'क्या गड़बड़ थी?',fbsend:'भेजिए',fbcancel:'रद्द करें',fbhelp:'थोड़ा और बताइए: बोलकर या लिखकर (ज़रूरी नहीं)',r1:'मैंने कुछ और पूछा था',r2:'समझना मुश्किल',r3:'बहुत आसान',r4:'गलत या उलझा हुआ',r5:'आवाज़ ठीक से नहीं सुनी',tryask:'इनके बारे में पूछिए:',saved:'सेव हुआ',tap:'माइक दबाकर अपना सवाल पूछिए',listening:'सुन रहा हूँ… अपना सवाल बोलिए',thinking:'पाठ के नोट्स में ढूँढ रहा हूँ…',ask:'पूछिए',ph:'या यहाँ सवाल लिखिए',
+  hi:{hint:'सुझाव: किसी भी वाक्य को दबाइए, वहीं से सुनाई देगा।',mhint:'बोलने के लिए दबाएँ · आवाज़ या लिखकर',quizopt:'जाँचिए (ज़रूरी नहीं)',skip:'छोड़िए, अगला सवाल पूछिए',nextq:'अगला सवाल पूछिए',askagain:'फिर पूछिए',thanks:'आपके सुझाव के लिए धन्यवाद',fbtitle:'क्या गड़बड़ थी?',fbsend:'भेजिए',fbcancel:'रद्द करें',fbhelp:'थोड़ा और बताइए: बोलकर या लिखकर (ज़रूरी नहीं)',r1:'मैंने कुछ और पूछा था',r2:'समझना मुश्किल',r3:'बहुत आसान',r4:'गलत या उलझा हुआ',r5:'आवाज़ ठीक से नहीं सुनी',tryask:'इनके बारे में पूछिए:',saved:'सेव हुआ',tap:'अपना सवाल पूछिए',listening:'सुन रहा हूँ… अपना सवाल बोलिए',thinking:'पाठ के नोट्स में ढूँढ रहा हूँ…',ask:'पूछिए',ph:'या यहाँ सवाल लिखिए',
       unclear:'आवाज़ साफ़ नहीं आई। कृपया दोबारा बोलिए।',play:'चलाइए',pause:'रोकिए',copy:'कॉपी',copied:'कॉपी हो गया',hide:'छिपाइए',show:'दिखाइए',
       expl:'समझिए',ex:'उदाहरण',rem:'याद रखिए',quiz:'जाँचिए',check:'जाँचें',ans:'आपका उत्तर',blocked:'माइक बंद है। ब्राउज़र में अनुमति दें, या सवाल लिखें।',
       nosr:'इस ब्राउज़र में बोलकर पूछना नहीं चलता। Chrome इस्तेमाल करें, या सवाल लिखें।',offline:'ऐप सर्वर से जुड़ नहीं पाया। जाँचिए कि वह चल रहा है।',switching:'अब ब्राउज़र के माइक से सुनूँगा। कृपया दोबारा बोलिए।'}
 };
 const store = {get:k=>{try{return localStorage.getItem(k)}catch{return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
-let health = null, lang = store.get('lang') || 'hi', cls = +(store.get('cls') || 8);
+let health = null, lang = store.get('lang') || 'en', cls = +(store.get('cls') || 8);
 let answer = null, audio = null, mode = null, rate = 1, lastSegs = [], lastLang = 'en', curSegs = [], curLang = 'en', curIdx = 0, resumeAt = null, answerSegs = [], cache = {}, speakId = 0, stopFn = null, listening = false;
 const t = k => (TXT[lang] || TXT.en)[k] || TXT.en[k];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -243,7 +244,7 @@ async function getSpeech(target) {
 }
 async function capture(btn, target) {
   if (listening) { stopFn && stopFn(); return null; }
-  stopSpeech();
+  stopSpeech();  // silence any voice first so the mic never records the app's own speech
   listening = true; btn.classList.add('on'); status(t('listening'));
   try { return await getSpeech(target); }
   catch (e) {
@@ -277,6 +278,7 @@ function showOnly(html, plain) {
 }
 function render(d) {
   const hi = d.language_used === 'hi', L = (e, h) => hi ? h : e;
+  const tipsSeen = +(store.get('tips') || 0), tip = tipsSeen < 3; store.set('tips', tipsSeen + 1);  // show the tap-a-sentence tip only for the first few answers
   const segs = [d.topic];
   const para = x => toSegs(x).map(z => `<span class="s" data-i="${segs.push(z) - 1}" tabindex="0">${esc(z)}</span>`).join(' ');
   const lab = x => `<h3 class="s" data-i="${segs.push(x) - 1}" tabindex="0">${esc(x)}</h3>`;
@@ -286,7 +288,7 @@ function render(d) {
   if (d.visual && d.visual.type === 'flow') h += '<ol class="flow">' + d.visual.steps.map(s => `<li>${esc(s)}</li>`).join('') + '</ol>';
   h += `${lab(L('Example', 'उदाहरण'))}<p>${para(d.real_world_analogy)}</p>
     ${lab(L('Remember', 'याद रखिए'))}<p><b>${para(d.key_takeaway)}</b></p>
-    <p class="src">${d.mode === 'llm' ? 'AI answer' : 'Demo answer'}: ${d.sources.map(s => `${esc(s.subject)}, class ${s.class}`).join(' / ')}<br>${t('hint')}</p></div>`;
+    <p class="src">${d.mode === 'llm' ? 'AI answer' : 'Demo answer'}: ${d.sources.map(s => `${esc(s.subject)}, class ${s.class}`).join(' / ')}${tip ? '<br>' + esc(t('hint')) : ''}</p></div>`;
   showOnly(h); answerSegs = segs;
   const eq = $('eq');
   if (eq) { if (window.katex) katex.render(d.visual.latex, eq, {throwOnError: false, displayMode: true}); else eq.textContent = d.visual.latex; }
@@ -298,7 +300,7 @@ function render(d) {
 const toSegs = t => (t.match(/[^.!?।]+[.!?।]*/g) || [t]).map(x => x.trim()).filter(Boolean);
 const joinSegs = segs => segs.map(x => /[.!?।]$/.test(x) ? x : x + '.').join(' ');
 let ttsState = 'idle', ttsToken = 0, ttsKeep = [], afterSpeech = null;
-function runAfter() { const f = afterSpeech; afterSpeech = null; if (f) setTimeout(f, 350); }
+function runAfter() { const f = afterSpeech; afterSpeech = null; if (f) setTimeout(f, 350); }  // runs once, only when speech ends by itself
 function markNow(i) {
   document.querySelectorAll('.s.now').forEach(x => x.classList.remove('now'));
   const el = i == null ? null : document.querySelector(`.s[data-i="${i}"]`);
@@ -306,14 +308,14 @@ function markNow(i) {
 }
 function stopSpeech() {
   speakId++; ttsToken++; if (audio) { audio.pause(); audio = null; }
-  if ('speechSynthesis' in window) { speechSynthesis.cancel(); speechSynthesis.resume(); }
+  if ('speechSynthesis' in window) { speechSynthesis.cancel(); speechSynthesis.resume(); }  // resume() clears Chrome's stuck "paused" state
   mode = null; ttsState = 'idle'; afterSpeech = null; setPlay(false); markNow(null);
 }
 function browserSpeak(segs, l, from = 0) {
   if (!('speechSynthesis' in window)) return;
   const token = ++ttsToken;
   speechSynthesis.cancel(); speechSynthesis.resume();
-  const parts = segs.slice(from);
+  const parts = segs.slice(from);  // one utterance per sentence: long ones get cut off by some Chrome voices
   ttsKeep = parts.map((part, i) => {
     const u = new SpeechSynthesisUtterance(part); u.lang = BCP[l] || 'en-IN'; u.rate = rate;
     u.onstart = () => { if (token === ttsToken) { curIdx = from + i; if (curSegs === answerSegs) markNow(curIdx); } };
@@ -326,8 +328,9 @@ function browserSpeak(segs, l, from = 0) {
   ttsKeep.forEach(u => speechSynthesis.speak(u));
   mode = 'tts'; ttsState = 'playing'; setPlay(true);
 }
+// segs = sentences to read; from = first sentence; time = seconds into the audio clip (server voice); then = runs when speech ends by itself
 async function speak(segs, l, feedback, from = 0, time = 0, then = null) {
-  if (feedback && curSegs === lastSegs && lastSegs.length) {
+  if (feedback && curSegs === lastSegs && lastSegs.length) {  // quiz feedback is interrupting the answer: remember where
     const active = mode === 'audio' ? audio && !audio.ended : mode === 'tts' && ttsState !== 'idle';
     if (active) resumeAt = {idx: curIdx, time: audio ? audio.currentTime : 0};
   }
@@ -355,14 +358,14 @@ async function speak(segs, l, feedback, from = 0, time = 0, then = null) {
 }
 $('play').onclick = () => {
   if (mode === 'audio' && audio && !audio.ended) audio.paused ? audio.play() : audio.pause();
-  else if (mode === 'tts' && ttsState === 'playing') { ttsToken++; speechSynthesis.cancel(); ttsState = 'paused'; setPlay(false); }
-  else if (mode === 'tts' && ttsState === 'paused') browserSpeak(curSegs, curLang, curIdx);
-  else if (lastSegs.length) { const r = resumeAt; speak(lastSegs, lastLang, false, r ? r.idx : 0, r ? r.time : 0); }
+  else if (mode === 'tts' && ttsState === 'playing') { ttsToken++; speechSynthesis.cancel(); ttsState = 'paused'; setPlay(false); }  // pause = stop and remember the sentence (Android cannot truly pause speech)
+  else if (mode === 'tts' && ttsState === 'paused') browserSpeak(curSegs, curLang, curIdx);  // resume from the start of that sentence
+  else if (lastSegs.length) { const r = resumeAt; speak(lastSegs, lastLang, false, r ? r.idx : 0, r ? r.time : 0); }  // finished, or interrupted earlier: continue from there
 };
 function startFrom(e) { const el = e.target.closest('.s'); if (el && answer) speak(answerSegs, answer.language_used, false, +el.dataset.i); }
 $('cards').onclick = startFrom;
 $('cards').onkeydown = e => { if (e.key === 'Enter') startFrom(e); };
-[0.5, 0.75, 1, 1.25, 1.5].forEach(x => {
+[0.5, 0.75, 1, 1.25, 1.5].forEach(x => {  // 0.5x, 1x and 1.5x sit on the bar; the rest live in the menu
   const b = document.createElement('button'); b.textContent = x === 1 ? '1x' : x + 'x';
   b.setAttribute('aria-label', 'Speed ' + x); b.className = 'spd' + (x === 1 ? ' sel' : '');
   b.onclick = () => {
@@ -397,7 +400,7 @@ $('qmic').onclick = async () => { revealQuiz(); const text = await capture($('qm
 let userScrolledAt = 0;
 ['wheel', 'touchmove'].forEach(ev => window.addEventListener(ev, () => { userScrolledAt = Date.now(); }, {passive: true}));
 function follow(el) { if (Date.now() - userScrolledAt > 4000) el.scrollIntoView({behavior: 'smooth', block: 'center'}); }
-function followAudio(segs, from) {
+function followAudio(segs, from) {  // server audio has no sentence timings: estimate the sentence from time and text length
   if (!audio || !audio.duration || curSegs !== answerSegs) return;
   const parts = segs.slice(from); let at = audio.currentTime / audio.duration * parts.reduce((n, x) => n + x.length + 1, 0), i = 0;
   while (i < parts.length - 1 && at > parts[i].length + 1) { at -= parts[i].length + 1; i++; }
@@ -407,11 +410,11 @@ function followAudio(segs, from) {
 /* ---------- screens, quiz flow, feedback ---------- */
 let lastQuestion = '', quizPrompted = false, fbReason = '';
 function toast(msg) { const x = $('toast'); x.textContent = msg; x.classList.add('show'); setTimeout(() => x.classList.remove('show'), 2400); }
-function showAnswerScreen(q) {
+function showAnswerScreen(q) {  // the question is asked: hide the ask screen, show the answer with the bottom buttons
   lastQuestion = q; quizPrompted = false; document.body.classList.add('answered');
   $('qtext').textContent = q; $('qbar').hidden = false; $('dock').hidden = false; window.scrollTo({top: 0, behavior: 'smooth'});
 }
-function askNext() {
+function askNext() {  // back to the ask screen
   stopSpeech(); document.body.classList.remove('answered'); $('qbar').hidden = true; $('dock').hidden = true;
   $('answer').hidden = true; $('q').value = ''; status(''); window.scrollTo({top: 0}); buildChips();
 }
@@ -438,12 +441,12 @@ $('fbcancel').onclick = () => { $('fbpage').hidden = true; };
 $('fbmic').onclick = async () => { const text = await capture($('fbmic'), $('fbtext')); if (text) $('fbtext').value = text; };
 $('fbsend').onclick = async () => { await sendFeedback('down', TXT.en[fbReason] || '', $('fbtext').value); $('fbform').hidden = true; $('fbdone').hidden = false; };
 
-const revealQuiz = () => $('quiz').scrollIntoView({behavior: 'smooth', block: 'end'});
-$('qspeak').onclick = () => {
+const revealQuiz = () => $('quiz').scrollIntoView({behavior: 'smooth', block: 'end'});  // bring the whole quiz card above the bottom buttons
+$('qspeak').onclick = () => {  // the question is only read when the student asks
   if (!answer) return; revealQuiz(); const l = answer.language_used;
   speak([(TXT[l] || TXT.en).quiz + '.', ...toSegs(answer.active_recall_question)], l, true, 0, 0, () => { if (!listening) $('qmic').click(); });
 };
-let wakeLock = null;
+let wakeLock = null;  // keep the screen on while an answer is playing
 async function keepAwake(on) {
   try {
     if (on && 'wakeLock' in navigator && !wakeLock) { wakeLock = await navigator.wakeLock.request('screen'); wakeLock.addEventListener('release', () => { wakeLock = null; }); }
@@ -459,7 +462,7 @@ const NATIVE = {hi: 'हिन्दी (Hindi)', en: 'English', ta: 'தமி�
 const savedMsg = () => `${t('saved')}: ${(NATIVE[lang] || lang).split(' (')[0]} · ${lang === 'hi' ? 'कक्षा' : 'Class'} ${cls}`;
 const subj = x => lang === 'hi' ? ({Science: 'विज्ञान', Maths: 'गणित', Geography: 'भूगोल'}[x] || x) : x;
 const busy = on => document.querySelectorAll('#mic,#dockMic').forEach(b => b.classList.toggle('busy', on));
-function setPill() {
+function setPill() {  // the technical notes become one small pill; tap it for the full explanation
   if (!health) return;
   $('pill').innerHTML = `<span class="ico">i</span>${health.demo_mode ? 'Demo mode' : 'Live'} · ${health.tts.ready ? 'Sarvam voice' : 'Browser voice'}`;
   $('pillInfo').textContent = health.notices.join(' '); $('pillInfo').hidden = true;
@@ -467,7 +470,7 @@ function setPill() {
 $('pill').onclick = () => { $('pillInfo').hidden = !$('pillInfo').hidden; };
 
 $('qa').addEventListener('focus', () => setTimeout(revealQuiz, 300));
-['q', 'qa', 'fbtext'].forEach(id => {
+['q', 'qa', 'fbtext'].forEach(id => {  // while typing, hide the bottom buttons so the keyboard has room
   $(id).addEventListener('focus', () => document.body.classList.add('typing'));
   $(id).addEventListener('blur', () => document.body.classList.remove('typing'));
 });
@@ -476,9 +479,9 @@ $('qa').addEventListener('focus', () => setTimeout(revealQuiz, 300));
 async function init() {
   try { health = await (await fetch('/api/health')).json(); } catch { status(t('offline')); }
   let codes = health ? Object.keys(health.languages) : ['hi', 'en'];
-  if (!health || !health.llm.ready) codes = codes.filter(c => c === 'hi' || c === 'en');
-  codes.sort((x, y) => (y === 'hi') - (x === 'hi'));
-  if (!codes.includes(lang)) lang = 'hi';
+  if (!health || !health.llm.ready) codes = codes.filter(c => c === 'hi' || c === 'en');  // until a language has lessons, offer only those that do
+  codes.sort((x, y) => (y === 'en') - (x === 'en'));  // English first
+  if (!codes.includes(lang)) lang = 'en';
   $('lang').innerHTML = codes.map(c => `<option value="${c}">${NATIVE[c] || c}</option>`).join('');
   $('cls').innerHTML = [6, 7, 8, 9, 10].map(n => `<option value="${n}">Class ${n}</option>`).join('');
   $('lang').value = lang; $('cls').value = cls;
