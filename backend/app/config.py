@@ -93,7 +93,7 @@ def settings() -> Settings:
         llm_base_url=base,
         llm_model=model,
         stt_model=_env("STT_MODEL") or "saarika:v2.5",
-        tts_model=_env("TTS_MODEL") or "bulbul:v2",
-        tts_speaker=_env("TTS_SPEAKER") or "anushka",
+        tts_model=_env("TTS_MODEL") or "bulbul:v3",
+        tts_speaker=_env("TTS_SPEAKER") or "priya",
         cors_origins=origins,
     )
