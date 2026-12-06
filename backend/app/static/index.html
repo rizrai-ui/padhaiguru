@@ -12,51 +12,57 @@
 :root{--bg:#eef3f1;--bg2:#e3ece9;--ink:#1d3b3f;--mute:#4f666a;--card:#fafcfb;--line:#d2e1dc;--acc:#f1b863;--onacc:#3a2606;--margin:#7fb5a5;--ok:#2f7a57;--bad:#b4513f}
 @media(prefers-color-scheme:dark){:root{--bg:#0d1d22;--bg2:#091418;--ink:#e6f1ee;--mute:#8fa9ad;--card:#142a31;--line:#24424b;--acc:#f4c47a;--margin:#4f8f80;--ok:#6fd0a2;--bad:#f09a86}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans Devanagari","Segoe UI",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Noto Sans Devanagari","Segoe UI",system-ui,sans-serif}
 main{max-width:640px;margin:0 auto;padding:16px 16px 48px}
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 h1{font-size:1.35rem;margin:0}
 .set{display:flex;gap:8px}
 select,input,button{font:inherit;color:inherit}
 select,input{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
-.hero{margin-top:20px;padding:28px 16px 20px;text-align:center;border-radius:18px;background:var(--card);border:1px solid var(--line);background-image:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--acc) 14%,transparent),transparent 62%)}
+.hero{margin-top:16px;padding:26px 16px 20px;text-align:center;border-radius:18px;background:var(--card);border:1px solid var(--line);background-image:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--acc) 12%,transparent),transparent 62%)}
 .hero p{margin:0 0 18px;font-size:1.1rem;font-weight:600;text-align:center}
-#mic{width:112px;height:112px;border-radius:50%;border:0;background:var(--acc);color:var(--onacc);cursor:pointer;display:grid;place-items:center;margin:0 auto;position:relative;box-shadow:0 10px 32px color-mix(in srgb,var(--acc) 50%,transparent)}
+#mic{width:112px;height:112px;border-radius:50%;border:0;background:var(--acc);color:var(--onacc);cursor:pointer;display:grid;place-items:center;margin:0 auto;position:relative;box-shadow:0 8px 24px color-mix(in srgb,var(--acc) 36%,transparent)}
 #mic svg{width:48px;height:48px}
 #mic.on::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid var(--acc);animation:ring 1.2s ease-out infinite}
 @keyframes ring{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
 @media(prefers-reduced-motion:reduce){#mic.on::after{animation:none}}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-#status{min-height:1.6em;margin:14px 0 0;color:var(--mute)}
+#micHint{margin:10px 0 0;font-size:.82rem;font-weight:500!important;color:var(--mute)}
+#status{min-height:1.5em;margin:10px 0 0;font-size:.92rem;color:var(--mute)}
 .ask{display:flex;gap:8px;margin-top:12px}.ask input{flex:1;min-width:0}
 .btn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:8px 14px;cursor:pointer}
 .btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 #notice{margin-top:12px;font-size:.85rem;color:var(--mute)}
 #answer{margin-top:20px}
-.card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--margin);border-radius:14px;padding:4px 18px 14px;margin-bottom:14px}
-.card h2{font-size:1.25rem;margin:14px 0 4px}.card h3{font-size:.95rem;margin:14px 0 0;color:var(--mute)}.card p{margin:2px 0}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--margin);border-radius:14px;padding:8px 18px 16px;margin-bottom:14px}
+.card h2{font-size:1.25rem;margin:12px 0 6px}
+.card h3{font-size:.95rem;margin:16px 0 4px;color:var(--mute)}
+.card p{margin:4px 0 8px}
 .vis{margin-top:10px;overflow-x:auto;text-align:center}
 .flow{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px 4px;align-items:center}
 .flow li{border:1px solid var(--line);border-radius:999px;padding:4px 12px}
 .flow li+li::before{content:"\2192";margin-right:8px;color:var(--mute)}
-.src{font-size:.8rem;color:var(--mute)}
+.src{font-size:.78rem;line-height:1.5;color:var(--mute)}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .speeds{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .speeds button{background:var(--card);border:0;padding:8px 10px;cursor:pointer;border-right:1px solid var(--line)}
-.speeds button:last-child{border:0}.speeds button.sel{background:var(--ink);color:var(--bg)}
+.speeds button:last-child{border:0}
+.speeds button.sel{background:var(--acc);color:var(--onacc);font-weight:700}
+#quiz{border-left-color:var(--acc)}
 #quiz .ask{align-items:center}
 .mini{width:44px;height:44px;border-radius:50%;border:0;background:var(--acc);color:var(--onacc);cursor:pointer;flex:none}
 .mini.on{outline:3px solid var(--ink)}
 #fb.ok{color:var(--ok)}#fb.bad{color:var(--bad)}#fb{font-weight:600}
-.s{cursor:pointer;border-radius:4px}.s:hover{background:color-mix(in srgb,var(--acc) 30%,transparent)}.s.now{background:color-mix(in srgb,var(--acc) 45%,transparent)}
+.s{cursor:pointer;border-radius:4px}.s:hover{background:color-mix(in srgb,var(--acc) 26%,transparent)}.s.now{background:color-mix(in srgb,var(--acc) 40%,transparent)}
 html,body{min-height:100%}
 main{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:14px 16px calc(24px + env(safe-area-inset-bottom))}
 body.answered main{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
 header{flex-wrap:nowrap}h1{font-size:1.2rem}select{padding:8px;font-size:15px}
-.hero{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;margin-top:14px}.hero .ask{width:100%}
-#mic{width:min(46vw,190px);height:min(46vw,190px)}#mic svg{width:42%;height:42%}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;justify-content:center}
-.chips button,.reasons button{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
+.hero{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;margin-top:12px}.hero .ask{width:100%}
+#mic{width:min(44vw,180px);height:min(44vw,180px)}#mic svg{width:42%;height:42%}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px;width:100%}
+.chips .chips-head{grid-column:1/-1;width:100%;text-align:center}
+.reasons button{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
 body.answered .hero,body.answered .chips,body.answered #notice{display:none}
 #qbar{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 8px 8px 14px;margin-top:12px}
 #qtext{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -78,10 +84,10 @@ body.answered .hero,body.answered .chips,body.answered #notice{display:none}
 .bar .btn,.speeds button{min-height:42px;padding:6px 10px;font-size:14px}#moreBtn{margin-left:auto}
 #more{position:absolute;right:0;top:100%;z-index:6;display:flex;flex-direction:row;gap:6px;padding:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 #menuSpeeds{display:flex;gap:6px}#menuSpeeds button,#more>button{flex:1;min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 12px;cursor:pointer}
-.spd.sel{background:var(--ink)!important;color:var(--bg)}
+.spd.sel{background:var(--acc)!important;color:var(--onacc);font-weight:700}
 .qhead{display:flex;align-items:center;justify-content:space-between}.qhead .btn{min-height:40px;padding:4px 12px}
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--bg),var(--bg2))}
-header{flex-direction:column;justify-content:center;align-items:center;gap:12px;text-align:center}
+header{flex-direction:column;justify-content:center;align-items:center;gap:10px;text-align:center}
 h1{font-size:2.1rem;font-weight:800;letter-spacing:-.5px;line-height:1.1;margin:4px 0 0}h1 b{color:var(--acc);font-weight:800}
 .set{justify-content:center}
 #dock{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;justify-content:normal;padding-left:22px;padding-right:22px}
@@ -93,16 +99,16 @@ body.answered #brand img{height:34px;border-radius:9px}body.answered #brand h1{f
 body.answered .bar{top:52px}
 #brand{gap:12px}#brand img{box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 16%,transparent),0 6px 18px rgba(0,0,0,.28)}
 body.answered #brand{gap:14px}h1{letter-spacing:-.2px}
-.pill{display:inline-flex;align-items:center;gap:8px;margin:14px auto 0;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);color:var(--mute);font-size:.85rem;cursor:pointer}
+.pill{display:inline-flex;align-items:center;gap:8px;margin:14px auto 0;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);color:var(--mute);font-size:.82rem;cursor:pointer}
 .ico{width:18px;height:18px;border-radius:50%;border:1px solid currentColor;display:inline-grid;place-items:center;font-size:.7rem;font-weight:700}
-#notice{text-align:center}#pillInfo{margin:10px auto 0;max-width:520px;text-align:left;font-size:.85rem;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+#notice{text-align:center}#pillInfo{margin:10px auto 0;max-width:520px;text-align:left;font-size:.82rem;color:var(--mute);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .hero{border-color:color-mix(in srgb,var(--ink) 14%,transparent)}
 .hero .ask input,.hero .ask .btn{height:50px;border-radius:12px}
 .ask input:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 35%,transparent)}
 input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
-.chips .src{color:color-mix(in srgb,var(--ink) 70%,transparent);font-size:.9rem}
-.chips button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border-radius:16px;transition:border-color .15s,transform .15s}
+.chips button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;width:100%;min-height:58px;padding:10px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-align:left;cursor:pointer;transition:border-color .15s,transform .15s}
 .chips button:hover{border-color:var(--acc);transform:translateY(-1px)}
+.chip-title{font-size:.95rem;line-height:1.35;font-weight:500}
 .tag{font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
 #mic.busy::before,#dockMic.busy::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid transparent;border-top-color:var(--acc);animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -125,6 +131,7 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 <section class="hero">
   <p id="tap"></p>
   <button id="mic" aria-label="Speak your question"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm6-4a6 6 0 0 1-12 0H4a8 8 0 0 0 7 7.93V22h2v-3.07A8 8 0 0 0 20 11z"/></svg></button>
+  <p id="micHint"></p>
   <p id="status" role="status" style="display:block;padding:0"></p>
   <div class="ask"><input id="q" aria-label="Your question"><button class="btn" id="go"></button></div>
 </section>
@@ -154,7 +161,6 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 <nav id="dock" hidden aria-label="Actions">
   <button id="dockMic" aria-label="Ask another question"><svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm6-4a6 6 0 0 1-12 0H4a8 8 0 0 0 7 7.93V22h2v-3.07A8 8 0 0 0 20 11z"/></svg></button>
   <button id="play" aria-label="Play"></button>
-  
   <div class="fbg"><button id="up" aria-label="Good answer">&#128077;</button><button id="down" aria-label="Not helpful">&#128078;</button></div>
 </nav>
 <div id="toast" role="status"></div>
@@ -170,11 +176,11 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 const $ = id => document.getElementById(id);
 const BCP = {en:'en-IN',hi:'hi-IN',ta:'ta-IN',te:'te-IN',bn:'bn-IN',mr:'mr-IN',gu:'gu-IN',kn:'kn-IN',ml:'ml-IN',pa:'pa-IN'};
 const TXT = {
-  en:{hint:'Tip: tap any sentence to hear it from there.',quizopt:'Quick check (optional)',skip:'Skip, ask next question',nextq:'Ask next question',askagain:'Ask again',thanks:'Thanks for your feedback',fbtitle:'What went wrong?',fbsend:'Send',fbcancel:'Cancel',fbhelp:'Tell us more: speak or type (optional)',r1:'Not what I asked',r2:'Hard to follow',r3:'Too easy',r4:'Wrong or confusing',r5:'Could not hear it well',tryask:'Try asking about:',saved:'Saved',tap:'Tap the mic and ask your doubt',listening:'Listening… speak your doubt',thinking:'Looking through the lesson notes…',ask:'Ask',ph:'Or type your question here',
+  en:{hint:'Tip: tap any sentence to hear it from there.',mhint:'Tap to speak · Voice or text',quizopt:'Quick check (optional)',skip:'Skip, ask next question',nextq:'Ask next question',askagain:'Ask again',thanks:'Thanks for your feedback',fbtitle:'What went wrong?',fbsend:'Send',fbcancel:'Cancel',fbhelp:'Tell us more: speak or type (optional)',r1:'Not what I asked',r2:'Hard to follow',r3:'Too easy',r4:'Wrong or confusing',r5:'Could not hear it well',tryask:'Try asking about:',saved:'Saved',tap:'Tap the mic and ask your doubt',listening:'Listening… speak your doubt',thinking:'Looking through the lesson notes…',ask:'Ask',ph:'Or type your question here',
       unclear:"I couldn't hear that clearly. Please say it again.",play:'Play',pause:'Pause',copy:'Copy',copied:'Copied',hide:'Hide text',show:'Show text',
       expl:'Explanation',ex:'Example',rem:'Remember',quiz:'Quick check',check:'Check',ans:'Your answer',blocked:'Microphone is blocked. Allow it in your browser, or type your question.',
       nosr:'This browser cannot recognise speech. Use Chrome, or type your question.',offline:'Cannot reach the app server. Check that it is running.',switching:'Switching to the browser microphone. Please speak again.'},
-  hi:{hint:'सुझाव: किसी भी वाक्य को दबाइए, वहीं से सुनाई देगा।',quizopt:'जाँचिए (ज़रूरी नहीं)',skip:'छोड़िए, अगला सवाल पूछिए',nextq:'अगला सवाल पूछिए',askagain:'फिर पूछिए',thanks:'आपके सुझाव के लिए धन्यवाद',fbtitle:'क्या गड़बड़ थी?',fbsend:'भेजिए',fbcancel:'रद्द करें',fbhelp:'थोड़ा और बताइए: बोलकर या लिखकर (ज़रूरी नहीं)',r1:'मैंने कुछ और पूछा था',r2:'समझना मुश्किल',r3:'बहुत आसान',r4:'गलत या उलझा हुआ',r5:'आवाज़ ठीक से नहीं सुनी',tryask:'इनके बारे में पूछिए:',saved:'सेव हुआ',tap:'माइक दबाकर अपना सवाल पूछिए',listening:'सुन रहा हूँ… अपना सवाल बोलिए',thinking:'पाठ के नोट्स में ढूँढ रहा हूँ…',ask:'पूछिए',ph:'या यहाँ सवाल लिखिए',
+  hi:{hint:'सुझाव: किसी भी वाक्य को दबाइए, वहीं से सुनाई देगा।',mhint:'बोलने के लिए दबाएँ · आवाज़ या लिखकर',quizopt:'जाँचिए (ज़रूरी नहीं)',skip:'छोड़िए, अगला सवाल पूछिए',nextq:'अगला सवाल पूछिए',askagain:'फिर पूछिए',thanks:'आपके सुझाव के लिए धन्यवाद',fbtitle:'क्या गड़बड़ थी?',fbsend:'भेजिए',fbcancel:'रद्द करें',fbhelp:'थोड़ा और बताइए: बोलकर या लिखकर (ज़रूरी नहीं)',r1:'मैंने कुछ और पूछा था',r2:'समझना मुश्किल',r3:'बहुत आसान',r4:'गलत या उलझा हुआ',r5:'आवाज़ ठीक से नहीं सुनी',tryask:'इनके बारे में पूछिए:',saved:'सेव हुआ',tap:'माइक दबाकर अपना सवाल पूछिए',listening:'सुन रहा हूँ… अपना सवाल बोलिए',thinking:'पाठ के नोट्स में ढूँढ रहा हूँ…',ask:'पूछिए',ph:'या यहाँ सवाल लिखिए',
       unclear:'आवाज़ साफ़ नहीं आई। कृपया दोबारा बोलिए।',play:'चलाइए',pause:'रोकिए',copy:'कॉपी',copied:'कॉपी हो गया',hide:'छिपाइए',show:'दिखाइए',
       expl:'समझिए',ex:'उदाहरण',rem:'याद रखिए',quiz:'जाँचिए',check:'जाँचें',ans:'आपका उत्तर',blocked:'माइक बंद है। ब्राउज़र में अनुमति दें, या सवाल लिखें।',
       nosr:'इस ब्राउज़र में बोलकर पूछना नहीं चलता। Chrome इस्तेमाल करें, या सवाल लिखें।',offline:'ऐप सर्वर से जुड़ नहीं पाया। जाँचिए कि वह चल रहा है।',switching:'अब ब्राउज़र के माइक से सुनूँगा। कृपया दोबारा बोलिए।'}
@@ -187,7 +193,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const status = s => { $('status').textContent = s; if (s && document.body.classList.contains('answered')) toast(s); };
 
 function applyLabels() {
-  $('tap').textContent = t('tap'); $('go').textContent = t('ask'); $('q').placeholder = t('ph');
+  $('tap').textContent = t('tap'); $('micHint').textContent = t('mhint'); $('go').textContent = t('ask'); $('q').placeholder = t('ph');
   $('copy').textContent = t('copy'); $('check').textContent = t('check'); $('qa').placeholder = t('ans');
   $('toggle').textContent = $('cards').hidden ? t('show') : t('hide'); $('qlabel').textContent = t('quiz'); $('qedit').textContent = t('askagain'); $('fbtitle').textContent = t('fbtitle'); $('fbhelp').textContent = t('fbhelp');
   $('fbsend').textContent = t('fbsend'); $('fbcancel').textContent = t('fbcancel'); $('fbthanks').textContent = t('thanks'); $('fbnext').textContent = t('nextq');
@@ -237,7 +243,7 @@ async function getSpeech(target) {
 }
 async function capture(btn, target) {
   if (listening) { stopFn && stopFn(); return null; }
-  stopSpeech();  // silence any voice first so the mic never records the app's own speech
+  stopSpeech();
   listening = true; btn.classList.add('on'); status(t('listening'));
   try { return await getSpeech(target); }
   catch (e) {
@@ -292,7 +298,7 @@ function render(d) {
 const toSegs = t => (t.match(/[^.!?।]+[.!?।]*/g) || [t]).map(x => x.trim()).filter(Boolean);
 const joinSegs = segs => segs.map(x => /[.!?।]$/.test(x) ? x : x + '.').join(' ');
 let ttsState = 'idle', ttsToken = 0, ttsKeep = [], afterSpeech = null;
-function runAfter() { const f = afterSpeech; afterSpeech = null; if (f) setTimeout(f, 350); }  // runs once, only when speech ends by itself
+function runAfter() { const f = afterSpeech; afterSpeech = null; if (f) setTimeout(f, 350); }
 function markNow(i) {
   document.querySelectorAll('.s.now').forEach(x => x.classList.remove('now'));
   const el = i == null ? null : document.querySelector(`.s[data-i="${i}"]`);
@@ -300,14 +306,14 @@ function markNow(i) {
 }
 function stopSpeech() {
   speakId++; ttsToken++; if (audio) { audio.pause(); audio = null; }
-  if ('speechSynthesis' in window) { speechSynthesis.cancel(); speechSynthesis.resume(); }  // resume() clears Chrome's stuck "paused" state
+  if ('speechSynthesis' in window) { speechSynthesis.cancel(); speechSynthesis.resume(); }
   mode = null; ttsState = 'idle'; afterSpeech = null; setPlay(false); markNow(null);
 }
 function browserSpeak(segs, l, from = 0) {
   if (!('speechSynthesis' in window)) return;
   const token = ++ttsToken;
   speechSynthesis.cancel(); speechSynthesis.resume();
-  const parts = segs.slice(from);  // one utterance per sentence: long ones get cut off by some Chrome voices
+  const parts = segs.slice(from);
   ttsKeep = parts.map((part, i) => {
     const u = new SpeechSynthesisUtterance(part); u.lang = BCP[l] || 'en-IN'; u.rate = rate;
     u.onstart = () => { if (token === ttsToken) { curIdx = from + i; if (curSegs === answerSegs) markNow(curIdx); } };
@@ -320,9 +326,8 @@ function browserSpeak(segs, l, from = 0) {
   ttsKeep.forEach(u => speechSynthesis.speak(u));
   mode = 'tts'; ttsState = 'playing'; setPlay(true);
 }
-// segs = sentences to read; from = first sentence; time = seconds into the audio clip (server voice)
 async function speak(segs, l, feedback, from = 0, time = 0, then = null) {
-  if (feedback && curSegs === lastSegs && lastSegs.length) {  // quiz feedback is interrupting the answer: remember where
+  if (feedback && curSegs === lastSegs && lastSegs.length) {
     const active = mode === 'audio' ? audio && !audio.ended : mode === 'tts' && ttsState !== 'idle';
     if (active) resumeAt = {idx: curIdx, time: audio ? audio.currentTime : 0};
   }
@@ -350,14 +355,14 @@ async function speak(segs, l, feedback, from = 0, time = 0, then = null) {
 }
 $('play').onclick = () => {
   if (mode === 'audio' && audio && !audio.ended) audio.paused ? audio.play() : audio.pause();
-  else if (mode === 'tts' && ttsState === 'playing') { ttsToken++; speechSynthesis.cancel(); ttsState = 'paused'; setPlay(false); }  // pause = stop, remember the sentence
-  else if (mode === 'tts' && ttsState === 'paused') browserSpeak(curSegs, curLang, curIdx);  // resume from the start of that sentence
-  else if (lastSegs.length) { const r = resumeAt; speak(lastSegs, lastLang, false, r ? r.idx : 0, r ? r.time : 0); }  // continue where the answer was interrupted
+  else if (mode === 'tts' && ttsState === 'playing') { ttsToken++; speechSynthesis.cancel(); ttsState = 'paused'; setPlay(false); }
+  else if (mode === 'tts' && ttsState === 'paused') browserSpeak(curSegs, curLang, curIdx);
+  else if (lastSegs.length) { const r = resumeAt; speak(lastSegs, lastLang, false, r ? r.idx : 0, r ? r.time : 0); }
 };
 function startFrom(e) { const el = e.target.closest('.s'); if (el && answer) speak(answerSegs, answer.language_used, false, +el.dataset.i); }
 $('cards').onclick = startFrom;
 $('cards').onkeydown = e => { if (e.key === 'Enter') startFrom(e); };
-[0.5, 0.75, 1, 1.25, 1.5].forEach(x => {  // 0.5x, 1x and 1.5x sit on the bar; the rest live in the menu
+[0.5, 0.75, 1, 1.25, 1.5].forEach(x => {
   const b = document.createElement('button'); b.textContent = x === 1 ? '1x' : x + 'x';
   b.setAttribute('aria-label', 'Speed ' + x); b.className = 'spd' + (x === 1 ? ' sel' : '');
   b.onclick = () => {
@@ -392,7 +397,7 @@ $('qmic').onclick = async () => { revealQuiz(); const text = await capture($('qm
 let userScrolledAt = 0;
 ['wheel', 'touchmove'].forEach(ev => window.addEventListener(ev, () => { userScrolledAt = Date.now(); }, {passive: true}));
 function follow(el) { if (Date.now() - userScrolledAt > 4000) el.scrollIntoView({behavior: 'smooth', block: 'center'}); }
-function followAudio(segs, from) {  // server audio has no sentence timings: estimate the sentence from time and text length
+function followAudio(segs, from) {
   if (!audio || !audio.duration || curSegs !== answerSegs) return;
   const parts = segs.slice(from); let at = audio.currentTime / audio.duration * parts.reduce((n, x) => n + x.length + 1, 0), i = 0;
   while (i < parts.length - 1 && at > parts[i].length + 1) { at -= parts[i].length + 1; i++; }
@@ -402,11 +407,11 @@ function followAudio(segs, from) {  // server audio has no sentence timings: est
 /* ---------- screens, quiz flow, feedback ---------- */
 let lastQuestion = '', quizPrompted = false, fbReason = '';
 function toast(msg) { const x = $('toast'); x.textContent = msg; x.classList.add('show'); setTimeout(() => x.classList.remove('show'), 2400); }
-function showAnswerScreen(q) {  // the question is asked: hide the ask screen, show the answer with the bottom dock
+function showAnswerScreen(q) {
   lastQuestion = q; quizPrompted = false; document.body.classList.add('answered');
   $('qtext').textContent = q; $('qbar').hidden = false; $('dock').hidden = false; window.scrollTo({top: 0, behavior: 'smooth'});
 }
-function askNext() {  // back to the ask screen
+function askNext() {
   stopSpeech(); document.body.classList.remove('answered'); $('qbar').hidden = true; $('dock').hidden = true;
   $('answer').hidden = true; $('q').value = ''; status(''); window.scrollTo({top: 0}); buildChips();
 }
@@ -415,7 +420,7 @@ const rememberTopic = n => store.set('recent', JSON.stringify([n, ...recent().fi
 async function buildChips() {
   let items = [];
   try { items = (await (await fetch(`/api/suggestions?class_level=${cls}&lang=${lang}&recent=${recent().slice(0, 2).join(',')}`)).json()).topics; } catch {}
-  $('chips').innerHTML = `<span class="src" style="width:100%;text-align:center">${esc(t('tryask'))}</span>` + items.map(x => `<button data-q="${esc(x.topic)}"><span class="tag">${esc(subj(x.subject))}</span>${esc(x.topic)}</button>`).join('');
+  $('chips').innerHTML = `<span class="src chips-head">${esc(t('tryask'))}</span>` + items.map(x => `<button data-q="${esc(x.topic)}"><span class="tag">${esc(subj(x.subject))}</span><span class="chip-title">${esc(x.topic)}</span></button>`).join('');
 }
 function sendFeedback(rating, reason, comment) {
   const a = answer || {};
@@ -433,12 +438,12 @@ $('fbcancel').onclick = () => { $('fbpage').hidden = true; };
 $('fbmic').onclick = async () => { const text = await capture($('fbmic'), $('fbtext')); if (text) $('fbtext').value = text; };
 $('fbsend').onclick = async () => { await sendFeedback('down', TXT.en[fbReason] || '', $('fbtext').value); $('fbform').hidden = true; $('fbdone').hidden = false; };
 
-const revealQuiz = () => $('quiz').scrollIntoView({behavior: 'smooth', block: 'end'});  // bring the whole quiz card above the bottom buttons
-$('qspeak').onclick = () => {  // the question is only read when the student asks
+const revealQuiz = () => $('quiz').scrollIntoView({behavior: 'smooth', block: 'end'});
+$('qspeak').onclick = () => {
   if (!answer) return; revealQuiz(); const l = answer.language_used;
   speak([(TXT[l] || TXT.en).quiz + '.', ...toSegs(answer.active_recall_question)], l, true, 0, 0, () => { if (!listening) $('qmic').click(); });
 };
-let wakeLock = null;  // keep the screen on while an answer is playing
+let wakeLock = null;
 async function keepAwake(on) {
   try {
     if (on && 'wakeLock' in navigator && !wakeLock) { wakeLock = await navigator.wakeLock.request('screen'); wakeLock.addEventListener('release', () => { wakeLock = null; }); }
@@ -454,7 +459,7 @@ const NATIVE = {hi: 'हिन्दी (Hindi)', en: 'English', ta: 'தமி�
 const savedMsg = () => `${t('saved')}: ${(NATIVE[lang] || lang).split(' (')[0]} · ${lang === 'hi' ? 'कक्षा' : 'Class'} ${cls}`;
 const subj = x => lang === 'hi' ? ({Science: 'विज्ञान', Maths: 'गणित', Geography: 'भूगोल'}[x] || x) : x;
 const busy = on => document.querySelectorAll('#mic,#dockMic').forEach(b => b.classList.toggle('busy', on));
-function setPill() {  // the technical notes become one small pill; tap it for the full explanation
+function setPill() {
   if (!health) return;
   $('pill').innerHTML = `<span class="ico">i</span>${health.demo_mode ? 'Demo mode' : 'Live'} · ${health.tts.ready ? 'Sarvam voice' : 'Browser voice'}`;
   $('pillInfo').textContent = health.notices.join(' '); $('pillInfo').hidden = true;
@@ -462,7 +467,7 @@ function setPill() {  // the technical notes become one small pill; tap it for t
 $('pill').onclick = () => { $('pillInfo').hidden = !$('pillInfo').hidden; };
 
 $('qa').addEventListener('focus', () => setTimeout(revealQuiz, 300));
-['q', 'qa', 'fbtext'].forEach(id => {  // while typing, hide the bottom buttons so the keyboard has room
+['q', 'qa', 'fbtext'].forEach(id => {
   $(id).addEventListener('focus', () => document.body.classList.add('typing'));
   $(id).addEventListener('blur', () => document.body.classList.remove('typing'));
 });
@@ -471,7 +476,7 @@ $('qa').addEventListener('focus', () => setTimeout(revealQuiz, 300));
 async function init() {
   try { health = await (await fetch('/api/health')).json(); } catch { status(t('offline')); }
   let codes = health ? Object.keys(health.languages) : ['hi', 'en'];
-  if (!health || !health.llm.ready) codes = codes.filter(c => c === 'hi' || c === 'en');  // demo notes exist only in Hindi and English
+  if (!health || !health.llm.ready) codes = codes.filter(c => c === 'hi' || c === 'en');
   codes.sort((x, y) => (y === 'hi') - (x === 'hi'));
   if (!codes.includes(lang)) lang = 'hi';
   $('lang').innerHTML = codes.map(c => `<option value="${c}">${NATIVE[c] || c}</option>`).join('');
