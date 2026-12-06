@@ -39,8 +39,20 @@ select,input{background:var(--card);border:1px solid var(--line);border-radius:1
 .card h3{font-size:.95rem;margin:16px 0 4px;color:var(--mute)}
 .card p{margin:4px 0 8px}
 .vis{margin-top:10px;overflow-x:auto;text-align:center}
+.vis-player{margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--bg) 65%,var(--card))}
+.vis-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:.82rem;color:var(--mute)}
+.vis-nav{display:flex;align-items:center;gap:6px}
+.vis-nav button{min-width:34px;min-height:34px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-weight:700;padding:0 8px}
+.vis-nav button:disabled{opacity:.4;cursor:default}
+.vis-svg{width:100%;max-width:340px;height:auto;display:block;margin:0 auto}
+.vis-svg text{font-family:inherit;fill:var(--ink)}
+.vis-cap{margin:8px 0 0;font-size:.88rem;font-weight:600;text-align:center;color:var(--ink)}
+.vis-dots{display:flex;justify-content:center;gap:6px;margin-top:8px}
+.vis-dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:var(--line);cursor:pointer}
+.vis-dots button.on{background:var(--acc);transform:scale(1.2)}
 .flow{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px 4px;align-items:center}
-.flow li{border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.flow li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;transition:background .2s,border-color .2s}
+.flow li.now{background:color-mix(in srgb,var(--acc) 35%,transparent);border-color:var(--acc);font-weight:600}
 .flow li+li::before{content:"\2192";margin-right:8px;color:var(--mute)}
 .src{font-size:.78rem;line-height:1.5;color:var(--mute)}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
@@ -284,14 +296,16 @@ function render(d) {
   const lab = x => `<h3 class="s" data-i="${segs.push(x) - 1}" tabindex="0">${esc(x)}</h3>`;
   let h = `<div class="card"><h2 class="s" data-i="0" tabindex="0">${esc(d.topic)}</h2>
     <h3>${L('Explanation', 'समझिए')}</h3><p>${para(d.simple_explanation)}</p>`;
-  if (d.visual && d.visual.type === 'equation') h += '<div class="vis" id="eq"></div>';
-  if (d.visual && d.visual.type === 'flow') h += '<ol class="flow">' + d.visual.steps.map(s => `<li>${esc(s)}</li>`).join('') + '</ol>';
+  if (d.visual && d.visual.scene && SCENES[d.visual.scene]) h += '<div class="vis-player" id="vplayer"></div>';
+  if (d.visual && (d.visual.type === 'equation' || d.visual.latex)) h += '<div class="vis" id="eq"></div>';
+  if (d.visual && d.visual.type === 'flow') h += '<ol class="flow" id="vflow">' + d.visual.steps.map((s, idx) => `<li data-step="${idx}">${esc(s)}</li>`).join('') + '</ol>';
   h += `${lab(L('Example', 'उदाहरण'))}<p>${para(d.real_world_analogy)}</p>
     ${lab(L('Remember', 'याद रखिए'))}<p><b>${para(d.key_takeaway)}</b></p>
     <p class="src">${d.mode === 'llm' ? 'AI answer' : 'Demo answer'}: ${d.sources.map(s => `${esc(s.subject)}, class ${s.class}`).join(' / ')}${tip ? '<br>' + esc(t('hint')) : ''}</p></div>`;
   showOnly(h); answerSegs = segs;
   const eq = $('eq');
   if (eq) { if (window.katex) katex.render(d.visual.latex, eq, {throwOnError: false, displayMode: true}); else eq.textContent = d.visual.latex; }
+  initVisual(d.visual, hi);
   $('player').hidden = false; $('quiz').hidden = false;
   $('qq').textContent = d.active_recall_question; $('qa').value = ''; $('fb').textContent = ''; $('next').textContent = t('skip');
 }
@@ -304,7 +318,124 @@ function runAfter() { const f = afterSpeech; afterSpeech = null; if (f) setTimeo
 function markNow(i) {
   document.querySelectorAll('.s.now').forEach(x => x.classList.remove('now'));
   const el = i == null ? null : document.querySelector(`.s[data-i="${i}"]`);
-  if (el) { el.classList.add('now'); follow(el); }
+  if (el) { el.classList.add('now'); follow(el); syncVisual(i); }
+}
+
+/* ---------- step-by-step visual player (v15) ---------- */
+let visScene = null, visStep = 0, visHi = false;
+const SCENES = {
+  'a-plus-b-square': {
+    steps: [
+      {seg: 1, cap: ['Start with a square of side (a + b)', '(a + b) भुजा वाला बड़ा वर्ग']},
+      {seg: 2, cap: ['Inside: a² square and b² square', 'अंदर दो वर्ग: a² और b²']},
+      {seg: 3, cap: ['Plus two identical rectangles of area ab', 'बाकी दो आयत: हर एक का क्षेत्रफल ab']},
+      {seg: 4, cap: ['Total area: (a + b)² = a² + 2ab + b²', 'कुल क्षेत्रफल: (a + b)² = a² + 2ab + b²']}
+    ],
+    svg(s) {
+      const dim = 'stroke="var(--mute)" stroke-width="1.5"';
+      const a2 = s >= 1 ? 'fill="color-mix(in srgb,var(--margin) 45%,var(--card))"' : 'fill="var(--card)"';
+      const b2 = s >= 1 ? 'fill="color-mix(in srgb,var(--acc) 55%,var(--card))"' : 'fill="var(--card)"';
+      const ab = s >= 2 ? 'fill="color-mix(in srgb,var(--ok) 28%,var(--card))"' : 'fill="var(--card)"';
+      const glow = s >= 3 ? 'stroke="var(--ink)" stroke-width="2.5"' : 'stroke="var(--line)" stroke-width="1.5"';
+      return `<svg class="vis-svg" viewBox="0 0 260 245" role="img" aria-label="(a+b) squared area model">
+        <line x1="44" y1="26" x2="156" y2="26" ${dim}/><text x="100" y="18" text-anchor="middle" font-size="14" font-weight="700">a</text>
+        <line x1="160" y1="26" x2="224" y2="26" ${dim}/><text x="192" y="18" text-anchor="middle" font-size="14" font-weight="700">b</text>
+        <line x1="28" y1="36" x2="28" y2="148" ${dim}/><text x="16" y="96" text-anchor="middle" font-size="14" font-weight="700">a</text>
+        <line x1="28" y1="152" x2="28" y2="216" ${dim}/><text x="16" y="188" text-anchor="middle" font-size="14" font-weight="700">b</text>
+        <rect x="44" y="36" width="114" height="114" rx="4" ${a2} ${glow}/>
+        <rect x="158" y="36" width="66" height="114" rx="4" ${ab} ${glow}/>
+        <rect x="44" y="150" width="114" height="66" rx="4" ${ab} ${glow}/>
+        <rect x="158" y="150" width="66" height="66" rx="4" ${b2} ${glow}/>
+        ${s >= 1 ? '<text x="101" y="98" text-anchor="middle" font-size="20" font-weight="800">a²</text>' : ''}
+        ${s >= 1 ? '<text x="191" y="189" text-anchor="middle" font-size="18" font-weight="800">b²</text>' : ''}
+        ${s >= 2 ? '<text x="191" y="98" text-anchor="middle" font-size="17" font-weight="700">ab</text>' : ''}
+        ${s >= 2 ? '<text x="101" y="189" text-anchor="middle" font-size="17" font-weight="700">ab</text>' : ''}
+        ${s === 0 ? '<text x="134" y="132" text-anchor="middle" font-size="18" font-weight="700">(a + b) × (a + b)</text>' : ''}
+      </svg>`;
+    }
+  },
+  'pythagoras': {
+    steps: [
+      {seg: 1, cap: ['Longest side opposite 90° is hypotenuse c', '90° के सामने सबसे लंबी भुजा कर्ण (c) है']},
+      {seg: 2, cap: ['Square on c equals squares on a and b', 'c का वर्ग = a का वर्ग + b का वर्ग']},
+      {seg: 4, cap: ['Example: 3² + 4² = 9 + 16 = 25 = 5²', 'उदाहरण: 3² + 4² = 9 + 16 = 25 = 5²']},
+      {seg: 6, cap: ['Pythagoras theorem: a² + b² = c²', 'पाइथागोरस प्रमेय: a² + b² = c²']}
+    ],
+    svg(s) {
+      const sq = s >= 1;
+      const ex = s === 2;
+      return `<svg class="vis-svg" viewBox="0 0 280 220" role="img" aria-label="Pythagoras theorem right triangle">
+        ${sq ? `<rect x="44" y="76" width="56" height="72" rx="3" fill="color-mix(in srgb,var(--margin) 35%,var(--card))" stroke="var(--line)" stroke-width="1.5"/>
+          <text x="72" y="116" text-anchor="middle" font-size="13" font-weight="700">${ex ? '3² = 9' : 'a²'}</text>` : ''}
+        ${sq ? `<rect x="100" y="148" width="96" height="56" rx="3" fill="color-mix(in srgb,var(--ok) 25%,var(--card))" stroke="var(--line)" stroke-width="1.5"/>
+          <text x="148" y="180" text-anchor="middle" font-size="13" font-weight="700">${ex ? '4² = 16' : 'b²'}</text>` : ''}
+        ${sq ? `<polygon points="100,76 196,148 238,92 142,20" fill="color-mix(in srgb,var(--acc) 45%,var(--card))" stroke="var(--acc)" stroke-width="2"/>
+          <text x="172" y="88" text-anchor="middle" font-size="14" font-weight="800">${ex ? '5² = 25' : 'c²'}</text>` : ''}
+        <polygon points="100,76 100,148 196,148" fill="color-mix(in srgb,var(--bg) 50%,var(--card))" stroke="var(--ink)" stroke-width="2.5"/>
+        <polyline points="100,136 112,136 112,148" fill="none" stroke="var(--ink)" stroke-width="1.8"/>
+        <line x1="100" y1="76" x2="196" y2="148" stroke="${s === 0 || s === 3 ? 'var(--acc)' : 'var(--ink)'}" stroke-width="${s === 0 ? 4.5 : 3}"/>
+        <text x="${sq ? 106 : 90}" y="${sq ? 120 : 116}" text-anchor="${sq ? 'start' : 'end'}" font-size="13" font-weight="700">${ex ? '3 m' : 'a'}</text>
+        <text x="148" y="${sq ? 142 : 164}" text-anchor="middle" font-size="13" font-weight="700">${ex ? '4 m' : 'b'}</text>
+        <text x="155" y="106" text-anchor="start" font-size="14" font-weight="800">${ex ? '5 m' : 'c'}</text>
+      </svg>`;
+    }
+  },
+  'water-cycle': {
+    steps: [
+      {seg: 2, cap: ['1. Sun heats water → Evaporation', '1. सूरज की गर्मी → वाष्पीकरण']},
+      {seg: 3, cap: ['2. Vapour cools → Condensation (clouds)', '2. भाप ठंडी होकर बादल → संघनन']},
+      {seg: 3, cap: ['3. Drops fall → Rain', '3. बूँदें गिरती हैं → वर्षा']},
+      {seg: 5, cap: ['4. Flows back → Collection in rivers & seas', '4. नदियों व समुद्र में वापसी → संग्रह']}
+    ],
+    svg(s) {
+      const hi = idx => s === idx ? 'var(--acc)' : 'var(--mute)';
+      const op = idx => s === idx ? '1' : '0.35';
+      return `<svg class="vis-svg" viewBox="0 0 280 185" role="img" aria-label="Water cycle diagram">
+        <circle cx="48" cy="40" r="18" fill="var(--acc)" opacity="${s === 0 ? 1 : 0.65}"/>
+        <path d="M18 148 Q75 138 140 148 T265 148 L265 178 L18 178 Z" fill="color-mix(in srgb,var(--margin) 45%,var(--card))" stroke="var(--margin)" stroke-width="1.5"/>
+        <path d="M190 146 L235 95 L268 148 Z" fill="color-mix(in srgb,var(--line) 75%,var(--card))"/>
+        <g opacity="${op(0)}" stroke="${hi(0)}" stroke-width="2.5" fill="none" stroke-linecap="round">
+          <path d="M62 135 Q56 115 64 95"/><path d="M84 135 Q78 115 86 95"/>
+          <polyline points="59,101 64,93 69,101"/><polyline points="81,101 86,93 91,101"/>
+        </g>
+        <g opacity="${op(1)}">
+          <path d="M120 62 Q120 44 138 44 Q146 32 164 36 Q180 34 186 48 Q202 50 200 64 Q198 76 180 76 L132 76 Q118 76 120 62 Z" fill="var(--card)" stroke="${hi(1)}" stroke-width="2.5"/>
+        </g>
+        <g opacity="${op(2)}" stroke="${hi(2)}" stroke-width="2.5" stroke-linecap="round">
+          <line x1="150" y1="84" x2="145" y2="104"/><line x1="170" y1="84" x2="165" y2="104"/><line x1="190" y1="84" x2="185" y2="104"/>
+        </g>
+        <g opacity="${op(3)}" stroke="${hi(3)}" stroke-width="2.5" fill="none" stroke-linecap="round">
+          <path d="M210 132 Q180 144 145 146"/><polyline points="152,141 143,146 152,151"/>
+        </g>
+      </svg>`;
+    }
+  }
+};
+function initVisual(vis, hi) {
+  visScene = vis && vis.scene && SCENES[vis.scene] ? SCENES[vis.scene] : null;
+  visStep = 0; visHi = !!hi;
+  if (visScene) drawVisual();
+  const flow = $('vflow');
+  if (flow) flow.onclick = e => { const li = e.target.closest('li[data-step]'); if (li && visScene) { e.stopPropagation(); visStep = +li.dataset.step; drawVisual(); } };
+}
+function drawVisual() {
+  const box = $('vplayer'); if (!box || !visScene) return;
+  const n = visScene.steps.length, st = visScene.steps[visStep];
+  box.innerHTML = `<div class="vis-head"><span>Step ${visStep + 1} / ${n}</span><div class="vis-nav"><button id="vprev" aria-label="Previous step"${visStep === 0 ? ' disabled' : ''}>&#8249;</button><button id="vnext" aria-label="Next step"${visStep === n - 1 ? ' disabled' : ''}>&#8250;</button></div></div>`
+    + visScene.svg(visStep)
+    + `<p class="vis-cap">${esc(st.cap[visHi ? 1 : 0])}</p>`
+    + `<div class="vis-dots">${visScene.steps.map((_, idx) => `<button data-vs="${idx}" class="${idx === visStep ? 'on' : ''}" aria-label="Step ${idx + 1}"></button>`).join('')}</div>`;
+  $('vprev').onclick = e => { e.stopPropagation(); if (visStep > 0) { visStep--; drawVisual(); } };
+  $('vnext').onclick = e => { e.stopPropagation(); if (visStep < n - 1) { visStep++; drawVisual(); } };
+  box.querySelectorAll('[data-vs]').forEach(b => { b.onclick = e => { e.stopPropagation(); visStep = +b.dataset.vs; drawVisual(); }; });
+  const flow = $('vflow');
+  if (flow) flow.querySelectorAll('li').forEach((li, idx) => li.classList.toggle('now', idx === visStep));
+}
+function syncVisual(segIdx) {
+  if (!visScene) return;
+  let next = 0;
+  visScene.steps.forEach((st, idx) => { if (segIdx >= st.seg) next = idx; });
+  if (next !== visStep) { visStep = next; drawVisual(); }
 }
 function stopSpeech() {
   speakId++; ttsToken++; if (audio) { audio.pause(); audio = null; }

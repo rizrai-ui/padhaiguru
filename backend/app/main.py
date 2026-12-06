@@ -130,7 +130,7 @@ async def ask(req: AskRequest):
 
     # If the model skipped the visual, reuse the one stored with the notes.
     visual = answer.get("visual") or best.get(demo.pick_language(best, lang), {}).get("visual")
-    if not (isinstance(visual, dict) and visual.get("type") in ("equation", "flow")):
+    if not (isinstance(visual, dict) and visual.get("type") in ("equation", "flow", "steps")):
         visual = None
 
     spoken = " ".join(

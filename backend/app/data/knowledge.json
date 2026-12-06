@@ -155,7 +155,8 @@
         ]
       },
       "visual": {
-        "type": "equation",
+        "type": "steps",
+        "scene": "pythagoras",
         "latex": "a^2 + b^2 = c^2"
       }
     },
@@ -175,8 +176,72 @@
         ]
       },
       "visual": {
-        "type": "equation",
+        "type": "steps",
+        "scene": "pythagoras",
         "latex": "a^2 + b^2 = c^2"
+      }
+    }
+  },
+  {
+    "id": "a-plus-b-square",
+    "subject": "Maths",
+    "class": 8,
+    "keywords": [
+      "(a+b)^2",
+      "(a+b)2",
+      "a+b whole square",
+      "a plus b whole square",
+      "a plus b squared",
+      "algebraic identity",
+      "a^2 + 2ab + b^2",
+      "a2 + 2ab + b2",
+      "square of sum",
+      "ए प्लस बी",
+      "होल स्क्वायर",
+      "बीजगणित",
+      "सर्वसमिका"
+    ],
+    "en": {
+      "topic": "(a + b)² identity",
+      "simple_explanation": "Imagine a big square whose side is a plus b. Inside it, there is a square of side a with area a squared, and a square of side b with area b squared. The remaining two pieces are identical rectangles, each with area a times b. Adding all four pieces gives a squared plus 2ab plus b squared.",
+      "real_world_analogy": "Think of extending a square room of side a by adding a verandah of width b on two sides: you get the old room (a²), two side strips (2ab), and one corner square (b²).",
+      "key_takeaway": "(a + b)² equals a² + 2ab + b², not just a² + b².",
+      "quiz": {
+        "question": "In (a + b)², what is the middle term?",
+        "expected": "2ab",
+        "accept": [
+          "2ab",
+          "2 ab",
+          "two ab",
+          "2 a b",
+          "दो एबी"
+        ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "a-plus-b-square",
+        "latex": "(a + b)^2 = a^2 + 2ab + b^2"
+      }
+    },
+    "hi": {
+      "topic": "(a + b)² सर्वसमिका",
+      "simple_explanation": "मान लीजिए एक बड़ा वर्ग है जिसकी भुजा a जमा b है। इसके अंदर a भुजा का एक वर्ग (क्षेत्रफल a²) और b भुजा का एक छोटा वर्ग (क्षेत्रफल b²) बनता है। बचे हुए दो हिस्से एक जैसे आयत हैं, जिनमें से हर एक का क्षेत्रफल a गुणा b है। चारों हिस्सों को जोड़ने पर a² + 2ab + b² मिलता है।",
+      "real_world_analogy": "जैसे a भुजा वाले चौकोर कमरे के दो तरफ b चौड़ाई का बरामदा बढ़ा दें: पुराना कमरा (a²), दो पट्टियाँ (2ab) और कोने का छोटा वर्ग (b²) बनता है।",
+      "key_takeaway": "(a + b)² बराबर a² + 2ab + b² होता है, केवल a² + b² नहीं।",
+      "quiz": {
+        "question": "(a + b)² में बीच वाला पद क्या होता है?",
+        "expected": "2ab",
+        "accept": [
+          "2ab",
+          "2 ab",
+          "दो एबी",
+          "two ab"
+        ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "a-plus-b-square",
+        "latex": "(a + b)^2 = a^2 + 2ab + b^2"
       }
     }
   },
@@ -225,6 +290,7 @@
       },
       "visual": {
         "type": "flow",
+        "scene": "water-cycle",
         "steps": [
           "Evaporation",
           "Condensation",
@@ -252,6 +318,7 @@
       },
       "visual": {
         "type": "flow",
+        "scene": "water-cycle",
         "steps": [
           "वाष्पीकरण",
           "संघनन",

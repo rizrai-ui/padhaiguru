@@ -98,3 +98,16 @@ def test_suggestions_are_short_deduplicated_and_in_the_requested_language():
 def test_recent_topics_come_first():
     top = client.get("/api/suggestions", params={"class_level": 8, "lang": "en", "recent": "water-cycle,unknown-id"}).json()["topics"]
     assert top[0]["id"] == "water-cycle" and "unknown-id" not in [x["id"] for x in top]
+
+
+def test_a_plus_b_square_returns_steps_visual():
+    body = client.post("/api/ask", json={"question": "explain (a+b)^2 whole square", "lang": "en"}).json()
+    assert body["found"] and body["sources"][0]["id"] == "a-plus-b-square"
+    assert body["visual"]["type"] == "steps" and body["visual"]["scene"] == "a-plus-b-square"
+
+
+def test_pythagoras_and_water_cycle_have_scenes():
+    py = client.post("/api/ask", json={"question": "pythagoras theorem", "lang": "en"}).json()
+    wc = client.post("/api/ask", json={"question": "water cycle", "lang": "en"}).json()
+    assert py["visual"]["type"] == "steps" and py["visual"]["scene"] == "pythagoras"
+    assert wc["visual"]["type"] == "flow" and wc["visual"]["scene"] == "water-cycle"
