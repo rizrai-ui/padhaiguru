@@ -5,9 +5,14 @@ and get a simple explanation, an everyday example, a spoken answer and a quick v
 
 Built for the Scaler x Wispr Flow "Build for Bharat" hackathon (Round 2).
 
-## Run it (no keys needed)
+## Quick start (no keys needed)
 
-    docker compose up --build
+1. git clone https://github.com/rizrai-ui/padhaiguru.git
+2. cd padhaiguru
+3. docker compose up --build
+4. Open http://localhost:8000 in Chrome
+
+Live demo: https://padhaiguru.onrender.com (may take about a minute to wake up on the first visit)
 
 Open http://localhost:8000 for the app (API health check: /api/health). Without keys the app runs in demo mode: answers come from the built-in
 study notes and the browser's own speech recognition and voice are used.
