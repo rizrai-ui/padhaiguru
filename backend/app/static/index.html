@@ -595,7 +595,8 @@ const subj = x => lang === 'hi' ? ({Science: 'विज्ञान', Maths: '�
 const busy = on => document.querySelectorAll('#mic,#dockMic').forEach(b => b.classList.toggle('busy', on));
 function setPill() {  // the technical notes become one small pill; tap it for the full explanation
   if (!health) return;
-  $('pill').innerHTML = `<span class="ico">i</span>${health.demo_mode ? 'Demo mode' : 'Live'} · ${health.tts.ready ? 'Sarvam voice' : 'Browser voice'}`;
+  const ttsLabel = health.tts.ready ? (health.tts.provider === 'piper' ? 'Piper voice' : 'Sarvam voice') : 'Browser voice';
+  $('pill').innerHTML = `<span class="ico">i</span>${health.demo_mode ? 'Demo mode' : 'Live'} · ${ttsLabel}`;
   $('pillInfo').textContent = health.notices.join(' '); $('pillInfo').hidden = true;
 }
 $('pill').onclick = () => { $('pillInfo').hidden = !$('pillInfo').hidden; };

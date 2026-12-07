@@ -11,6 +11,7 @@ services:
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       STT_PROVIDER: ${STT_PROVIDER:-}
       TTS_PROVIDER: ${TTS_PROVIDER:-}
+      PIPER_TTS_URL: ${PIPER_TTS_URL:-}
       LLM_PROVIDER: ${LLM_PROVIDER:-}
       LLM_MODEL: ${LLM_MODEL:-}
     healthcheck:

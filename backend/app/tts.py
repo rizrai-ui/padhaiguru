@@ -71,24 +71,32 @@ async def synthesize(text: str, lang: str) -> dict:
 
     code = LANGUAGES.get(lang, LANGUAGES["en"])[0]
     spoken = pronounce_for_tts(text, lang)
-    key = hashlib.sha256(f"{code}|{s.tts_model}|{s.tts_speaker}|{spoken}".encode()).hexdigest()
+    cache_tag = f"piper|{s.piper_tts_url}" if s.tts_provider == "piper" else f"{s.tts_model}|{s.tts_speaker}"
+    key = hashlib.sha256(f"{code}|{cache_tag}|{spoken}".encode()).hexdigest()
     cached = CACHE_DIR / f"{key}.wav"
     if cached.exists():
         return {"audio_base64": base64.b64encode(cached.read_bytes()).decode(), "mime": "audio/wav", "cached": True}
 
-    clips = []
-    async with httpx.AsyncClient(timeout=45) as client:
-        for piece in split_text(spoken):
-            payload = {
-                "text": piece,
-                "target_language_code": code,
-                "speaker": s.tts_speaker,
-                "model": s.tts_model,
-            }
-            resp = await client.post(SARVAM_TTS_URL, headers={"api-subscription-key": s.sarvam_key}, json=payload)
+    if s.tts_provider == "piper":
+        piper_lang = code.replace("-", "_")
+        async with httpx.AsyncClient(timeout=20) as client:
+            resp = await client.post(f"{s.piper_tts_url}/synthesize", json={"text": spoken, "lang": piper_lang})
             resp.raise_for_status()
-            clips.append(base64.b64decode(resp.json()["audios"][0]))
-    merged = merge_wavs(clips)
+            merged = resp.content
+    else:
+        clips = []
+        async with httpx.AsyncClient(timeout=45) as client:
+            for piece in split_text(spoken):
+                payload = {
+                    "text": piece,
+                    "target_language_code": code,
+                    "speaker": s.tts_speaker,
+                    "model": s.tts_model,
+                }
+                resp = await client.post(SARVAM_TTS_URL, headers={"api-subscription-key": s.sarvam_key}, json=payload)
+                resp.raise_for_status()
+                clips.append(base64.b64decode(resp.json()["audios"][0]))
+        merged = merge_wavs(clips)
     try:
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         cached.write_bytes(merged)

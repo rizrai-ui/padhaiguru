@@ -10,7 +10,7 @@ client = TestClient(app)
 
 @pytest.fixture(autouse=True)
 def no_keys(monkeypatch):
-    for name in ("SARVAM_API_KEY", "OPENAI_API_KEY", "STT_PROVIDER", "TTS_PROVIDER", "LLM_PROVIDER"):
+    for name in ("SARVAM_API_KEY", "OPENAI_API_KEY", "STT_PROVIDER", "TTS_PROVIDER", "PIPER_TTS_URL", "TTS_BASE_URL", "LLM_PROVIDER"):
         monkeypatch.delenv(name, raising=False)
 
 
@@ -119,3 +119,37 @@ def test_tts_pronounces_math_symbols():
     hi = pronounce_for_tts("(a + b)² = a² + 2ab + b²", "hi")
     assert "whole squared" in en and "equals" in en and "a squared" in en and "²" not in en
     assert "का वर्ग" in hi and "बराबर" in hi and "जमा" in hi and "²" not in hi
+
+
+def test_piper_tts_provider_config_and_request(monkeypatch, tmp_path):
+    import httpx
+    from app import tts
+
+    monkeypatch.setenv("TTS_PROVIDER", "piper")
+    monkeypatch.setenv("PIPER_TTS_URL", "http://192.168.1.19:5050/")
+    monkeypatch.setattr(tts, "CACHE_DIR", tmp_path)
+
+    body = client.get("/api/health").json()
+    assert body["tts"]["provider"] == "piper" and body["tts"]["ready"] is True
+
+    called = {}
+
+    class FakeResp:
+        content = b"RIFFfakewav"
+        def raise_for_status(self): pass
+
+    class FakeClient:
+        def __init__(self, *a, **kw): pass
+        async def __aenter__(self): return self
+        async def __aexit__(self, *a): pass
+        async def post(self, url, json=None):
+            called["url"] = url
+            called["json"] = json
+            return FakeResp()
+
+    monkeypatch.setattr(httpx, "AsyncClient", FakeClient)
+    r = client.post("/api/tts", json={"text": "(a + b)²", "lang": "hi"})
+    assert r.status_code == 200
+    assert called["url"] == "http://192.168.1.19:5050/synthesize"
+    assert called["json"]["lang"] == "hi_IN"
+    assert "का वर्ग" in called["json"]["text"]

@@ -48,6 +48,7 @@ class Settings:
     stt_model: str
     tts_model: str
     tts_speaker: str
+    piper_tts_url: str
     cors_origins: list
 
     @property
@@ -56,6 +57,8 @@ class Settings:
 
     @property
     def tts_ready(self) -> bool:
+        if self.tts_provider == "piper":
+            return bool(self.piper_tts_url)
         return self.tts_provider == "sarvam" and bool(self.sarvam_key)
 
     @property
@@ -66,9 +69,10 @@ class Settings:
 def settings() -> Settings:
     sarvam = _env("SARVAM_API_KEY")
     openai = _env("OPENAI_API_KEY")
+    piper_url = _env("PIPER_TTS_URL") or _env("TTS_BASE_URL")
 
     stt = _env("STT_PROVIDER") or ("sarvam" if sarvam else "none")
-    tts = _env("TTS_PROVIDER") or ("sarvam" if sarvam else "none")
+    tts = _env("TTS_PROVIDER") or ("piper" if piper_url else "sarvam" if sarvam else "none")
     llm = _env("LLM_PROVIDER") or ("openai" if openai else "sarvam" if sarvam else "demo")
 
     if llm == "openai":
@@ -95,5 +99,6 @@ def settings() -> Settings:
         stt_model=_env("STT_MODEL") or "saarika:v2.5",
         tts_model=_env("TTS_MODEL") or "bulbul:v3",
         tts_speaker=_env("TTS_SPEAKER") or "priya",
+        piper_tts_url=piper_url.rstrip("/"),
         cors_origins=origins,
     )
