@@ -201,7 +201,7 @@ const TXT = {
 };
 const store = {get:k=>{try{return localStorage.getItem(k)}catch{return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
 let health = null, lang = store.get('lang') || 'en', cls = +(store.get('cls') || 8);
-let answer = null, audio = null, mode = null, rate = 0.9, lastSegs = [], lastLang = 'en', curSegs = [], curLang = 'en', curIdx = 0, resumeAt = null, answerSegs = [], cache = {}, speakId = 0, stopFn = null, listening = false;
+let answer = null, audio = null, mode = null, rate = 1, lastSegs = [], lastLang = 'en', curSegs = [], curLang = 'en', curIdx = 0, resumeAt = null, answerSegs = [], cache = {}, speakId = 0, stopFn = null, listening = false;
 const t = k => (TXT[lang] || TXT.en)[k] || TXT.en[k];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const status = s => { $('status').textContent = s; if (s && document.body.classList.contains('answered')) toast(s); };
@@ -500,17 +500,17 @@ $('play').onclick = () => {
 function startFrom(e) { const el = e.target.closest('.s'); if (el && answer) speak(answerSegs, answer.language_used, false, +el.dataset.i); }
 $('cards').onclick = startFrom;
 $('cards').onkeydown = e => { if (e.key === 'Enter') startFrom(e); };
-[0.5, 0.75, 0.9, 1, 1.25, 1.5].forEach(x => {  // 0.5x, 0.9x and 1x sit on the bar; the rest live in the menu
-  const b = document.createElement('button'); b.textContent = x + 'x';
-  b.setAttribute('aria-label', 'Speed ' + x); b.className = 'spd' + (x === 0.9 ? ' sel' : '');
+[0.5, 0.75, 1, 1.25, 1.5].forEach(x => {  // 0.5x, 1x and 1.5x sit on the bar; the rest live in the menu
+  const b = document.createElement('button'); b.textContent = x === 1 ? '1x' : x + 'x';
+  b.setAttribute('aria-label', 'Speed ' + x); b.className = 'spd' + (x === 1 ? ' sel' : '');
   b.onclick = () => {
     rate = x; document.querySelectorAll('.spd').forEach(c => c.classList.toggle('sel', c === b));
     if (audio) audio.playbackRate = x; else if (mode === 'tts' && speechSynthesis.speaking) browserSpeak(curSegs, curLang, curIdx);
   };
-  ([0.5, 0.9, 1].includes(x) ? $('speeds') : $('menuSpeeds')).appendChild(b);
+  ([0.5, 1, 1.5].includes(x) ? $('speeds') : $('menuSpeeds')).appendChild(b);
 });
 
-function resetSpeed() { rate = 0.9; document.querySelectorAll('.spd').forEach(c => c.classList.toggle('sel', c.textContent === '0.9x')); }
+function resetSpeed() { rate = 1; document.querySelectorAll('.spd').forEach(c => c.classList.toggle('sel', c.textContent === '1x')); }
 
 /* ---------- buttons ---------- */
 $('mic').onclick = async () => { const text = await capture($('mic'), $('q')); if (text) { $('q').value = text; ask(text); } else if (text === '') status(t('unclear')); };

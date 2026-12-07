@@ -23,8 +23,9 @@ def pronounce_for_tts(text: str, lang: str) -> str:
     if hi:
         # Hindi TTS mangles parenthetical English labels like "घर्षण (Friction)".
         text = re.sub(r"\s*\([A-Za-z][A-Za-z0-9\s\-]*\)", "", text)
-        # Use Devanagari danda (।) for clearer sentence pauses in Hindi TTS.
+        # Use Devanagari danda (।) and a brief ellipsis pause after the topic title.
         text = re.sub(r"(?<!\d)\.(?!\d)", "।", text)
+        text = re.sub(r"^([^।!?]+)[।]\s+", r"\1... ", text, count=1)
     text = re.sub(r"\)\s*²", ") whole squared" if not hi else ") का वर्ग", text)
     text = re.sub(r"²", " squared" if not hi else " का वर्ग", text)
     text = re.sub(r"³", " cubed" if not hi else " का घन", text)
