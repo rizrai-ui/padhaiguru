@@ -35,8 +35,8 @@ def pronounce_for_tts(text: str, lang: str) -> str:
         text = re.sub(r"\bb\b", "बी", text)
         text = re.sub(r"\bc\b", "सी", text)
     else:
-        # Pronounce math variable "a" as the letter "ay", not the article "uh".
-        text = re.sub(r"(?:(?<=\()|(?<=\bplus\s)|(?<=\bequals\s)|(?<=\btimes\s)|(?<=\b2\s))\ba\b|\ba(?=\s+(?:squared|cubed|plus|equals|times|b)\b)", "ay", text)
+        # Pronounce math variable "a" as the letter "A" (ˈA), not "uh" or "eye".
+        text = re.sub(r"(?:(?<=\()|(?<=\bplus\s)|(?<=\bequals\s)|(?<=\btimes\s)|(?<=\b2\s))\ba\b|\ba(?=\s+(?:squared|cubed|plus|equals|times|b)\b)", "eh", text)
     return re.sub(r"\s{2,}", " ", text).strip()
 
 
