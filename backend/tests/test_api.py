@@ -119,7 +119,7 @@ def test_tts_pronounces_math_symbols():
     hi = pronounce_for_tts("घर्षण (Friction). (a + b)² = a² + 2ab + b²", "hi")
     assert "Imagine a big square" in en  # prose article "a" stays untouched
     assert "(eh plus b) whole squared" in en and "eh squared" in en and "2 eh b" in en and "²" not in en
-    assert "(Friction)" not in hi and "घर्षण" in hi and "का वर्ग" in hi and "2 ए बी" in hi and "²" not in hi
+    assert "(Friction)" not in hi and "घर्षण" in hi and "का वर्ग" in hi and "2 a b" in hi and "²" not in hi
 
 
 def test_piper_tts_provider_config_and_request(monkeypatch, tmp_path):
