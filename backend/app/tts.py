@@ -30,6 +30,13 @@ def pronounce_for_tts(text: str, lang: str) -> str:
     text = text.replace("×", " times " if not hi else " गुणा ")
     text = text.replace("+", " plus " if not hi else " जमा ")
     text = text.replace("=", " equals " if not hi else " बराबर ")
+    if hi:
+        text = re.sub(r"\ba\b", "ए", text)
+        text = re.sub(r"\bb\b", "बी", text)
+        text = re.sub(r"\bc\b", "सी", text)
+    else:
+        # Pronounce math variable "a" as the letter "ay", not the article "uh".
+        text = re.sub(r"(?:(?<=\()|(?<=\bplus\s)|(?<=\bequals\s)|(?<=\btimes\s)|(?<=\b2\s))\ba\b|\ba(?=\s+(?:squared|cubed|plus|equals|times|b)\b)", "ay", text)
     return re.sub(r"\s{2,}", " ", text).strip()
 
 
