@@ -443,13 +443,37 @@ function stopSpeech() {
   if ('speechSynthesis' in window) { speechSynthesis.cancel(); speechSynthesis.resume(); }  // resume() clears Chrome's stuck "paused" state
   mode = null; ttsState = 'idle'; afterSpeech = null; setPlay(false); markNow(null);
 }
+let allVoices = [];
+function loadVoices() { if ('speechSynthesis' in window) allVoices = speechSynthesis.getVoices() || []; }
+if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.addEventListener('voiceschanged', loadVoices); }
+function pickVoice(code) {  // prefer Google / Natural / female voices over robotic desktop defaults
+  if (!allVoices.length) loadVoices();
+  const base = code.split('-')[0].toLowerCase();
+  const matches = allVoices.filter(v => v.lang && v.lang.toLowerCase().split('-')[0] === base);
+  if (!matches.length) return null;
+  const score = v => {
+    const n = v.name || '';
+    let s = v.lang.toLowerCase() === code.toLowerCase() ? 15 : 0;
+    if (/google/i.test(n)) s += 100;
+    if (/natural|enhanced|premium/i.test(n)) s += 30;
+    if (/female|veena|lekha|samantha|हिन्दी/i.test(n)) s += 20;
+    if (/compact|novelty|albert|zarvox|bubbles|boing|bells/i.test(n)) s -= 20;
+    return s;
+  };
+  return matches.sort((a, b) => score(b) - score(a))[0];
+}
 function browserSpeak(segs, l, from = 0) {
   if (!('speechSynthesis' in window)) return;
   const token = ++ttsToken;
   speechSynthesis.cancel(); speechSynthesis.resume();
+  const targetLang = BCP[l] || 'en-IN';
+  const voice = pickVoice(targetLang);
   const parts = segs.slice(from);  // one utterance per sentence: long ones get cut off by some Chrome voices
   ttsKeep = parts.map((part, i) => {
-    const u = new SpeechSynthesisUtterance(part); u.lang = BCP[l] || 'en-IN'; u.rate = rate;
+    const u = new SpeechSynthesisUtterance(part);
+    u.lang = voice ? voice.lang : targetLang;
+    if (voice) u.voice = voice;
+    u.rate = rate;
     u.onstart = () => { if (token === ttsToken) { curIdx = from + i; if (curSegs === answerSegs) markNow(curIdx); } };
     if (i === parts.length - 1) u.onend = () => {
       if (token !== ttsToken) return;
