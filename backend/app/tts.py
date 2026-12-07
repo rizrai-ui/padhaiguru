@@ -20,9 +20,13 @@ CACHE_DIR = Path(os.getenv("TTS_CACHE_DIR", "/tmp/padhaiguru_tts_cache"))
 def pronounce_for_tts(text: str, lang: str) -> str:
     """Turn math symbols (², ³, +, =, ×) into spoken words so TTS reads them clearly."""
     hi = lang == "hi"
+    if hi:
+        # Hindi TTS mangles parenthetical English labels like "घर्षण (Friction)".
+        text = re.sub(r"\s*\([A-Za-z][A-Za-z0-9\s\-]*\)", "", text)
     text = re.sub(r"\)\s*²", ") whole squared" if not hi else ") का वर्ग", text)
     text = re.sub(r"²", " squared" if not hi else " का वर्ग", text)
     text = re.sub(r"³", " cubed" if not hi else " का घन", text)
+    text = re.sub(r"\b(\d*)ab\b", lambda m: f"{m.group(1) + ' ' if m.group(1) else ''}a b", text)
     text = text.replace("×", " times " if not hi else " गुणा ")
     text = text.replace("+", " plus " if not hi else " जमा ")
     text = text.replace("=", " equals " if not hi else " बराबर ")

@@ -125,6 +125,7 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 #mic.busy::before,#dockMic.busy::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid transparent;border-top-color:var(--acc);animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 #dock #play{position:relative}#dock #play.speaking::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:3px solid var(--acc);animation:ring 1.4s ease-out infinite}
+#dock #play.loading::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:3px solid transparent;border-top-color:var(--ink);animation:spin 1s linear infinite}
 @media(prefers-reduced-motion:reduce){#mic.busy::before,#dockMic.busy::before,#dock #play.speaking::after{animation:none}}
 #quiz{scroll-margin-bottom:150px}body.typing #dock{display:none}
 body.answered header{display:none}  /* language and class are changed from the ask screen */
@@ -472,8 +473,11 @@ async function speak(segs, l, feedback, from = 0, time = 0, then = null) {
       const key = l + '|' + joinSegs(segs), whole = !feedback && from === 0;
       let src = whole && cache.key === key ? cache.src : null;
       if (!src) {
-        const r = await fetch('/api/tts', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({text: joinSegs(segs.slice(from)), lang: l})});
-        if (r.ok) { const d = await r.json(); src = `data:${d.mime};base64,${d.audio_base64}`; if (whole) cache = {key, src}; }
+        $('play').classList.add('loading');
+        try {
+          const r = await fetch('/api/tts', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({text: joinSegs(segs.slice(from)), lang: l})});
+          if (r.ok) { const d = await r.json(); src = `data:${d.mime};base64,${d.audio_base64}`; if (whole) cache = {key, src}; }
+        } finally { $('play').classList.remove('loading'); }
       }
       if (id !== speakId) return;
       if (src) {

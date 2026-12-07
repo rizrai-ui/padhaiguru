@@ -116,9 +116,9 @@ def test_pythagoras_and_water_cycle_have_scenes():
 def test_tts_pronounces_math_symbols():
     from app.tts import pronounce_for_tts
     en = pronounce_for_tts("(a + b)² = a² + 2ab + b²", "en")
-    hi = pronounce_for_tts("(a + b)² = a² + 2ab + b²", "hi")
-    assert "whole squared" in en and "equals" in en and "a squared" in en and "²" not in en
-    assert "का वर्ग" in hi and "बराबर" in hi and "जमा" in hi and "²" not in hi
+    hi = pronounce_for_tts("घर्षण (Friction). (a + b)² = a² + 2ab + b²", "hi")
+    assert "whole squared" in en and "equals" in en and "a squared" in en and "2 a b" in en and "²" not in en
+    assert "(Friction)" not in hi and "घर्षण" in hi and "का वर्ग" in hi and "बराबर" in hi and "2 a b" in hi and "²" not in hi
 
 
 def test_piper_tts_provider_config_and_request(monkeypatch, tmp_path):
