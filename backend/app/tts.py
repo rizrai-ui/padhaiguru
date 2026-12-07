@@ -25,14 +25,10 @@ def pronounce_for_tts(text: str, lang: str) -> str:
         text = re.sub(r"\s*\([A-Za-z][A-Za-z0-9\s\-]*\)", "", text)
         # Use Devanagari danda (।) for sentence pauses in Hindi TTS.
         text = re.sub(r"(?<!\d)\.(?!\d)", "।", text)
-        # Avoid cold-starting on a bare topic word (and skip repeating it if the explanation starts with it).
+        # Avoid cold-starting/repeating a bare topic word when the explanation starts with it (skip quiz prompts).
         m = re.match(r"^([^।!?]+)[।]\s+(.*)$", text)
-        if m:
-            topic, rest = m.group(1).strip(), m.group(2).strip()
-            if rest.startswith(topic):
-                text = f"आइए समझते हैं। {rest}"
-            else:
-                text = f"आइए समझते हैं। {topic}... {rest}"
+        if m and m.group(2).strip().startswith(m.group(1).strip()):
+            text = f"आइए समझते हैं। {m.group(2).strip()}"
     text = re.sub(r"\)\s*²", ") whole squared" if not hi else ") का वर्ग", text)
     text = re.sub(r"²", " squared" if not hi else " का वर्ग", text)
     text = re.sub(r"³", " cubed" if not hi else " का घन", text)
