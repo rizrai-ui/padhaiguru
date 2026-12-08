@@ -63,7 +63,7 @@ class Settings:
 
     @property
     def llm_ready(self) -> bool:
-        return self.llm_provider in ("openai", "sarvam") and bool(self.llm_key)
+        return self.llm_provider in ("openai", "sarvam", "ollama") and bool(self.llm_key)
 
 
 def settings() -> Settings:
@@ -83,6 +83,10 @@ def settings() -> Settings:
         key = sarvam
         base = _env("LLM_BASE_URL") or "https://api.sarvam.ai/v1"
         model = _env("LLM_MODEL") or "sarvam-m"
+    elif llm == "ollama":
+        key = _env("LLM_API_KEY") or "ollama"
+        base = _env("LLM_BASE_URL") or "http://host.docker.internal:11434/v1"
+        model = _env("LLM_MODEL") or "qwen2.5:3b"
     else:
         key, base, model = "", "", ""
 

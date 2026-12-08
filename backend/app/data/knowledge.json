@@ -14,7 +14,8 @@
       "कर्षण",
       "फ्रिक्शन",
       "फ्रिक्सन",
-      "फ्रिकशन"
+      "फ्रिकशन",
+      "ಘರ್ಷಣೆ"
     ],
     "en": {
       "topic": "Friction",
@@ -48,6 +49,37 @@
           "हीट"
         ]
       }
+    },
+    "kn": {
+      "topic": "ಘರ್ಷಣೆ (Friction)",
+      "simple_explanation": "ಎರಡು ಮೇಲ್ಮೈಗಳು ಪರಸ್ಪರ ಉಜ್ಜಿದಾಗ ಅವುಗಳ ಚಲನೆಯನ್ನು ತಡೆಯಲು ಪ್ರಯತ್ನಿಸುವ ಬಲವೇ ಘರ್ಷಣೆ. ಮೇಲ್ಮೈಗಳ ಮೇಲಿನ ಸಣ್ಣ ಉಬ್ಬುಗಳು ಪರಸ್ಪರ ಸಿಕ್ಕಿಹಾಕಿಕೊಳ್ಳುತ್ತವೆ. ಈ ಬಲದ ವಿರುದ್ಧ ಚಲಿಸುವಾಗ ಶಕ್ತಿಯು ಶಾಖವಾಗಿ ಬದಲಾಗುತ್ತದೆ.",
+      "real_world_analogy": "ಚಳಿಗಾಲದ ಬೆಳಿಗ್ಗೆ ನಿಮ್ಮ ಅಂಗೈಗಳನ್ನು ಪರಸ್ಪರ ಉಜ್ಜಿದರೆ ಅವು ಬೆಚ್ಚಗಾಗುತ್ತವೆ. ಆ ಬೆಚ್ಚಗಿರುವಿಕೆ ಘರ್ಷಣೆಯಿಂದ ಉಂಟಾಗುವ ಶಾಖವಾಗಿದೆ.",
+      "key_takeaway": "ಘರ್ಷಣೆ ಚಲನೆಯನ್ನು ವಿರೋಧಿಸುತ್ತದೆ ಮತ್ತು ಚಲನೆಯ ಶಕ್ತಿಯನ್ನು ಶಾಖವಾಗಿ ಬದಲಾಯಿಸುತ್ತದೆ.",
+      "quiz": {
+        "question": "ಅಂಗೈಗಳನ್ನು ಉಜ್ಜಿದಾಗ ಯಾವ ಶಕ್ತಿ ಉಂಟಾಗುತ್ತದೆ?",
+        "expected": "ಶಾಖ (Heat)",
+        "accept": [
+          "ಶಾಖ",
+          "ಬಿಸಿ",
+          "heat",
+          "warm"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "घर्षण (Friction)",
+      "simple_explanation": "दोन पृष्ठभाग एकमेकांवर घासले जातात तेव्हा त्यांच्या गतीला विरोध करणारे बल म्हणजे घर्षण. पृष्ठभागांवरील सूक्ष्म उंचवटे एकमेकांमध्ये अडकतात. या बलाविरुद्ध हालचाल करताना गतीची ऊर्जा उष्णतेत बदलते.",
+      "real_world_analogy": "थंडीच्या सकाळी तळहात एकमेकांवर घासल्यास ते गरम होतात. ती उष्णता घर्षणामुळे तयार होते.",
+      "key_takeaway": "घर्षण गतीला विरोध करते आणि गतीचे रूपांतर उष्णतेत करते.",
+      "quiz": {
+        "question": "तळहात घासल्यावर कोणती ऊर्जा मिळते?",
+        "expected": "उष्णता",
+        "accept": [
+          "उष्णता",
+          "गरमी",
+          "heat"
+        ]
+      }
     }
   },
   {
@@ -69,7 +101,11 @@
       "फोटोसिन्थेसिस",
       "फोटोसिंथिसिस",
       "फ़ोटोसिंथेसिस",
-      "फोटो सिंथेसिस"
+      "फोटो सिंथेसिस",
+      "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ",
+      "ಕ್ಲೋರೋಫಿಲ್",
+      "प्रकाश संश्लेषण",
+      "हरितद्रव्य"
     ],
     "en": {
       "topic": "Photosynthesis",
@@ -115,6 +151,46 @@
         "type": "equation",
         "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{सूर्य का प्रकाश}} C_6H_{12}O_6 + 6O_2"
       }
+    },
+    "kn": {
+      "topic": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ (Photosynthesis)",
+      "simple_explanation": "ಹಸಿರು ಸಸ್ಯಗಳು ತಮ್ಮ ಆಹಾರವನ್ನು ತಾವೇ ತಯಾರಿಸಿಕೊಳ್ಳುವ ಪ್ರಕ್ರಿಯೆಯೇ ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ. ಎಲೆಗಳಲ್ಲಿರುವ ಕ್ಲೋರೋಫಿಲ್ ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಹೀರಿಕೊಳ್ಳುತ್ತದೆ. ಸಸ್ಯವು ಗಾಳಿಯಿಂದ ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಮತ್ತು ಮಣ್ಣಿನಿಂದ ನೀರನ್ನು ತೆಗೆದುಕೊಂಡು ಗ್ಲೂಕೋಸ್ ಹಾಗೂ ಆಮ್ಲಜನಕವನ್ನು ತಯಾರಿಸುತ್ತದೆ.",
+      "real_world_analogy": "ಎಲೆ ಒಂದು ಸಣ್ಣ ಅಡುಗೆಮನೆಯಂತೆ: ಸೂರ್ಯನ ಬೆಳಕು ಒಲೆ, ನೀರು ಮತ್ತು ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಸಾಮಗ್ರಿಗಳು, ಮತ್ತು ಗ್ಲೂಕೋಸ್ ತಯಾರಾದ ಆಹಾರ.",
+      "key_takeaway": "ಸಸ್ಯಗಳು ಸೂರ್ಯನ ಬೆಳಕು, ನೀರು ಮತ್ತು ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಬಳಸಿ ಆಹಾರ ತಯಾರಿಸಿ ಆಮ್ಲಜನಕ ಬಿಡುಗಡೆ ಮಾಡುತ್ತವೆ.",
+      "quiz": {
+        "question": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯಲ್ಲಿ ಸಸ್ಯಗಳು ಯಾವ ಅನಿಲವನ್ನು ಬಿಡುಗಡೆ ಮಾಡುತ್ತವೆ?",
+        "expected": "ಆಮ್ಲಜನಕ (Oxygen)",
+        "accept": [
+          "ಆಮ್ಲಜನಕ",
+          "ಆಕ್ಸಿಜನ್",
+          "oxygen",
+          "o2"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{sunlight}} C_6H_{12}O_6 + 6O_2"
+      }
+    },
+    "mr": {
+      "topic": "प्रकाश संश्लेषण (Photosynthesis)",
+      "simple_explanation": "हिरव्या वनस्पती स्वतःचे अन्न तयार करण्याच्या प्रक्रियेला प्रकाश संश्लेषण म्हणतात. पानांमधील हरितद्रव्य सूर्यप्रकाश शोषून घेते. वनस्पती हवेतून कार्बन डायऑक्साइड आणि मातीतून पाणी घेऊन ग्लुकोज आणि ऑक्सिजन तयार करतात.",
+      "real_world_analogy": "पान हे एका छोट्या स्वयंपाकघरासारखे आहे: सूर्यप्रकाश ही शेगडी, पाणी आणि कार्बन डायऑक्साइड हे साहित्य, आणि ग्लुकोज हे तयार अन्न.",
+      "key_takeaway": "वनस्पती सूर्यप्रकाश, पाणी आणि कार्बन डायऑक्साइड वापरून अन्न बनवतात आणि ऑक्सिजन सोडतात.",
+      "quiz": {
+        "question": "प्रकाश संश्लेषणात वनस्पती कोणता वायू बाहेर सोडतात?",
+        "expected": "ऑक्सिजन",
+        "accept": [
+          "ऑक्सिजन",
+          "प्राणवायू",
+          "oxygen",
+          "o2"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{सूर्यप्रकाश}} C_6H_{12}O_6 + 6O_2"
+      }
     }
   },
   {
@@ -137,7 +213,11 @@
       "ट्राएंगल",
       "ट्रायंगल",
       "हाइपोटेन्यूज़",
-      "हाइपोटेन्यूस"
+      "हाइपोटेन्यूस",
+      "ಪೈಥಾಗೊರಸ್",
+      "ಕರ್ಣ",
+      "ತ್ರಿಭುಜ",
+      "काटकोन"
     ],
     "en": {
       "topic": "Pythagoras theorem",
@@ -180,6 +260,46 @@
         "scene": "pythagoras",
         "latex": "a^2 + b^2 = c^2"
       }
+    },
+    "kn": {
+      "topic": "ಪೈಥಾಗೊರಸ್ ಪ್ರಮೇಯ (Pythagoras theorem)",
+      "simple_explanation": "ಲಂಬಕೋನ ತ್ರಿಭುಜದಲ್ಲಿ ಅತಿ ಉದ್ದವಾದ ಬಾಹುವನ್ನು ಕರ್ಣ ಎನ್ನುತ್ತಾರೆ. ಕರ್ಣದ ವರ್ಗವು ಉಳಿದೆರಡು ಬಾಹುಗಳ ವರ್ಗಗಳ ಮೊತ್ತಕ್ಕೆ ಸಮನಾಗಿರುತ್ತದೆ.",
+      "real_world_analogy": "ಗೋಡೆಯಿಂದ 3 ಮೀಟರ್ ದೂರದಲ್ಲಿ ಇಟ್ಟ 5 ಮೀಟರ್ ಏಣಿ ಗೋಡೆಯ ಮೇಲೆ 4 ಮೀಟರ್ ಎತ್ತರ ತಲುಪುತ್ತದೆ, ಏಕೆಂದರೆ 3ರ ವರ್ಗ + 4ರ ವರ್ಗ = 5ರ ವರ್ಗ.",
+      "key_takeaway": "ಲಂಬಕೋನ ತ್ರಿಭುಜದಲ್ಲಿ a² + b² = c², ಇಲ್ಲಿ c ಕರ್ಣವಾಗಿದೆ.",
+      "quiz": {
+        "question": "ಎರಡು ಚಿಕ್ಕ ಬಾಹುಗಳು 6 ಮತ್ತು 8 ಆಗಿದ್ದರೆ ಕರ್ಣ ಎಷ್ಟು?",
+        "expected": "10",
+        "accept": [
+          "10",
+          "ten",
+          "ಹತ್ತು"
+        ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "pythagoras",
+        "latex": "a^2 + b^2 = c^2"
+      }
+    },
+    "mr": {
+      "topic": "पायथागोरस प्रमेय (Pythagoras theorem)",
+      "simple_explanation": "काटकोन त्रिकोणात सर्वात मोठ्या बाजूला कर्ण म्हणतात. कर्णाचा वर्ग हा इतर दोन बाजूंच्या वर्गांच्या बेरजेइतका असतो.",
+      "real_world_analogy": "भिंतीपासून 3 मीटर अंतरावर ठेवलेली 5 मीटरची शिडी भिंतीवर 4 मीटर उंच पोहोचते, कारण 3 चा वर्ग + 4 चा वर्ग = 5 चा वर्ग.",
+      "key_takeaway": "काटकोन त्रिकोणात a² + b² = c², जिथे c हा कर्ण आहे.",
+      "quiz": {
+        "question": "दोन लहान बाजू 6 आणि 8 असतील तर कर्ण किती?",
+        "expected": "10",
+        "accept": [
+          "10",
+          "ten",
+          "दहा"
+        ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "pythagoras",
+        "latex": "a^2 + b^2 = c^2"
+      }
     }
   },
   {
@@ -199,7 +319,11 @@
       "ए प्लस बी",
       "होल स्क्वायर",
       "बीजगणित",
-      "सर्वसमिका"
+      "सर्वसमिका",
+      "a+b",
+      "ವರ್ಗ",
+      "बँड",
+      "नित्यसमीकरण"
     ],
     "en": {
       "topic": "(a + b)² identity",
@@ -243,6 +367,46 @@
         "scene": "a-plus-b-square",
         "latex": "(a + b)^2 = a^2 + 2ab + b^2"
       }
+    },
+    "kn": {
+      "topic": "(a + b)² ನಿತ್ಯಸಮೀಕರಣ",
+      "simple_explanation": "a + b ಬಾಹುವಿನ ಒಂದು ದೊಡ್ಡ ಚೌಕವನ್ನು ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ. ಅದರ ಒಳಗೆ a² ವಿಸ್ತೀರ್ಣದ ಚೌಕ ಮತ್ತು b² ವಿಸ್ತೀರ್ಣದ ಸಣ್ಣ ಚೌಕವಿರುತ್ತದೆ. ಉಳಿದ ಎರಡು ಭಾಗಗಳು ab ವಿಸ್ತೀರ್ಣದ ಸಮಾನ ಆಯತಗಳಾಗಿವೆ. ನಾಲ್ಕನ್ನೂ ಕೂಡಿಸಿದಾಗ a² + 2ab + b² ಸಿಗುತ್ತದೆ.",
+      "real_world_analogy": "a ಬಾಹುವಿನ ಚೌಕ ಕೋಣೆಗೆ ಎರಡು ಬದಿಯಲ್ಲಿ b ಅಗಲದ ವರಾಂಡಾ ಸೇರಿಸಿದಂತೆ: ಹಳೆಯ ಕೋಣೆ (a²), ಎರಡು ಪಟ್ಟಿಗಳು (2ab) ಮತ್ತು ಮೂಲೆಯ ಸಣ್ಣ ಚೌಕ (b²).",
+      "key_takeaway": "(a + b)² = a² + 2ab + b², ಕೇವಲ a² + b² ಅಲ್ಲ.",
+      "quiz": {
+        "question": "(a + b)² ನಲ್ಲಿ ಮಧ್ಯದ ಪದ ಯಾವುದು?",
+        "expected": "2ab",
+        "accept": [
+          "2ab",
+          "2 ab",
+          "two ab"
+        ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "a-plus-b-square",
+        "latex": "(a + b)^2 = a^2 + 2ab + b^2"
+      }
+    },
+    "mr": {
+      "topic": "(a + b)² नित्यसमीकरण",
+      "simple_explanation": "a + b बाजूचा एक मोठा चौरस समजा. त्याच्या आत a² क्षेत्रफळाचा चौरस आणि b² क्षेत्रफळाचा छोटा चौरस असतो. उरलेले दोन भाग हे ab क्षेत्रफळाचे सारखे आयत असतात. चारही भाग जोडल्यास a² + 2ab + b² मिळते.",
+      "real_world_analogy": "a बाजूच्या चौरस खोलीला दोन बाजूंनी b रुंदीचा व्हरांडा वाढवल्यास: जुनी खोली (a²), दोन पट्ट्या (2ab) आणि कोपऱ्याचा छोटा चौरस (b²) मिळतो.",
+      "key_takeaway": "(a + b)² = a² + 2ab + b², फक्त a² + b² नाही.",
+      "quiz": {
+        "question": "(a + b)² मध्ये मधले पद कोणते?",
+        "expected": "2ab",
+        "accept": [
+          "2ab",
+          "2 ab",
+          "two ab"
+        ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "a-plus-b-square",
+        "latex": "(a + b)^2 = a^2 + 2ab + b^2"
+      }
     }
   },
   {
@@ -269,7 +433,13 @@
       "कंडेंसेशन",
       "प्रेसिपिटेशन",
       "क्लाउड",
-      "क्लाउड्स"
+      "क्लाउड्स",
+      "ಜಲಚಕ್ರ",
+      "ಆವಿಯಾಗುವಿಕೆ",
+      "ಮಳೆ",
+      "जलचक्र",
+      "बाष्पीभवन",
+      "पाऊस"
     ],
     "en": {
       "topic": "Water cycle",
@@ -325,6 +495,2222 @@
           "वर्षा",
           "नदियों और समुद्र में संग्रह"
         ]
+      }
+    },
+    "kn": {
+      "topic": "ಜಲಚಕ್ರ (Water cycle)",
+      "simple_explanation": "ಭೂಮಿ ಮತ್ತು ಆಕಾಶದ ನಡುವೆ ನೀರಿನ ನಿರಂತರ ಪ್ರಯಾಣವೇ ಜಲಚಕ್ರ. ಸೂರ್ಯನ ಬಿಸಿಯಿಂದ ನದಿ ಮತ್ತು ಸಮುದ್ರದ ನೀರು ಆವಿಯಾಗಿ ಮೇಲೇರುತ್ತದೆ. ಮೇಲೆ ತಂಪಾಗಿ ಮೋಡಗಳಾಗಿ ಮಳೆಯಾಗಿ ಬಿದ್ದು, ಮತ್ತೆ ನದಿ ಮತ್ತು ಸಮುದ್ರಕ್ಕೆ ಹರಿಯುತ್ತದೆ.",
+      "real_world_analogy": "ಮುಚ್ಚಿದ ಪಾತ್ರೆಯಲ್ಲಿ ನೀರು ಕುದಿಸಿದಂತೆ: ಆವಿ ಮೇಲೆ ಹೋಗಿ ಮುಚ್ಚಳದ ಮೇಲೆ ಹನಿಗಳಾಗಿ ಮತ್ತೆ ಕೆಳಗೆ ಬೀಳುತ್ತದೆ.",
+      "key_takeaway": "ನೀರು ನಿರಂತರವಾಗಿ ಸುತ್ತುತ್ತದೆ: ಆವಿಯಾಗುವಿಕೆ, ಸಾಂದ್ರೀಕರಣ, ಮಳೆ ಮತ್ತು ಸಂಗ್ರಹಣೆ.",
+      "quiz": {
+        "question": "ನೀರಿನ ಆವಿ ತಂಪಾಗಿ ಮೋಡಗಳಾಗುವುದನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+        "expected": "ಸಾಂದ್ರೀಕರಣ (Condensation)",
+        "accept": [
+          "ಸಾಂದ್ರೀಕರಣ",
+          "condensation",
+          "condense"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "scene": "water-cycle",
+        "steps": [
+          "ಆವಿಯಾಗುವಿಕೆ",
+          "ಸಾಂದ್ರೀಕರಣ",
+          "ಮಳೆ",
+          "ನದಿ ಮತ್ತು ಸಮುದ್ರದಲ್ಲಿ ಸಂಗ್ರಹ"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "जलचक्र (Water cycle)",
+      "simple_explanation": "पृथ्वी आणि आकाश यांच्यातील पाण्याचा अखंड प्रवास म्हणजे जलचक्र. सूर्याच्या उष्णतेने नद्या व समुद्राचे पाणी वाफ होऊन वर जाते. वर थंड होऊन ढग बनतात, पाऊस पडतो आणि पाणी पुन्हा नद्या व समुद्रात येते.",
+      "real_world_analogy": "झाकलेल्या भांड्यात पाणी उकळण्यासारखे: वाफ वर जाते, झाकणावर थेंब जमा होतात आणि पुन्हा खाली पडतात.",
+      "key_takeaway": "पाणी सतत फिरत राहते: बाष्पीभवन, संघनन, पाऊस आणि संकलन.",
+      "quiz": {
+        "question": "पाण्याची वाफ थंड होऊन ढग बनण्याच्या क्रियेला काय म्हणतात?",
+        "expected": "संघनन (Condensation)",
+        "accept": [
+          "संघनन",
+          "condensation",
+          "condense"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "scene": "water-cycle",
+        "steps": [
+          "बाष्पीभवन",
+          "संघनन",
+          "पाऊस",
+          "नद्या व समुद्रात संकलन"
+        ]
+      }
+    }
+  },
+  {
+    "id": "states-of-matter",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "states of matter",
+      "solid",
+      "liquid",
+      "gas",
+      "particles",
+      "padarth",
+      "thos",
+      "drav",
+      "ठोस",
+      "द्रव",
+      "गैस",
+      "पदार्थ",
+      "ಘನ",
+      "ದ್ರವ",
+      "ಅನಿಲ",
+      "स्थायू",
+      "द्रव",
+      "वायू"
+    ],
+    "en": {
+      "topic": "States of matter",
+      "simple_explanation": "Matter exists mainly in three states: solid, liquid and gas. Solids have a fixed shape because particles are tightly packed. Liquids flow and take the container's shape, while gases spread out to fill all space.",
+      "real_world_analogy": "Ice is a solid cube, melted water takes the glass's shape, and steam spreads across the kitchen.",
+      "key_takeaway": "Solids keep shape, liquids flow, and gases fill the whole space.",
+      "quiz": {
+        "question": "Which state of matter spreads out to fill the entire room?",
+        "expected": "Gas",
+        "accept": [
+          "gas",
+          "gases",
+          "गैस",
+          "ಅನಿಲ",
+          "वायू"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Solid (tight)",
+          "Liquid (flows)",
+          "Gas (spreads)"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "पदार्थ की अवस्थाएँ (States of matter)",
+      "simple_explanation": "पदार्थ मुख्य रूप से तीन अवस्थाओं में होता है: ठोस, द्रव और गैस। ठोस का आकार निश्चित होता है क्योंकि कण पास-पास होते हैं। द्रव बहते हैं और बर्तन का आकार लेते हैं, जबकि गैस पूरे स्थान में फैल जाती है।",
+      "real_world_analogy": "बर्फ ठोस टुकड़ा है, पिघलने पर पानी गिलास का आकार लेता है, और भाप पूरी रसोई में फैल जाती है।",
+      "key_takeaway": "ठोस का आकार निश्चित, द्रव बहता है और गैस पूरी जगह घेरती है।",
+      "quiz": {
+        "question": "कौन-सी अवस्था पूरे कमरे में फैल जाती है?",
+        "expected": "गैस",
+        "accept": [
+          "गैस",
+          "gas",
+          "वायू"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Solid (tight)",
+          "Liquid (flows)",
+          "Gas (spreads)"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ದ್ರವ್ಯದ ಸ್ಥಿತಿಗಳು (States of matter)",
+      "simple_explanation": "ದ್ರವ್ಯವು ಮುಖ್ಯವಾಗಿ ಘನ, ದ್ರವ ಮತ್ತು ಅನಿಲ ಎಂಬ ಮೂರು ಸ್ಥಿತಿಗಳಲ್ಲಿರುತ್ತದೆ. ಘನ ವಸ್ತುಗಳಿಗೆ ನಿರ್ದಿಷ್ಟ ಆಕಾರವಿರುತ್ತದೆ. ದ್ರವಗಳು ಪಾತ್ರೆಯ ಆಕಾರ ಪಡೆಯುತ್ತವೆ, ಮತ್ತು ಅನಿಲಗಳು ಎಲ್ಲೆಡೆ ಹರಡುತ್ತವೆ.",
+      "real_world_analogy": "ಮಂಜುಗಡ್ಡೆ ಘನ, ಕರಗಿದ ನೀರು ದ್ರವ, ಮತ್ತು ಹಬೆ ಅನಿಲವಾಗಿದೆ.",
+      "key_takeaway": "ಘನಕ್ಕೆ ಸ್ಥಿರ ಆಕಾರ, ದ್ರವ ಹರಿಯುತ್ತದೆ, ಅನಿಲ ಪೂರ್ತಿ ಜಾಗ ತುಂಬುತ್ತದೆ.",
+      "quiz": {
+        "question": "ಕೋಣೆಯ ತುಂಬಾ ಹರಡುವ ಸ್ಥಿತಿ ಯಾವುದು?",
+        "expected": "ಅನಿಲ",
+        "accept": [
+          "ಅನಿಲ",
+          "gas"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Solid (tight)",
+          "Liquid (flows)",
+          "Gas (spreads)"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "पदार्थाच्या अवस्था (States of matter)",
+      "simple_explanation": "पदार्थ प्रामुख्याने स्थायू, द्रव आणि वायू या तीन अवस्थांत असतात. स्थायूंना ठराविक आकार असतो. द्रव भांड्याचा आकार घेतात, तर वायू सर्वत्र पसरतात.",
+      "real_world_analogy": "बर्फ हा स्थायू आहे, पाणी हे द्रव आहे, आणि वाफ ही वायू आहे.",
+      "key_takeaway": "स्थायूला आकार असतो, द्रव वाहतो आणि वायू सर्व जागा व्यापतो.",
+      "quiz": {
+        "question": "संपूर्ण खोलीत पसरणारी अवस्था कोणती?",
+        "expected": "वायू",
+        "accept": [
+          "वायू",
+          "gas"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Solid (tight)",
+          "Liquid (flows)",
+          "Gas (spreads)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "force-and-pressure",
+    "subject": "Science",
+    "class": 8,
+    "keywords": [
+      "pressure",
+      "force",
+      "area",
+      "dabav",
+      "bal",
+      "दाब",
+      "बल",
+      "क्षेत्रफल",
+      "ಒತ್ತಡ",
+      "ಬಲ",
+      "दाब",
+      "बल"
+    ],
+    "en": {
+      "topic": "Force and pressure",
+      "simple_explanation": "Pressure is the force acting on a unit area of a surface. When the same force acts on a smaller area, pressure increases. That is why sharp knives cut easily and wide school bag straps feel lighter.",
+      "real_world_analogy": "A pointed nail goes into wood easily, while a blunt thumb cannot push through.",
+      "key_takeaway": "Pressure equals force divided by area: smaller area gives higher pressure.",
+      "quiz": {
+        "question": "Why do wide straps on a school bag feel more comfortable?",
+        "expected": "They increase area and reduce pressure",
+        "accept": [
+          "area",
+          "reduce pressure",
+          "less pressure",
+          "क्षेत्रफल",
+          "दाब कम",
+          "ಒತ್ತಡ ಕಡಿಮೆ"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "P = \\frac{F}{A}"
+      }
+    },
+    "hi": {
+      "topic": "बल और दाब (Force and pressure)",
+      "simple_explanation": "किसी सतह के प्रति इकाई क्षेत्रफल पर लगने वाले बल को दाब कहते हैं। जब वही बल कम क्षेत्रफल पर लगता है तो दाब बढ़ जाता है। इसलिए तेज़ चाकू आसानी से काटता है और चौड़ी पट्टी वाला बैग हल्का लगता है।",
+      "real_world_analogy": "नुकीली कील लकड़ी में आसानी से घुस जाती है, पर मोटे सिरे से नहीं।",
+      "key_takeaway": "दाब बराबर बल बटा क्षेत्रफल: कम क्षेत्रफल पर दाब ज़्यादा होता है।",
+      "quiz": {
+        "question": "स्कूल बैग की चौड़ी पट्टियाँ कंधे पर आरामदायक क्यों लगती हैं?",
+        "expected": "क्षेत्रफल बढ़ने से दाब कम होता है",
+        "accept": [
+          "कम दाब",
+          "क्षेत्रफल",
+          "pressure",
+          "area"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "P = \\frac{F}{A}"
+      }
+    },
+    "kn": {
+      "topic": "ಬಲ ಮತ್ತು ಒತ್ತಡ (Force and pressure)",
+      "simple_explanation": "ಒಂದು ಮೇಲ್ಮೈಯ ಏಕಮಾನ ವಿಸ್ತೀರ್ಣದ ಮೇಲೆ ಪ್ರಯೋಗವಾಗುವ ಬಲವೇ ಒತ್ತಡ. ಕಡಿಮೆ ವಿಸ್ತೀರ್ಣದ ಮೇಲೆ ಅದೇ ಬಲ ಬಿದ್ದರೆ ಒತ್ತಡ ಹೆಚ್ಚಾಗುತ್ತದೆ.",
+      "real_world_analogy": "ಚೂಪಾದ ಚಾಕು ಹಣ್ಣನ್ನು ಸುಲಭವಾಗಿ ಕತ್ತರಿಸುತ್ತದೆ, ಮೊಂಡು ಚಾಕು ಕತ್ತರಿಸುವುದಿಲ್ಲ.",
+      "key_takeaway": "ಒತ್ತಡ = ಬಲ / ವಿಸ್ತೀರ್ಣ; ವಿಸ್ತೀರ್ಣ ಕಡಿಮೆಯಾದರೆ ಒತ್ತಡ ಹೆಚ್ಚು.",
+      "quiz": {
+        "question": "ಶಾಲಾ ಬ್ಯಾಗ್‌ಗೆ ಅಗಲವಾದ ಪಟ್ಟಿ ಏಕೆ ಇರುತ್ತದೆ?",
+        "expected": "ಒತ್ತಡ ಕಡಿಮೆ ಮಾಡಲು",
+        "accept": [
+          "ಒತ್ತಡ",
+          "ವಿಸ್ತೀರ್ಣ",
+          "pressure",
+          "area"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "P = \\frac{F}{A}"
+      }
+    },
+    "mr": {
+      "topic": "बल आणि दाब (Force and pressure)",
+      "simple_explanation": "पृष्ठभागाच्या एकक क्षेत्रफळावर कार्य करणारे बल म्हणजे दाब. समान बल कमी क्षेत्रफळावर लावल्यास दाब वाढतो.",
+      "real_world_analogy": "धारदार चाकूने फळे सहज कापली जातात, बोथट चाकूने नाही.",
+      "key_takeaway": "दाब = बल भागिले क्षेत्रफळ; कमी क्षेत्रफळ म्हणजे जास्त दाब.",
+      "quiz": {
+        "question": "दप्तराचे पट्टे रुंद का असतात?",
+        "expected": "दाब कमी करण्यासाठी",
+        "accept": [
+          "दाब",
+          "क्षेत्रफळ",
+          "pressure",
+          "area"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "P = \\frac{F}{A}"
+      }
+    }
+  },
+  {
+    "id": "gravity",
+    "subject": "Science",
+    "class": 9,
+    "keywords": [
+      "gravity",
+      "gravitation",
+      "gurutvakarshan",
+      "weight",
+      "mass",
+      "गुरुत्वाकर्षण",
+      "भार",
+      "द्रव्यमान",
+      "ಗುರುತ್ವಾಕರ್ಷಣೆ",
+      "गुरुत्वाकर्षण"
+    ],
+    "en": {
+      "topic": "Gravity",
+      "simple_explanation": "Gravity is the force with which the Earth pulls every object towards its centre. Every object with mass attracts other objects. Weight is this gravitational pull, while mass stays the same everywhere.",
+      "real_world_analogy": "When you throw a cricket ball up, it slows down and falls back to the ground because of gravity.",
+      "key_takeaway": "Gravity pulls objects toward the Earth; weight changes with gravity, mass does not.",
+      "quiz": {
+        "question": "If an astronaut goes to the Moon, which stays the same: mass or weight?",
+        "expected": "Mass",
+        "accept": [
+          "mass",
+          "द्रव्यमान",
+          "ದ್ರव्यರಾಶಿ",
+          "वस्तुमान"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "F = G\\frac{m_1 m_2}{r^2}"
+      }
+    },
+    "hi": {
+      "topic": "गुरुत्वाकर्षण (Gravity)",
+      "simple_explanation": "गुरुत्वाकर्षण वह बल है जिससे पृथ्वी हर वस्तु को अपने केंद्र की ओर खींचती है। हर द्रव्यमान वाली वस्तु दूसरी वस्तु को आकर्षित करती है। भार इस खिंचाव के कारण होता है, जबकि द्रव्यमान हर जगह एक जैसा रहता है।",
+      "real_world_analogy": "ऊपर फेंकी गई क्रिकेट की गेंद गुरुत्वाकर्षण के कारण ही वापस जमीन पर गिरती है।",
+      "key_takeaway": "गुरुत्वाकर्षण पृथ्वी की ओर खींचता है; द्रव्यमान हर जगह समान रहता है।",
+      "quiz": {
+        "question": "चाँद पर जाने पर क्या नहीं बदलता: द्रव्यमान या भार?",
+        "expected": "द्रव्यमान",
+        "accept": [
+          "द्रव्यमान",
+          "mass"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "F = G\\frac{m_1 m_2}{r^2}"
+      }
+    },
+    "kn": {
+      "topic": "ಗುರುತ್ವಾಕರ್ಷಣೆ (Gravity)",
+      "simple_explanation": "ಭೂಮಿಯು ಪ್ರತಿಯೊಂದು ವಸ್ತುವನ್ನು ತನ್ನ ಕೇಂದ್ರದತ್ತ ಎಳೆಯುವ ಬಲವೇ ಗುರುತ್ವಾಕರ್ಷಣೆ. ದ್ರವ್ಯರಾಶಿ ಎಲ್ಲೆಡೆ ಒಂದೇ ಇರುತ್ತದೆ, ಆದರೆ ತೂಕ ಗುರುತ್ವಾಕರ್ಷಣೆಯ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿದೆ.",
+      "real_world_analogy": "ಮೇಲಕ್ಕೆ ಎಸೆದ ಕ್ರಿಕೆಟ್ ಚೆಂಡು ಕೆಳಗೆ ಬೀಳುವುದು ಗುರುತ್ವಾಕರ್ಷಣೆಯಿಂದ.",
+      "key_takeaway": "ಗುರುತ್ವಾಕರ್ಷಣೆ ವಸ್ತುಗಳನ್ನು ಕೆಳಗೆ ಎಳೆಯುತ್ತದೆ; ದ್ರವ್ಯರಾಶಿ ಬದಲಾಗುವುದಿಲ್ಲ.",
+      "quiz": {
+        "question": "ಚಂದ್ರನ ಮೇಲೆ ಹೋದಾಗ ಯಾವುದು ಬದಲಾಗುವುದಿಲ್ಲ: ದ್ರವ್ಯರಾಶಿ ಅಥವಾ ತೂಕ?",
+        "expected": "ದ್ರವ್ಯರಾಶಿ",
+        "accept": [
+          "ದ್ರವ್ಯರಾಶಿ",
+          "mass"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "F = G\\frac{m_1 m_2}{r^2}"
+      }
+    },
+    "mr": {
+      "topic": "गुरुत्वाकर्षण (Gravity)",
+      "simple_explanation": "पृथ्वी प्रत्येक वस्तूला आपल्या केंद्राकडे ज्या बलाने खेचते त्याला गुरुत्वाकर्षण म्हणतात. वस्तुमान सर्वत्र सारखे राहते, तर वजन गुरुत्वाकर्षणावर अवलंबून असते.",
+      "real_world_analogy": "वर फेकलेला चेंडू गुरुत्वाकर्षणामुळेच खाली येतो.",
+      "key_takeaway": "गुरुत्वाकर्षण वस्तूंना खाली खेचते; वस्तुमान कधीच बदलत नाही.",
+      "quiz": {
+        "question": "चंद्रावर गेल्यावर काय बदलत नाही: वस्तुमान की वजन?",
+        "expected": "वस्तुमान",
+        "accept": [
+          "वस्तुमान",
+          "mass"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "F = G\\frac{m_1 m_2}{r^2}"
+      }
+    }
+  },
+  {
+    "id": "light-reflection",
+    "subject": "Science",
+    "class": 8,
+    "keywords": [
+      "reflection",
+      "light",
+      "mirror",
+      "angle of incidence",
+      "paravartan",
+      "prakash",
+      "परावर्तन",
+      "प्रकाश",
+      "दर्पण",
+      "ಪ್ರತಿಫಲನ",
+      "ಬೆಳಕು",
+      "परावर्तन",
+      "प्रकाशाचे"
+    ],
+    "en": {
+      "topic": "Reflection of light",
+      "simple_explanation": "When light hits a smooth shiny surface like a mirror, it bounces back; this is reflection. The angle at which light hits the mirror equals the angle at which it bounces back.",
+      "real_world_analogy": "Just like a carrom striker bounces off the board edge at the same angle, light bounces off a mirror.",
+      "key_takeaway": "In reflection, the angle of incidence equals the angle of reflection.",
+      "quiz": {
+        "question": "If light hits a mirror at 35 degrees, what is the angle of reflection?",
+        "expected": "35 degrees",
+        "accept": [
+          "35",
+          "35 degrees",
+          "thirty five",
+          "35 डिग्री"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\angle i = \\angle r"
+      }
+    },
+    "hi": {
+      "topic": "प्रकाश का परावर्तन (Reflection of light)",
+      "simple_explanation": "जब प्रकाश किसी चिकनी चमकदार सतह जैसे दर्पण से टकराकर वापस लौटता है, तो उसे परावर्तन कहते हैं। आपतन कोण और परावर्तन कोण हमेशा बराबर होते हैं।",
+      "real_world_analogy": "जैसे कैरम की स्ट्राइकर बोर्ड के किनारे से उसी कोण पर लौटती है, वैसे ही प्रकाश दर्पण से लौटता है।",
+      "key_takeaway": "परावर्तन में आपतन कोण बराबर परावर्तन कोण होता है।",
+      "quiz": {
+        "question": "यदि प्रकाश दर्पण पर 35 डिग्री पर गिरे, तो परावर्तन कोण कितना होगा?",
+        "expected": "35 डिग्री",
+        "accept": [
+          "35",
+          "35 डिग्री",
+          "35 degrees"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\angle i = \\angle r"
+      }
+    },
+    "kn": {
+      "topic": "ಬೆಳಕಿನ ಪ್ರತಿಫಲನ (Reflection of light)",
+      "simple_explanation": "ಬೆಳಕು ಕನ್ನಡಿಯಂತಹ ನಯವಾದ ಮೇಲ್ಮೈಗೆ ಬಡಿದು ಹಿಂದಿರುಗುವುದೇ ಪ್ರತಿಫಲನ. ಪತನ ಕೋನ ಮತ್ತು ಪ್ರತಿಫಲನ ಕೋನಗಳು ಯಾವಾಗಲೂ ಸಮನಾಗಿರುತ್ತವೆ.",
+      "real_world_analogy": "ಕೇರಂ ಸ್ಟ್ರೈಕರ್ ಬೋರ್ಡ್ ಅಂಚಿಗೆ ಬಡಿದು ಅದೇ ಕೋನದಲ್ಲಿ ಹಿಂದಿರುಗಿದಂತೆ ಬೆಳಕು ಪ್ರತಿಫಲಿಸುತ್ತದೆ.",
+      "key_takeaway": "ಪತನ ಕೋನ = ಪ್ರತಿಫಲನ ಕೋನ.",
+      "quiz": {
+        "question": "ಬೆಳಕು 35 ಡಿಗ್ರಿಯಲ್ಲಿ ಬಿದ್ದರೆ ಪ್ರತಿಫಲನ ಕೋನ ಎಷ್ಟು?",
+        "expected": "35 ಡಿಗ್ರಿ",
+        "accept": [
+          "35",
+          "35 ಡಿಗ್ರಿ"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\angle i = \\angle r"
+      }
+    },
+    "mr": {
+      "topic": "प्रकाशाचे परावर्तन (Reflection of light)",
+      "simple_explanation": "प्रकाश आरशासारख्या गुळगुळीत पृष्ठभागावर आदळून परत फिरतो, याला परावर्तन म्हणतात. आपाती कोन आणि परावर्तित कोन नेहमी समान असतात.",
+      "real_world_analogy": "कॅरमचा स्ट्रायकर काठावर आदळून त्याच कोनात परत येतो, तसेच प्रकाशाचे होते.",
+      "key_takeaway": "आपाती कोन = परावर्तित कोन.",
+      "quiz": {
+        "question": "प्रकाश 35 अंशावर पडल्यास परावर्तित कोन किती असेल?",
+        "expected": "35 अंश",
+        "accept": [
+          "35",
+          "35 अंश"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\angle i = \\angle r"
+      }
+    }
+  },
+  {
+    "id": "electric-current",
+    "subject": "Science",
+    "class": 10,
+    "keywords": [
+      "electric current",
+      "ohm",
+      "ohms law",
+      "voltage",
+      "resistance",
+      "circuit",
+      "vidyut",
+      "dhara",
+      "विद्युत",
+      "ओम",
+      "प्रतिरोध",
+      "ವಿದ್ಯುತ್",
+      "ओಮ್",
+      "विद्युत धारा"
+    ],
+    "en": {
+      "topic": "Electric current and Ohm's law",
+      "simple_explanation": "Electric current is the flow of electric charge through a wire. Voltage pushes the charge, while resistance opposes it. Ohm's law states that voltage equals current times resistance.",
+      "real_world_analogy": "Think of water in a pipe: water pressure is voltage, water flow is current, and a narrow pipe is resistance.",
+      "key_takeaway": "Ohm's law: V = I × R.",
+      "quiz": {
+        "question": "If current is 2 A and resistance is 5 ohms, what is the voltage?",
+        "expected": "10 V",
+        "accept": [
+          "10",
+          "10 v",
+          "10 volts",
+          "ten",
+          "दस"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "V = I \\times R"
+      }
+    },
+    "hi": {
+      "topic": "विद्युत धारा और ओम का नियम (Ohm's law)",
+      "simple_explanation": "तार में आवेश के बहने को विद्युत धारा कहते हैं। वोल्टेज धारा को धक्का देता है और प्रतिरोध उसे रोकता है। ओम के नियम के अनुसार वोल्टेज बराबर धारा गुणा प्रतिरोध होता है।",
+      "real_world_analogy": "पाइप में पानी की तरह: दबाव वोल्टेज है, बहाव धारा है और संकरा पाइप प्रतिरोध है।",
+      "key_takeaway": "ओम का नियम: V = I × R.",
+      "quiz": {
+        "question": "यदि धारा 2 A और प्रतिरोध 5 ओम हो, तो वोल्टेज कितना होगा?",
+        "expected": "10 वोल्ट",
+        "accept": [
+          "10",
+          "10 वोल्ट",
+          "10 v",
+          "दस"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "V = I \\times R"
+      }
+    },
+    "kn": {
+      "topic": "ವಿದ್ಯುತ್ ಪ್ರವಾಹ ಮತ್ತು ಓಮ್ ನಿಯಮ (Ohm's law)",
+      "simple_explanation": "ತಂತಿಯಲ್ಲಿ ವಿದ್ಯುತ್ ಆವೇಶ ಹರಿಯುವುದೇ ವಿದ್ಯುತ್ ಪ್ರವಾಹ. ವೋಲ್ಟೇಜ್ ಪ್ರವಾಹವನ್ನು ತಳ್ಳುತ್ತದೆ ಮತ್ತು ರೋಧ ಅದನ್ನು ತಡೆಯುತ್ತದೆ. ಓಮ್ ನಿಯಮ: V = I × R.",
+      "real_world_analogy": "ಪೈಪ್‌ನಲ್ಲಿ ನೀರಿನಂತೆ: ಒತ್ತಡವು ವೋಲ್ಟೇಜ್, ಹರಿವು ಕರೆಂಟ್ ಮತ್ತು ಸಣ್ಣ ಪೈಪ್ ರೋಧ.",
+      "key_takeaway": "ಓಮ್ ನಿಯಮ: V = I × R.",
+      "quiz": {
+        "question": "ಕರೆಂಟ್ 2 A ಮತ್ತು ರೋಧ 5 ಓಮ್ ಇದ್ದರೆ ವೋಲ್ಟೇಜ್ ಎಷ್ಟು?",
+        "expected": "10 ವೋಲ್ಟ್",
+        "accept": [
+          "10",
+          "10 v"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "V = I \\times R"
+      }
+    },
+    "mr": {
+      "topic": "विद्युत धारा आणि ओहमचा नियम (Ohm's law)",
+      "simple_explanation": "तारेतून वाहणाऱ्या प्रभाराला विद्युत धारा म्हणतात. व्होल्टेज धारेला पुढे ढकलते आणि रोध तिला अडवतो. ओहमचा नियम: V = I × R.",
+      "real_world_analogy": "पाईपमधील पाण्यासारखे: दाब म्हणजे व्होल्टेज, प्रवाह म्हणजे धारा आणि अरुंद पाईप म्हणजे रोध.",
+      "key_takeaway": "ओहमचा नियम: V = I × R.",
+      "quiz": {
+        "question": "धारा 2 A आणि रोध 5 ओहम असल्यास व्होल्टेज किती?",
+        "expected": "10 व्होल्ट",
+        "accept": [
+          "10",
+          "10 v"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "V = I \\times R"
+      }
+    }
+  },
+  {
+    "id": "acids-and-bases",
+    "subject": "Science",
+    "class": 7,
+    "keywords": [
+      "acid",
+      "base",
+      "litmus",
+      "ph",
+      "sour",
+      "bitter",
+      "amla",
+      "kshar",
+      "अम्ल",
+      "क्षार",
+      "लिटमस",
+      "ಆಮ್ಲ",
+      "ಪ್ರತ್ಯಾಮ್ಲ",
+      "आम्ल",
+      "आम्लारी"
+    ],
+    "en": {
+      "topic": "Acids and bases",
+      "simple_explanation": "Acids taste sour and turn blue litmus paper red. Bases taste bitter, feel soapy, and turn red litmus paper blue. A pH below 7 is acidic, 7 is neutral, and above 7 is basic.",
+      "real_world_analogy": "Lemon juice and tamarind contain acids, while baking soda and soap water are bases.",
+      "key_takeaway": "Acids turn blue litmus red; bases turn red litmus blue.",
+      "quiz": {
+        "question": "What colour does lemon juice turn blue litmus paper?",
+        "expected": "Red",
+        "accept": [
+          "red",
+          "लाल",
+          "ಕೆಂಪು",
+          "तांबडा"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Acid (pH < 7)",
+          "Neutral (pH = 7)",
+          "Base (pH > 7)"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "अम्ल और क्षार (Acids and bases)",
+      "simple_explanation": "अम्ल स्वाद में खट्टे होते हैं और नीले लिटमस को लाल कर देते हैं। क्षार स्वाद में कड़वे और साबुन जैसे चिकने होते हैं, और लाल लिटमस को नीला करते हैं। pH 7 से कम अम्ल और 7 से अधिक क्षार होता है।",
+      "real_world_analogy": "नींबू और इमली में अम्ल होता है, जबकि मीठा सोडा और साबुन का पानी क्षार है।",
+      "key_takeaway": "अम्ल नीले लिटमस को लाल, और क्षार लाल को नीला करते हैं।",
+      "quiz": {
+        "question": "नींबू का रस नीले लिटमस को किस रंग में बदलता है?",
+        "expected": "लाल",
+        "accept": [
+          "लाल",
+          "red"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Acid (pH < 7)",
+          "Neutral (pH = 7)",
+          "Base (pH > 7)"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಆಮ್ಲಗಳು ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲಗಳು (Acids and bases)",
+      "simple_explanation": "ಆಮ್ಲಗಳು ಹುಳಿಯಾಗಿರುತ್ತವೆ ಮತ್ತು ನೀಲಿ ಲಿಟ್ಮಸ್ ಅನ್ನು ಕೆಂಪು ಮಾಡುತ್ತವೆ. ಪ್ರತ್ಯಾಮ್ಲಗಳು ಕಹಿಯಾಗಿದ್ದು ಕೆಂಪು ಲಿಟ್ಮಸ್ ಅನ್ನು ನೀಲಿ ಮಾಡುತ್ತವೆ. pH 7ಕ್ಕಿಂತ ಕಡಿಮೆ ಆಮ್ಲ, 7ಕ್ಕಿಂತ ಹೆಚ್ಚು ಪ್ರತ್ಯಾಮ್ಲ.",
+      "real_world_analogy": "ನಿಂಬೆ ರಸ ಆಮ್ಲ, ಸೋಪಿನ ನೀರು ಪ್ರತ್ಯಾಮ್ಲ.",
+      "key_takeaway": "ಆಮ್ಲ ನೀಲಿ ಲಿಟ್ಮಸ್ ಅನ್ನು ಕೆಂಪು ಮಾಡುತ್ತದೆ; ಪ್ರತ್ಯಾಮ್ಲ ಕೆಂಪನ್ನು ನೀಲಿ ಮಾಡುತ್ತದೆ.",
+      "quiz": {
+        "question": "ನಿಂಬೆ ರಸ ನೀಲಿ ಲಿಟ್ಮಸ್ ಅನ್ನು ಯಾವ ಬಣ್ಣಕ್ಕೆ ತಿರುಗಿಸುತ್ತದೆ?",
+        "expected": "ಕೆಂಪು",
+        "accept": [
+          "ಕೆಂಪು",
+          "red"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Acid (pH < 7)",
+          "Neutral (pH = 7)",
+          "Base (pH > 7)"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "आम्ल आणि आम्लारी (Acids and bases)",
+      "simple_explanation": "आम्ल चवीला आंबट असतात आणि निळ्या लिटमसला लाल करतात. आम्लारी चवीला कडू व बुळबुळीत असतात आणि लाल लिटमसला निळा करतात.",
+      "real_world_analogy": "लिंबाचा रस आम्ल आहे, तर खाण्याचा सोडा आणि साबण आम्लारी आहेत.",
+      "key_takeaway": "आम्ल निळा लिटमस लाल करतात; आम्लारी लाल लिटमस निळा करतात.",
+      "quiz": {
+        "question": "लिंबाचा रस निळ्या लिटमसचा रंग कोणता करतो?",
+        "expected": "लाल",
+        "accept": [
+          "लाल",
+          "तांबडा",
+          "red"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Acid (pH < 7)",
+          "Neutral (pH = 7)",
+          "Base (pH > 7)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "respiration",
+    "subject": "Science",
+    "class": 7,
+    "keywords": [
+      "respiration",
+      "breathing",
+      "glucose",
+      "oxygen",
+      "atp",
+      "shwasan",
+      "श्वसन",
+      "ऑक्सीजन",
+      "ಉಸಿರಾಟ",
+      "श्वसन"
+    ],
+    "en": {
+      "topic": "Respiration",
+      "simple_explanation": "Respiration is how living cells break down glucose using oxygen to release energy. Breathing brings oxygen into the lungs, and cells use it to power everything the body does.",
+      "real_world_analogy": "Just like burning wood releases heat, cells slowly burn food with oxygen to release energy.",
+      "key_takeaway": "Cells break down glucose with oxygen to release energy and carbon dioxide.",
+      "quiz": {
+        "question": "Which gas do our cells need for aerobic respiration?",
+        "expected": "Oxygen",
+        "accept": [
+          "oxygen",
+          "o2",
+          "ऑक्सीजन",
+          "ಆಮ್ಲಜನಕ",
+          "ऑक्सिजन"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Energy}"
+      }
+    },
+    "hi": {
+      "topic": "श्वसन (Respiration)",
+      "simple_explanation": "श्वसन वह प्रक्रिया है जिसमें कोशिकाएँ ऑक्सीजन की मदद से ग्लूकोज़ को तोड़कर ऊर्जा बनाती हैं। साँस लेने से ऑक्सीजन अंदर जाती है और शरीर को काम करने की ऊर्जा मिलती है।",
+      "real_world_analogy": "जैसे लकड़ी जलने से गर्मी मिलती है, वैसे ही कोशिकाएँ भोजन से ऊर्जा बनाती हैं।",
+      "key_takeaway": "कोशिकाएँ ऑक्सीजन से ग्लूकोज़ तोड़कर ऊर्जा और कार्बन डाइऑक्साइड बनाती हैं।",
+      "quiz": {
+        "question": "कोशिकाओं को ऊर्जा बनाने के लिए किस गैस की ज़रूरत होती है?",
+        "expected": "ऑक्सीजन",
+        "accept": [
+          "ऑक्सीजन",
+          "oxygen",
+          "o2"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Energy}"
+      }
+    },
+    "kn": {
+      "topic": "ಉಸಿರಾಟ (Respiration)",
+      "simple_explanation": "ಜೀವಕೋಶಗಳು ಆಮ್ಲಜನಕವನ್ನು ಬಳಸಿ ಗ್ಲೂಕೋಸ್ ಅನ್ನು ಒಡೆದು ಶಕ್ತಿ ಬಿಡುಗಡೆ ಮಾಡುವ ಪ್ರಕ್ರಿಯೆಯೇ ಉಸಿರಾಟ.",
+      "real_world_analogy": "ಒಲೆಯಲ್ಲಿ ಕಟ್ಟಿಗೆ ಉರಿದು ಶಾಖ ನೀಡುವಂತೆ ಜೀವಕೋಶಗಳು ಆಹಾರದಿಂದ ಶಕ್ತಿ ಪಡೆಯುತ್ತವೆ.",
+      "key_takeaway": "ಆಮ್ಲಜನಕ + ಗ್ಲೂಕೋಸ್ → ಶಕ್ತಿ + ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್.",
+      "quiz": {
+        "question": "ಜೀವಕೋಶಗಳಿಗೆ ಶಕ್ತಿ ತಯಾರಿಸಲು ಯಾವ ಅನಿಲ ಬೇಕು?",
+        "expected": "ಆಮ್ಲಜನಕ",
+        "accept": [
+          "ಆಮ್ಲಜನಕ",
+          "oxygen",
+          "o2"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Energy}"
+      }
+    },
+    "mr": {
+      "topic": "श्वसन (Respiration)",
+      "simple_explanation": "सजीवांच्या पेशी ऑक्सिजनच्या मदतीने ग्लुकोजचे विघटन करून ऊर्जा मिळवतात, याला श्वसन म्हणतात.",
+      "real_world_analogy": "जसे इंधन जळल्यावर उर्जा मिळते, तसे पेशी अन्नातून ऊर्जा तयार करतात.",
+      "key_takeaway": "पेशी ग्लुकोज आणि ऑक्सिजनपासून ऊर्जा तयार करतात.",
+      "quiz": {
+        "question": "पेशींना ऊर्जा तयार करण्यासाठी कोणता वायू लागतो?",
+        "expected": "ऑक्सिजन",
+        "accept": [
+          "ऑक्सिजन",
+          "oxygen",
+          "o2"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Energy}"
+      }
+    }
+  },
+  {
+    "id": "cell-structure",
+    "subject": "Science",
+    "class": 8,
+    "keywords": [
+      "cell",
+      "nucleus",
+      "mitochondria",
+      "cell wall",
+      "koshika",
+      "कोशिका",
+      "केंद्रक",
+      "ಜೀವಕೋಶ",
+      "पेशी",
+      "केंद्रक"
+    ],
+    "en": {
+      "topic": "Cell structure",
+      "simple_explanation": "The cell is the basic building block of all living things. Every cell has a membrane around it and a nucleus that acts like its control centre. Plant cells also have a rigid cell wall and chloroplasts.",
+      "real_world_analogy": "A cell is like a house: the membrane is the gate, the nucleus is the head office, and mitochondria are the power generators.",
+      "key_takeaway": "Cells are the basic unit of life; the nucleus controls the cell.",
+      "quiz": {
+        "question": "Which part of the cell acts as its control centre?",
+        "expected": "Nucleus",
+        "accept": [
+          "nucleus",
+          "केंद्रक",
+          "ನ್ಯೂಕ್ಲಿಯಸ್",
+          "केंद्रक"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "कोशिका की संरचना (Cell structure)",
+      "simple_explanation": "कोशिका सभी जीवों की सबसे छोटी और बुनियादी इकाई है। हर कोशिका के चारों ओर झिल्ली और बीच में केंद्रक होता है जो नियंत्रण केंद्र की तरह काम करता है। पौधों की कोशिका में कोशिका भित्ति भी होती है।",
+      "real_world_analogy": "कोशिका एक घर जैसी है: झिल्ली दरवाज़ा है, केंद्रक मुख्य दफ़्तर और माइटोकॉन्ड्रिया बिजलीघर है।",
+      "key_takeaway": "कोशिका जीवन की इकाई है और केंद्रक उसका नियंत्रण केंद्र है।",
+      "quiz": {
+        "question": "कोशिका का नियंत्रण केंद्र किसे कहते हैं?",
+        "expected": "केंद्रक",
+        "accept": [
+          "केंद्रक",
+          "nucleus"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಜೀವಕೋಶದ ರಚನೆ (Cell structure)",
+      "simple_explanation": "ಜೀವಕೋಶವು ಎಲ್ಲಾ ಜೀವಿಗಳ ಮೂಲಭೂತ ಘಟಕ. ಪ್ರತಿಯೊಂದು ಕೋಶಕ್ಕೂ ಪೊರೆ ಮತ್ತು ನಿಯಂತ್ರಣ ಕೇಂದ್ರವಾದ ನ್ಯೂಕ್ಲಿಯಸ್ ಇರುತ್ತದೆ.",
+      "real_world_analogy": "ಜೀವಕೋಶ ಮನೆಯಂತೆ: ಪೊರೆ ಬಾಗಿಲು, ನ್ಯೂಕ್ಲಿಯಸ್ ಕಚೇರಿ ಮತ್ತು ಮೈಟೊಕಾಂಡ್ರಿಯಾ ಪವರ್ ಹೌಸ್.",
+      "key_takeaway": "ಜೀವಕೋಶ ಜೀವದ ಮೂಲ ಘಟಕ; ನ್ಯೂಕ್ಲಿಯಸ್ ಅದನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.",
+      "quiz": {
+        "question": "ಜೀವಕೋಶದ ನಿಯಂತ್ರಣ ಕೇಂದ್ರ ಯಾವುದು?",
+        "expected": "ನ್ಯೂಕ್ಲಿಯಸ್",
+        "accept": [
+          "ನ್ಯೂಕ್ಲಿಯಸ್",
+          "nucleus"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "पेशीची रचना (Cell structure)",
+      "simple_explanation": "पेशी हा सर्व सजीवांचा मूलभूत घटक आहे. प्रत्येक पेशीभोवती पटल असते आणि मध्यभागी केंद्रक असते जे नियंत्रण केंद्र म्हणून काम करते.",
+      "real_world_analogy": "पेशी घरासारखी असते: पटल म्हणजे दार, केंद्रक म्हणजे मुख्य कार्यालय आणि तंतुकणिका म्हणजे वीज केंद्र.",
+      "key_takeaway": "पेशी हा जीवनाचा पाया आहे आणि केंद्रक तिचे नियंत्रण करते.",
+      "quiz": {
+        "question": "पेशीचे नियंत्रण केंद्र कोणते?",
+        "expected": "केंद्रक",
+        "accept": [
+          "केंद्रक",
+          "nucleus"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sound-waves",
+    "subject": "Science",
+    "class": 8,
+    "keywords": [
+      "sound",
+      "vibration",
+      "frequency",
+      "pitch",
+      "hertz",
+      "dhwani",
+      "ध्वनि",
+      "कंपन",
+      "आवृत्ति",
+      "ಶಬ್ದ",
+      "ಕಂಪನ",
+      "ध्वनी"
+    ],
+    "en": {
+      "topic": "Sound and vibrations",
+      "simple_explanation": "Sound is produced when an object vibrates. Faster vibrations produce a higher frequency and a shriller pitch, measured in Hertz. Sound needs a medium like air, water or solids to travel.",
+      "real_world_analogy": "Pluck a stretched rubber band and watch it blur as it vibrates and hums.",
+      "key_takeaway": "Vibrations make sound; frequency decides pitch, measured in Hertz.",
+      "quiz": {
+        "question": "What is the unit of frequency?",
+        "expected": "Hertz",
+        "accept": [
+          "hertz",
+          "hz",
+          "हर्ट्ज़",
+          "ಹರ್ಟ್ಜ್",
+          "हर्ट्झ"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "ध्वनि और कंपन (Sound)",
+      "simple_explanation": "जब कोई वस्तु कंपन करती है तब ध्वनि उत्पन्न होती है। तेज़ कंपन से आवृत्ति बढ़ती है और आवाज़ पतली होती है। आवृत्ति को हर्ट्ज़ में मापा जाता है और ध्वनि को चलने के लिए हवा जैसे माध्यम की ज़रूरत होती है।",
+      "real_world_analogy": "खिंचे हुए रबर बैंड को छेड़ने पर वह काँपता है और आवाज़ आती है।",
+      "key_takeaway": "कंपन से ध्वनि बनती है; आवृत्ति की इकाई हर्ट्ज़ है।",
+      "quiz": {
+        "question": "आवृत्ति की इकाई क्या है?",
+        "expected": "हर्ट्ज़",
+        "accept": [
+          "हर्ट्ज़",
+          "hertz",
+          "hz"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಶಬ್ದ ಮತ್ತು ಕಂಪನ (Sound)",
+      "simple_explanation": "ವಸ್ತುಗಳು ಕಂಪಿಸಿದಾಗ ಶಬ್ದ ಉಂಟಾಗುತ್ತದೆ. ವೇಗವಾದ ಕಂಪನವು ಹೆಚ್ಚಿನ ಆವೃತ್ತಿ (ಹರ್ಟ್ಜ್) ಮತ್ತು ತೀಕ್ಷ್ಣ ಸ್ವರ ನೀಡುತ್ತದೆ.",
+      "real_world_analogy": "ಎಳೆದ ರಬ್ಬರ್ ಬ್ಯಾಂಡ್ ಮೀಟಿದಾಗ ಅದು ಕಂಪಿಸಿ ಶಬ್ದ ಮಾಡುತ್ತದೆ.",
+      "key_takeaway": "ಕಂಪನದಿಂದ ಶಬ್ದ ಹುಟ್ಟುತ್ತದೆ; ಆವೃತ್ತಿಯನ್ನು ಹರ್ಟ್ಜ್‌ನಲ್ಲಿ ಅಳೆಯುತ್ತಾರೆ.",
+      "quiz": {
+        "question": "ಆವೃತ್ತಿಯ ಏಕಮಾನ ಯಾವುದು?",
+        "expected": "ಹರ್ಟ್ಜ್",
+        "accept": [
+          "ಹರ್ಟ್ಜ್",
+          "hertz",
+          "hz"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "ध्वनी आणि कंपने (Sound)",
+      "simple_explanation": "वस्तूच्या कंपनामुळे ध्वनी निर्माण होतो. वेगवान कंपनांमुळे वारंवारता वाढते, जी हर्ट्झमध्ये मोजतात.",
+      "real_world_analogy": "ताणलेला रबर बँड ओढून सोडल्यास तो थरथरतो आणि आवाज येतो.",
+      "key_takeaway": "कंपनांमुळे ध्वनी तयार होतो; वारंवारतेचे एकक हर्ट्झ आहे.",
+      "quiz": {
+        "question": "वारंवारतेचे एकक कोणते?",
+        "expected": "हर्ट्झ",
+        "accept": [
+          "हर्ट्झ",
+          "hertz",
+          "hz"
+        ]
+      }
+    }
+  },
+  {
+    "id": "a-minus-b-square",
+    "subject": "Maths",
+    "class": 8,
+    "keywords": [
+      "(a-b)^2",
+      "(a-b)2",
+      "a minus b whole square",
+      "a-b whole square",
+      "माइनस बी",
+      "होल स्क्वायर"
+    ],
+    "en": {
+      "topic": "(a - b)² identity",
+      "simple_explanation": "Start with a square of side a and trim a strip of width b from two edges to get side (a - b). Removing two strips of area ab removes the corner b² twice, so we add b² back once.",
+      "real_world_analogy": "If you cut a border of width b off two sides of a square mat, you must add back the small corner overlap once.",
+      "key_takeaway": "(a - b)² = a² - 2ab + b².",
+      "quiz": {
+        "question": "In (a - b)², what is the sign of 2ab?",
+        "expected": "Minus",
+        "accept": [
+          "minus",
+          "negative",
+          "-",
+          "माइनस",
+          "ऋण"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "(a - b)^2 = a^2 - 2ab + b^2"
+      }
+    },
+    "hi": {
+      "topic": "(a - b)² सर्वसमिका",
+      "simple_explanation": "a भुजा के वर्ग से दो किनारों पर b चौड़ाई की पट्टी हटाने पर (a - b) भुजा बचती है। दो बार ab घटाने में कोने का b² दो बार घट जाता है, इसलिए एक b² वापस जोड़ते हैं।",
+      "real_world_analogy": "वर्गाकार चटाई के दो किनारों से पट्टी काटने पर कोने का छोटा टुकड़ा दो बार न कटे इसलिए एक बार जोड़ते हैं।",
+      "key_takeaway": "(a - b)² = a² - 2ab + b².",
+      "quiz": {
+        "question": "(a - b)² में 2ab के आगे कौन-सा चिह्न होता है?",
+        "expected": "घटाव (Minus)",
+        "accept": [
+          "माइनस",
+          "घटाव",
+          "minus",
+          "-"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "(a - b)^2 = a^2 - 2ab + b^2"
+      }
+    },
+    "kn": {
+      "topic": "(a - b)² ನಿತ್ಯಸಮೀಕರಣ",
+      "simple_explanation": "a ಬಾಹುವಿನ ಚೌಕದಿಂದ ಎರಡು ಬದಿಯಲ್ಲಿ b ಅಗಲ ಕಡಿಮೆ ಮಾಡಿದಾಗ (a - b) ಬಾಹು ಸಿಗುತ್ತದೆ. ಎರಡು ab ತೆಗೆಯುವಾಗ ಮೂಲೆಯ b² ಎರಡು ಬಾರಿ ಕಳೆಯಲ್ಪಡುತ್ತದೆ, ಆದ್ದರಿಂದ ಒಮ್ಮೆ b² ಕೂಡಿಸುತ್ತೇವೆ.",
+      "real_world_analogy": "ಚೌಕ ಚಾಪೆಯ ಎರಡು ಬದಿಯ ಅಂಚು ಕತ್ತರಿಸಿದಾಗ ಮೂಲೆಯ ಭಾಗವನ್ನು ಒಮ್ಮೆ ಸೇರಿಸಿದಂತೆ.",
+      "key_takeaway": "(a - b)² = a² - 2ab + b².",
+      "quiz": {
+        "question": "(a - b)² ನಲ್ಲಿ 2ab ಚಿಹ್ನೆ ಯಾವುದು?",
+        "expected": "ಮೈನಸ್ (-)",
+        "accept": [
+          "minus",
+          "-",
+          "ಮೈನಸ್"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "(a - b)^2 = a^2 - 2ab + b^2"
+      }
+    },
+    "mr": {
+      "topic": "(a - b)² नित्यसमीकरण",
+      "simple_explanation": "a बाजूच्या चौरसातून दोन बाजूंनी b रुंदीची पट्टी कमी केल्यास (a - b) बाजू उरते. दोन वेळा ab वजा करताना कोपऱ्याचा b² दोनदा वजा होतो, म्हणून एकदा b² मिळवतो.",
+      "real_world_analogy": "चौरस चटईच्या दोन बाजू कापल्यास कोपऱ्याचा भाग एकदा परत जोडल्यासारखे.",
+      "key_takeaway": "(a - b)² = a² - 2ab + b².",
+      "quiz": {
+        "question": "(a - b)² मध्ये 2ab चे चिन्ह कोणते?",
+        "expected": "वजा (-)",
+        "accept": [
+          "वजा",
+          "minus",
+          "-"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "(a - b)^2 = a^2 - 2ab + b^2"
+      }
+    }
+  },
+  {
+    "id": "difference-of-squares",
+    "subject": "Maths",
+    "class": 8,
+    "keywords": [
+      "a^2-b^2",
+      "a2-b2",
+      "difference of squares",
+      "a square minus b square",
+      "वर्गों का अंतर"
+    ],
+    "en": {
+      "topic": "Difference of two squares",
+      "simple_explanation": "When you subtract a smaller square b² from a larger square a², the remaining L-shape can be sliced and rearranged into a single rectangle of sides (a + b) and (a - b).",
+      "real_world_analogy": "Cut a small square from the corner of a paper square and slide the side strip to form a neat rectangle.",
+      "key_takeaway": "a² - b² = (a + b)(a - b).",
+      "quiz": {
+        "question": "Factorise x² - 9 using this identity.",
+        "expected": "(x + 3)(x - 3)",
+        "accept": [
+          "(x+3)(x-3)",
+          "(x + 3)(x - 3)",
+          "x+3 x-3"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "a^2 - b^2 = (a + b)(a - b)"
+      }
+    },
+    "hi": {
+      "topic": "दो वर्गों का अंतर (a² - b²)",
+      "simple_explanation": "बड़े वर्ग a² में से छोटा वर्ग b² निकालने पर जो L-आकार बचता है, उसे काटकर (a + b) और (a - b) भुजाओं वाला एक आयत बनाया जा सकता है।",
+      "real_world_analogy": "कागज के चौकोर टुकड़े के कोने से छोटा वर्ग काटकर पट्टी को दूसरी तरफ रखने से आयत बनता है।",
+      "key_takeaway": "a² - b² = (a + b)(a - b).",
+      "quiz": {
+        "question": "इस सूत्र से x² - 9 के गुणनखंड क्या होंगे?",
+        "expected": "(x + 3)(x - 3)",
+        "accept": [
+          "(x+3)(x-3)",
+          "(x + 3)(x - 3)"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "a^2 - b^2 = (a + b)(a - b)"
+      }
+    },
+    "kn": {
+      "topic": "ಎರಡು ವರ್ಗಗಳ ವ್ಯತ್ಯಾಸ (a² - b²)",
+      "simple_explanation": "ದೊಡ್ಡ ಚೌಕ a² ನಿಂದ ಸಣ್ಣ ಚೌಕ b² ಕಳೆದಾಗ ಉಳಿಯುವ ಆಕಾರವನ್ನು (a + b) ಮತ್ತು (a - b) ಬಾಹುಗಳ ಆಯತವಾಗಿ ಜೋಡಿಸಬಹುದು.",
+      "real_world_analogy": "ಕಾಗದದ ಚೌಕದ ಮೂಲೆಯಿಂದ ಸಣ್ಣ ಚೌಕ ಕತ್ತರಿಸಿ ಪಕ್ಕಕ್ಕೆ ಇಟ್ಟು ಆಯತ ಮಾಡಿದಂತೆ.",
+      "key_takeaway": "a² - b² = (a + b)(a - b).",
+      "quiz": {
+        "question": "x² - 9 ಇದರ ಅಪವರ್ತನಗಳೇನು?",
+        "expected": "(x + 3)(x - 3)",
+        "accept": [
+          "(x+3)(x-3)",
+          "(x + 3)(x - 3)"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "a^2 - b^2 = (a + b)(a - b)"
+      }
+    },
+    "mr": {
+      "topic": "दोन वर्गांचा फरक (a² - b²)",
+      "simple_explanation": "मोठ्या चौरसातून a² लहान चौरस b² वजा केल्यास उरलेला भाग (a + b) आणि (a - b) बाजूंच्या आयताच्या रूपात मांडता येतो.",
+      "real_world_analogy": "कागदाच्या चौरसाचा कोपरा कापून बाजूला जोडल्यास आयत तयार होतो.",
+      "key_takeaway": "a² - b² = (a + b)(a - b).",
+      "quiz": {
+        "question": "x² - 9 चे अवयव कोणते?",
+        "expected": "(x + 3)(x - 3)",
+        "accept": [
+          "(x+3)(x-3)",
+          "(x + 3)(x - 3)"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "a^2 - b^2 = (a + b)(a - b)"
+      }
+    }
+  },
+  {
+    "id": "fractions-and-decimals",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "fraction",
+      "fractions",
+      "decimal",
+      "numerator",
+      "denominator",
+      "bhinn",
+      "dashamlav",
+      "भिन्न",
+      "दशमलव",
+      "ಭಿನ್ನರಾಶಿ",
+      "दशांश",
+      "अपूर्णांक"
+    ],
+    "en": {
+      "topic": "Fractions and decimals",
+      "simple_explanation": "A fraction shows equal parts of a whole, written as numerator over denominator. A decimal is another way to write fractions whose denominators are 10, 100 or 1000.",
+      "real_world_analogy": "Cutting a roti into 4 equal slices and taking 1 slice is 1/4, which equals 0.25.",
+      "key_takeaway": "Fractions and decimals both represent parts of a whole.",
+      "quiz": {
+        "question": "What is 1/2 written as a decimal?",
+        "expected": "0.5",
+        "accept": [
+          "0.5",
+          ".5",
+          "half"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\frac{1}{4} = 0.25"
+      }
+    },
+    "hi": {
+      "topic": "भिन्न और दशमलव (Fractions and decimals)",
+      "simple_explanation": "भिन्न किसी पूरी चीज़ के बराबर हिस्सों को दिखाती है, जिसमें ऊपर अंश और नीचे हर होता है। दशमलव 10 या 100 हर वाली भिन्न को लिखने का आसान तरीका है।",
+      "real_world_analogy": "एक रोटी के 4 बराबर टुकड़ों में से 1 टुकड़ा 1/4 है, जिसे दशमलव में 0.25 लिखते हैं।",
+      "key_takeaway": "भिन्न और दशमलव दोनों किसी पूरे भाग के हिस्से दिखाते हैं।",
+      "quiz": {
+        "question": "1/2 को दशमलव में क्या लिखेंगे?",
+        "expected": "0.5",
+        "accept": [
+          "0.5",
+          ".5"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\frac{1}{4} = 0.25"
+      }
+    },
+    "kn": {
+      "topic": "ಭಿನ್ನರಾಶಿ ಮತ್ತು ದಶಮಾಂಶ (Fractions and decimals)",
+      "simple_explanation": "ಭಿನ್ನರಾಶಿ ಪೂರ್ಣ ವಸ್ತುವಿನ ಸಮಾನ ಭಾಗಗಳನ್ನು ತೋರಿಸುತ್ತದೆ. 10 ಅಥವಾ 100 ಛೇದವಿರುವ ಭಿನ್ನರಾಶಿಗಳನ್ನು ದಶಮಾಂಶದಲ್ಲಿ ಬರೆಯುತ್ತೇವೆ.",
+      "real_world_analogy": "ಒಂದು ರೊಟ್ಟಿಯ 4 ಭಾಗಗಳಲ್ಲಿ 1 ಭಾಗವು 1/4 ಅಥವಾ 0.25 ಆಗಿದೆ.",
+      "key_takeaway": "ಭಿನ್ನರಾಶಿ ಮತ್ತು ದಶಮಾಂಶ ಎರಡೂ ಭಾಗಗಳನ್ನು ತೋರಿಸುತ್ತವೆ.",
+      "quiz": {
+        "question": "1/2 ರ ದಶಮಾಂಶ ರೂಪ ಯಾವುದು?",
+        "expected": "0.5",
+        "accept": [
+          "0.5",
+          ".5"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\frac{1}{4} = 0.25"
+      }
+    },
+    "mr": {
+      "topic": "अपूर्णांक आणि दशांश (Fractions and decimals)",
+      "simple_explanation": "अपूर्णांक पूर्ण वस्तूचे समान भाग दाखवतो. छेद 10 किंवा 100 असलेले अपूर्णांक दशांश रूपात लिहिले जातात.",
+      "real_world_analogy": "एका पोळीचे 4 समान भाग करून 1 भाग घेतल्यास तो 1/4 म्हणजेच 0.25 असतो.",
+      "key_takeaway": "अपूर्णांक आणि दशांश दोन्ही पूर्णाचे भाग दाखवतात.",
+      "quiz": {
+        "question": "1/2 चे दशांश रूप काय?",
+        "expected": "0.5",
+        "accept": [
+          "0.5",
+          ".5"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\frac{1}{4} = 0.25"
+      }
+    }
+  },
+  {
+    "id": "ratios-and-proportions",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "ratio",
+      "proportion",
+      "anupat",
+      "samanupat",
+      "अनुपात",
+      "समानुपात",
+      "ಅನುಪಾತ",
+      "गुणोत्तर"
+    ],
+    "en": {
+      "topic": "Ratios and proportions",
+      "simple_explanation": "A ratio compares two quantities of the same kind by division, written as a:b. When two ratios are equal, they are in proportion.",
+      "real_world_analogy": "To make tea for 2 people you use 1 cup milk and 1 cup water (1:1); for 4 people you use 2:2, which is the same proportion.",
+      "key_takeaway": "A ratio compares quantities; equal ratios form a proportion.",
+      "quiz": {
+        "question": "Simplify the ratio 6:9.",
+        "expected": "2:3",
+        "accept": [
+          "2:3",
+          "2 to 3",
+          "2/3"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "a : b = c : d"
+      }
+    },
+    "hi": {
+      "topic": "अनुपात और समानुपात (Ratio and proportion)",
+      "simple_explanation": "अनुपात एक ही तरह की दो मात्राओं की तुलना करता है, जिसे a:b लिखते हैं। जब दो अनुपात बराबर होते हैं, तो वे समानुपात में कहलाते हैं।",
+      "real_world_analogy": "2 लोगों की चाय में 1 कप दूध और 1 कप पानी (1:1) लगता है; 4 लोगों के लिए 2:2 समान अनुपात है।",
+      "key_takeaway": "अनुपात तुलना करता है; बराबर अनुपात समानुपात बनाते हैं।",
+      "quiz": {
+        "question": "6:9 का सरल अनुपात क्या होगा?",
+        "expected": "2:3",
+        "accept": [
+          "2:3",
+          "2 to 3"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "a : b = c : d"
+      }
+    },
+    "kn": {
+      "topic": "ಅನುಪಾತ ಮತ್ತು ಸಮಾನುಪಾತ (Ratio and proportion)",
+      "simple_explanation": "ಅನುಪಾತವು ಎರಡು ಪ್ರಮಾಣಗಳನ್ನು ಹೋಲಿಸುತ್ತದೆ (a:b). ಎರಡು ಅನುಪಾತಗಳು ಸಮವಾಗಿದ್ದರೆ ಅವು ಸಮಾನುಪಾತದಲ್ಲಿವೆ ಎನ್ನುತ್ತೇವೆ.",
+      "real_world_analogy": "2 ಜನರಿಗೆ ಚಹಾ ಮಾಡಲು 1:1 ಹಾಲು-ನೀರು ಬೇಕಾದರೆ, 4 ಜನರಿಗೆ 2:2 ಅದೇ ಅನುಪಾತ.",
+      "key_takeaway": "ಅನುಪಾತ ಹೋಲಿಕೆ ಮಾಡುತ್ತದೆ; ಸಮ ಅನುಪಾತಗಳು ಸಮಾನುಪಾತ.",
+      "quiz": {
+        "question": "6:9 ರ ಸರಳ ಅನುಪಾತ ಯಾವುದು?",
+        "expected": "2:3",
+        "accept": [
+          "2:3",
+          "2 to 3"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "a : b = c : d"
+      }
+    },
+    "mr": {
+      "topic": "गुणोत्तर आणि प्रमाण (Ratio and proportion)",
+      "simple_explanation": "गुणोत्तर एकाच प्रकारच्या दोन राशींची तुलना करते (a:b). दोन गुणोत्तरे समान असल्यास ती प्रमाणात असतात.",
+      "real_world_analogy": "2 जणांसाठी चहा करताना 1:1 दूध-पाणी लागते, तर 4 जणांसाठी 2:2 हेच प्रमाण आहे.",
+      "key_takeaway": "गुणोत्तर तुलना करते; समान गुणोत्तरे प्रमाणात असतात.",
+      "quiz": {
+        "question": "6:9 चे सोपे रूप काय?",
+        "expected": "2:3",
+        "accept": [
+          "2:3",
+          "2 to 3"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "a : b = c : d"
+      }
+    }
+  },
+  {
+    "id": "percentage",
+    "subject": "Maths",
+    "class": 7,
+    "keywords": [
+      "percentage",
+      "percent",
+      "pratishat",
+      "प्रतिशत",
+      "ಶೇಕಡಾ",
+      "टक्केवारी"
+    ],
+    "en": {
+      "topic": "Percentage",
+      "simple_explanation": "Percent means per hundred. A percentage lets us compare scores or discounts on a common scale of 100. To find a percentage, divide the part by the whole and multiply by 100.",
+      "real_world_analogy": "Scoring 40 out of 50 is 80 out of 100, which is 80%.",
+      "key_takeaway": "Percent means out of 100: (Part / Whole) × 100.",
+      "quiz": {
+        "question": "What is 25% of 200?",
+        "expected": "50",
+        "accept": [
+          "50",
+          "fifty",
+          "पचास"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\% = \\frac{\\text{Part}}{\\text{Whole}} \\times 100"
+      }
+    },
+    "hi": {
+      "topic": "प्रतिशत (Percentage)",
+      "simple_explanation": "प्रतिशत का अर्थ है प्रति सौ। इससे हम अंकों या छूट की तुलना 100 के पैमाने पर कर सकते हैं। प्रतिशत निकालने के लिए हिस्से को कुल से भाग देकर 100 से गुणा करते हैं।",
+      "real_world_analogy": "50 में से 40 अंक आना, 100 में से 80 यानी 80% के बराबर है।",
+      "key_takeaway": "प्रतिशत यानी 100 में से कितना: (भाग / कुल) × 100.",
+      "quiz": {
+        "question": "200 का 25% कितना होगा?",
+        "expected": "50",
+        "accept": [
+          "50",
+          "पचास"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\% = \\frac{\\text{Part}}{\\text{Whole}} \\times 100"
+      }
+    },
+    "kn": {
+      "topic": "ಶೇಕಡಾವಾರು (Percentage)",
+      "simple_explanation": "ಶೇಕಡಾ ಎಂದರೆ ಪ್ರತಿ ನೂರಕ್ಕೆ ಎಷ್ಟು ಎಂದು ಅರ್ಥ. ಭಾಗವನ್ನು ಪೂರ್ಣದಿಂದ ಭಾಗಿಸಿ 100ರಿಂದ ಗುಣಿಸಿದರೆ ಶೇಕಡಾ ಸಿಗುತ್ತದೆ.",
+      "real_world_analogy": "50ರಲ್ಲಿ 40 ಅಂಕಗಳು ಬಂದರೆ ಅದು 100ಕ್ಕೆ 80 ಅಂದರೆ 80%.",
+      "key_takeaway": "ಶೇಕಡಾ = (ಭಾಗ / ಪೂರ್ಣ) × 100.",
+      "quiz": {
+        "question": "200 ರ 25% ಎಷ್ಟು?",
+        "expected": "50",
+        "accept": [
+          "50",
+          "ಐವತ್ತು"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\% = \\frac{\\text{Part}}{\\text{Whole}} \\times 100"
+      }
+    },
+    "mr": {
+      "topic": "टक्केवारी (Percentage)",
+      "simple_explanation": "टक्के किंवा प्रतिशत म्हणजे शंभरातील भाग. भागाला एकूण संख्येने भागून 100 ने गुणल्यास टक्केवारी मिळते.",
+      "real_world_analogy": "50 पैकी 40 गुण म्हणजे 100 पैकी 80, अर्थात 80%.",
+      "key_takeaway": "टक्केवारी = (भाग / एकूण) × 100.",
+      "quiz": {
+        "question": "200 चे 25% किती?",
+        "expected": "50",
+        "accept": [
+          "50",
+          "पन्नास"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\% = \\frac{\\text{Part}}{\\text{Whole}} \\times 100"
+      }
+    }
+  },
+  {
+    "id": "simple-interest",
+    "subject": "Maths",
+    "class": 7,
+    "keywords": [
+      "simple interest",
+      "principal",
+      "rate",
+      "byaj",
+      "साधारण ब्याज",
+      "मूलधन",
+      "ಸರಳ ಬಡ್ಡಿ",
+      "सरळव्याज"
+    ],
+    "en": {
+      "topic": "Simple interest",
+      "simple_explanation": "When you borrow or deposit money, the extra money paid or earned is interest. Simple interest is calculated only on the original principal using rate and time.",
+      "real_world_analogy": "If you deposit ₹1000 in a bank at 10% per year, you earn ₹100 extra each year.",
+      "key_takeaway": "SI = (P × R × T) / 100.",
+      "quiz": {
+        "question": "Find the simple interest on ₹500 at 10% for 2 years.",
+        "expected": "100",
+        "accept": [
+          "100",
+          "₹100",
+          "100 rupees"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "SI = \\frac{P \\times R \\times T}{100}"
+      }
+    },
+    "hi": {
+      "topic": "साधारण ब्याज (Simple interest)",
+      "simple_explanation": "जब हम पैसे उधार लेते या जमा करते हैं, तो उस पर मिलने या देने वाला अतिरिक्त पैसा ब्याज कहलाता है। साधारण ब्याज हमेशा मूलधन पर दर और समय के हिसाब से निकलता है।",
+      "real_world_analogy": "बैंक में ₹1000 10% सालाना पर रखने से हर साल ₹100 ब्याज मिलता है।",
+      "key_takeaway": "साधारण ब्याज = (मूलधन × दर × समय) / 100.",
+      "quiz": {
+        "question": "₹500 पर 10% की दर से 2 साल का साधारण ब्याज कितना होगा?",
+        "expected": "100",
+        "accept": [
+          "100",
+          "100 रुपये"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "SI = \\frac{P \\times R \\times T}{100}"
+      }
+    },
+    "kn": {
+      "topic": "ಸರಳ ಬಡ್ಡಿ (Simple interest)",
+      "simple_explanation": "ಹಣವನ್ನು ಸಾಲ ಪಡೆದಾಗ ಅಥವಾ ಬ್ಯಾಂಕಿನಲ್ಲಿ ಇಟ್ಟಾಗ ಸಿಗುವ ಹೆಚ್ಚುವರಿ ಹಣವೇ ಬಡ್ಡಿ. ಸರಳ ಬಡ್ಡಿಯನ್ನು ಮೂಲಧನ, ದರ ಮತ್ತು ಅವಧಿಯಿಂದ ಲೆಕ್ಕ ಹಾಕುತ್ತಾರೆ.",
+      "real_world_analogy": "₹1000 ಅನ್ನು ವಾರ್ಷಿಕ 10% ದರದಲ್ಲಿ ಇಟ್ಟರೆ ಪ್ರತಿ ವರ್ಷ ₹100 ಬಡ್ಡಿ ಸಿಗುತ್ತದೆ.",
+      "key_takeaway": "SI = (P × R × T) / 100.",
+      "quiz": {
+        "question": "₹500 ಕ್ಕೆ 10% ದರದಲ್ಲಿ 2 ವರ್ಷದ ಸರಳ ಬಡ್ಡಿ ಎಷ್ಟು?",
+        "expected": "100",
+        "accept": [
+          "100",
+          "100 ರೂಪಾಯಿ"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "SI = \\frac{P \\times R \\times T}{100}"
+      }
+    },
+    "mr": {
+      "topic": "सरळव्याज (Simple interest)",
+      "simple_explanation": "पैसे कर्जाने घेतल्यास किंवा बँकेत ठेवल्यास मिळणारे जास्तीचे पैसे म्हणजे व्याज. सरळव्याज मुद्दल, दर आणि मुदत यांवर काढले जाते.",
+      "real_world_analogy": "बँकेत ₹1000 10% दराने ठेवल्यास दरवर्षी ₹100 व्याज मिळते.",
+      "key_takeaway": "SI = (P × R × T) / 100.",
+      "quiz": {
+        "question": "₹500 वर 10% दराने 2 वर्षांचे सरळव्याज किती?",
+        "expected": "100",
+        "accept": [
+          "100",
+          "100 रुपये"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "SI = \\frac{P \\times R \\times T}{100}"
+      }
+    }
+  },
+  {
+    "id": "area-and-perimeter",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "area",
+      "perimeter",
+      "rectangle",
+      "square",
+      "kshetrafal",
+      "parimap",
+      "क्षेत्रफल",
+      "परिमाप",
+      "ವಿಸ್ತೀರ್ಣ",
+      "ಸುತ್ತಳತೆ",
+      "क्षेत्रफळ",
+      "परिमिती"
+    ],
+    "en": {
+      "topic": "Area and perimeter",
+      "simple_explanation": "Perimeter is the total distance around the outside edge of a shape. Area is the amount of flat surface inside the shape.",
+      "real_world_analogy": "Building a fence around a farm uses perimeter; laying tiles across the floor uses area.",
+      "key_takeaway": "Perimeter is the boundary length; area is the space inside.",
+      "quiz": {
+        "question": "What is the area of a rectangle of length 5 cm and breadth 3 cm?",
+        "expected": "15",
+        "accept": [
+          "15",
+          "15 sq cm",
+          "15 cm2"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\text{Area} = l \\times b,\\quad \\text{Perimeter} = 2(l + b)"
+      }
+    },
+    "hi": {
+      "topic": "क्षेत्रफल और परिमाप (Area and perimeter)",
+      "simple_explanation": "परिमाप किसी आकृति के चारों ओर की कुल बाहरी लंबाई है। क्षेत्रफल आकृति के अंदर की पूरी सतह को कहते हैं।",
+      "real_world_analogy": "खेत के चारों ओर बाड़ लगाने के लिए परिमाप और कमरे में टाइल्स लगाने के लिए क्षेत्रफल चाहिए।",
+      "key_takeaway": "परिमाप बाहरी घेरा है; क्षेत्रफल अंदर की जगह है।",
+      "quiz": {
+        "question": "5 सेमी लंबाई और 3 सेमी चौड़ाई वाले आयत का क्षेत्रफल कितना होगा?",
+        "expected": "15",
+        "accept": [
+          "15",
+          "15 वर्ग सेमी"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\text{Area} = l \\times b,\\quad \\text{Perimeter} = 2(l + b)"
+      }
+    },
+    "kn": {
+      "topic": "ವಿಸ್ತೀರ್ಣ ಮತ್ತು ಸುತ್ತಳತೆ (Area and perimeter)",
+      "simple_explanation": "ಸುತ್ತಳತೆ ಎಂದರೆ ಆಕೃತಿಯ ಹೊರ ಅಂಚಿನ ಒಟ್ಟು ಉದ್ದ. ವಿಸ್ತೀರ್ಣ ಎಂದರೆ ಆಕೃತಿಯ ಒಳಗಿರುವ ಜಾಗ.",
+      "real_world_analogy": "ಹೊಲದ ಸುತ್ತ ಬೇಲಿ ಹಾಕಲು ಸುತ್ತಳತೆ, ನೆಲಕ್ಕೆ ಟೈಲ್ಸ್ ಹಾಕಲು ವಿಸ್ತೀರ್ಣ ಬೇಕು.",
+      "key_takeaway": "ಸುತ್ತಳತೆ ಹೊರ ಗಡಿ; ವಿಸ್ತೀರ್ಣ ಒಳ ಜಾಗ.",
+      "quiz": {
+        "question": "5 cm ಉದ್ದ ಮತ್ತು 3 cm ಅಗಲದ ಆಯತದ ವಿಸ್ತೀರ್ಣ ಎಷ್ಟು?",
+        "expected": "15",
+        "accept": [
+          "15",
+          "15 sq cm"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\text{Area} = l \\times b,\\quad \\text{Perimeter} = 2(l + b)"
+      }
+    },
+    "mr": {
+      "topic": "क्षेत्रफळ आणि परिमिती (Area and perimeter)",
+      "simple_explanation": "परिमिती म्हणजे आकृतीच्या सर्व बाजूंच्या लांबीची बेरीज. क्षेत्रफळ म्हणजे आकृतीने व्यापलेली आतील जागा.",
+      "real_world_analogy": "शेताभोवती कुंपण घालायला परिमिती, तर फरशी बसवायला क्षेत्रफळ लागते.",
+      "key_takeaway": "परिमिती म्हणजे कडांची लांबी; क्षेत्रफळ म्हणजे आतील जागा.",
+      "quiz": {
+        "question": "5 सेमी लांब आणि 3 सेमी रुंद आयताचे क्षेत्रफळ किती?",
+        "expected": "15",
+        "accept": [
+          "15",
+          "15 चौ सेमी"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\text{Area} = l \\times b,\\quad \\text{Perimeter} = 2(l + b)"
+      }
+    }
+  },
+  {
+    "id": "circle-area-circumference",
+    "subject": "Maths",
+    "class": 7,
+    "keywords": [
+      "circle",
+      "circumference",
+      "radius",
+      "diameter",
+      "pi",
+      "vritt",
+      "paridhi",
+      "वृत्त",
+      "परिधि",
+      "त्रिज्या",
+      "ವೃತ್ತ",
+      "ಪರಿಧಿ",
+      "वर्तुळ",
+      "परीघ"
+    ],
+    "en": {
+      "topic": "Circle area and circumference",
+      "simple_explanation": "The distance from the centre of a circle to its edge is the radius r. The outer boundary length is the circumference 2πr, and the area inside is πr².",
+      "real_world_analogy": "A bicycle wheel's rim length is its circumference, while the space inside a circular plate is its area.",
+      "key_takeaway": "Circumference = 2πr and Area = πr².",
+      "quiz": {
+        "question": "If the radius of a circle is 7 cm (take π = 22/7), what is its circumference?",
+        "expected": "44",
+        "accept": [
+          "44",
+          "44 cm",
+          "forty four"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "C = 2\\pi r,\\quad A = \\pi r^2"
+      }
+    },
+    "hi": {
+      "topic": "वृत्त का क्षेत्रफल और परिधि (Circle)",
+      "simple_explanation": "वृत्त के केंद्र से किनारे तक की दूरी त्रिज्या r कहलाती है। इसके बाहरी घेरे की लंबाई यानी परिधि 2πr और अंदर का क्षेत्रफल πr² होता है।",
+      "real_world_analogy": "साइकिल के पहिये की रिम की लंबाई परिधि है और गोल थाली की सतह क्षेत्रफल है।",
+      "key_takeaway": "परिधि = 2πr और क्षेत्रफल = πr².",
+      "quiz": {
+        "question": "यदि त्रिज्या 7 सेमी हो (π = 22/7), तो परिधि कितनी होगी?",
+        "expected": "44",
+        "accept": [
+          "44",
+          "44 सेमी"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "C = 2\\pi r,\\quad A = \\pi r^2"
+      }
+    },
+    "kn": {
+      "topic": "ವೃತ್ತದ ವಿಸ್ತೀರ್ಣ ಮತ್ತು ಪರಿಧಿ (Circle)",
+      "simple_explanation": "ವೃತ್ತದ ಕೇಂದ್ರದಿಂದ ಅಂಚಿಗಿರುವ ದೂರ ತ್ರಿಜ್ಯ r. ಹೊರ ಅಂಚಿನ ಉದ್ದ ಪರಿಧಿ 2πr ಮತ್ತು ಒಳಗಿನ ವಿಸ್ತೀರ್ಣ πr².",
+      "real_world_analogy": "ಸೈಕಲ್ ಚಕ್ರದ ಅಂಚು ಪರಿಧಿ, ತಟ್ಟೆಯ ಮೇಲ್ಮೈ ವಿಸ್ತೀರ್ಣ.",
+      "key_takeaway": "ಪರಿಧಿ = 2πr ಮತ್ತು ವಿಸ್ತೀರ್ಣ = πr².",
+      "quiz": {
+        "question": "ತ್ರಿಜ್ಯ 7 cm ಆದರೆ (π = 22/7) ಪರಿಧಿ ಎಷ್ಟು?",
+        "expected": "44",
+        "accept": [
+          "44",
+          "44 cm"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "C = 2\\pi r,\\quad A = \\pi r^2"
+      }
+    },
+    "mr": {
+      "topic": "वर्तुळाचे क्षेत्रफळ आणि परीघ (Circle)",
+      "simple_explanation": "वर्तुळाच्या केंद्रापासून कडेपर्यंतचे अंतर म्हणजे त्रिज्या r. बाहेरील कडेची लांबी म्हणजे परीघ 2πr आणि आतील क्षेत्रफळ πr² असते.",
+      "real_world_analogy": "सायकलच्या चाकाची कड म्हणजे परीघ, तर ताटाचा पृष्ठभाग म्हणजे क्षेत्रफळ.",
+      "key_takeaway": "परीघ = 2πr आणि क्षेत्रफळ = πr².",
+      "quiz": {
+        "question": "त्रिज्या 7 सेमी असल्यास (π = 22/7) परीघ किती?",
+        "expected": "44",
+        "accept": [
+          "44",
+          "44 सेमी"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "C = 2\\pi r,\\quad A = \\pi r^2"
+      }
+    }
+  },
+  {
+    "id": "linear-equations",
+    "subject": "Maths",
+    "class": 8,
+    "keywords": [
+      "linear equation",
+      "equation",
+      "variable",
+      "solve for x",
+      "samikaran",
+      "समीकरण",
+      "चर",
+      "ರೇಖಾತ್ಮಕ ಸಮೀಕರಣ",
+      "समीकरण"
+    ],
+    "en": {
+      "topic": "Linear equations",
+      "simple_explanation": "An equation says two expressions are equal, with an unknown like x. To solve it, do the same operation on both sides so the equation stays balanced until x is alone.",
+      "real_world_analogy": "An equation is like a weighing scale: if you remove 2 kg from the left pan, remove 2 kg from the right pan too.",
+      "key_takeaway": "Keep both sides balanced to isolate the unknown variable.",
+      "quiz": {
+        "question": "Solve for x: 2x + 4 = 10.",
+        "expected": "3",
+        "accept": [
+          "3",
+          "x=3",
+          "x = 3",
+          "three"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "ax + b = c \\implies x = \\frac{c - b}{a}"
+      }
+    },
+    "hi": {
+      "topic": "रैखिक समीकरण (Linear equations)",
+      "simple_explanation": "समीकरण बताता है कि दो पक्ष बराबर हैं और उनमें x जैसा कोई अज्ञात मान है। इसे हल करने के लिए दोनों तरफ एक जैसी क्रिया करते हैं ताकि तराजू बराबर रहे।",
+      "real_world_analogy": "समीकरण एक तराजू जैसा है: एक पलड़े से 2 किलो कम करने पर दूसरे से भी 2 किलो कम करना पड़ता है।",
+      "key_takeaway": "संतुलन बनाए रखकर अज्ञात चर का मान निकालते हैं।",
+      "quiz": {
+        "question": "हल करें: 2x + 4 = 10 में x का मान क्या है?",
+        "expected": "3",
+        "accept": [
+          "3",
+          "x=3",
+          "तीन"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "ax + b = c \\implies x = \\frac{c - b}{a}"
+      }
+    },
+    "kn": {
+      "topic": "ರೇಖಾತ್ಮಕ ಸಮೀಕರಣಗಳು (Linear equations)",
+      "simple_explanation": "ಸಮೀಕರಣದಲ್ಲಿ ಎರಡು ಬದಿಗಳು ಸಮನಾಗಿರುತ್ತವೆ ಮತ್ತು x ನಂತಹ ಅಜ್ಞಾತ ಸಂಖ್ಯೆ ಇರುತ್ತದೆ. ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ಒಂದೇ ಕ್ರಿಯೆ ಮಾಡಿ x ಕಂಡುಹಿಡಿಯುತ್ತೇವೆ.",
+      "real_world_analogy": "ಸಮೀಕರಣವು ತಕ್ಕಡಿಯಂತೆ: ಒಂದು ಕಡೆ ತೆಗೆದಷ್ಟೇ ಇನ್ನೊಂದು ಕಡೆ ತೆಗೆಯಬೇಕು.",
+      "key_takeaway": "ಎರಡೂ ಬದಿ ಸಮತೋಲನ ಕಾಪಾಡಿ x ಕಂಡುಹಿಡಿಯಿರಿ.",
+      "quiz": {
+        "question": "2x + 4 = 10 ಆದರೆ x ಎಷ್ಟು?",
+        "expected": "3",
+        "accept": [
+          "3",
+          "x=3",
+          "ಮೂರು"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "ax + b = c \\implies x = \\frac{c - b}{a}"
+      }
+    },
+    "mr": {
+      "topic": "रेषीय समीकरणे (Linear equations)",
+      "simple_explanation": "समीकरणात दोन्ही बाजू समान असतात आणि x सारखे अज्ञात चल असते. दोन्ही बाजूंवर समान क्रिया करून x ची किंमत काढतात.",
+      "real_world_analogy": "समीकरण तराजूंसारखे असते: एका बाजूने जेवढे काढाल तेवढेच दुसऱ्या बाजूने काढावे लागते.",
+      "key_takeaway": "समतोल राखून अज्ञात चलाची किंमत काढा.",
+      "quiz": {
+        "question": "2x + 4 = 10 तर x बरोबर किती?",
+        "expected": "3",
+        "accept": [
+          "3",
+          "x=3",
+          "तीन"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "ax + b = c \\implies x = \\frac{c - b}{a}"
+      }
+    }
+  },
+  {
+    "id": "probability",
+    "subject": "Maths",
+    "class": 9,
+    "keywords": [
+      "probability",
+      "chance",
+      "dice",
+      "coin",
+      "prayikta",
+      "प्रायिकता",
+      "संभावना",
+      "ಸಂಭವನೀಯತೆ",
+      "संभाव्यता"
+    ],
+    "en": {
+      "topic": "Probability",
+      "simple_explanation": "Probability measures how likely an event is to happen, from 0 (impossible) to 1 (certain). It equals the number of favourable outcomes divided by total possible outcomes.",
+      "real_world_analogy": "Tossing a fair coin has 2 outcomes (head or tail), so the chance of getting heads is 1 out of 2, or 0.5.",
+      "key_takeaway": "Probability = Favourable outcomes / Total outcomes.",
+      "quiz": {
+        "question": "When you roll a standard 6-sided die, what is the probability of getting a 4?",
+        "expected": "1/6",
+        "accept": [
+          "1/6",
+          "1 by 6",
+          "1 out of 6"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "P(E) = \\frac{\\text{Favourable outcomes}}{\\text{Total outcomes}}"
+      }
+    },
+    "hi": {
+      "topic": "प्रायिकता (Probability)",
+      "simple_explanation": "प्रायिकता बताती है कि किसी घटना के होने की संभावना कितनी है—0 (असंभव) से 1 (निश्चित) तक। इसे अनुकूल परिणामों को कुल परिणामों से भाग देकर निकालते हैं।",
+      "real_world_analogy": "सिक्का उछालने पर 2 परिणाम (चित या पट) होते हैं, इसलिए चित आने की प्रायिकता 1/2 है।",
+      "key_takeaway": "प्रायिकता = अनुकूल परिणाम / कुल संभव परिणाम।",
+      "quiz": {
+        "question": "एक पासा फेंकने पर 4 आने की प्रायिकता क्या होगी?",
+        "expected": "1/6",
+        "accept": [
+          "1/6",
+          "1 बटा 6"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "P(E) = \\frac{\\text{Favourable outcomes}}{\\text{Total outcomes}}"
+      }
+    },
+    "kn": {
+      "topic": "ಸಂಭವನೀಯತೆ (Probability)",
+      "simple_explanation": "ಒಂದು ಘಟನೆ ನಡೆಯುವ ಸಾಧ್ಯತೆಯನ್ನು ಸಂಭವನೀಯತೆ ಎನ್ನುತ್ತಾರೆ (0 ರಿಂದ 1 ರವರೆಗೆ). ಅನುಕೂಲಕರ ಫಲಿತಾಂಶಗಳನ್ನು ಒಟ್ಟು ಫಲಿತಾಂಶಗಳಿಂದ ಭಾಗಿಸಿದಾಗ ಸಿಗುತ್ತದೆ.",
+      "real_world_analogy": "ನಾಣ್ಯವನ್ನು ಚಿಮ್ಮಿದಾಗ ತಲೆ ಬರುವ ಸಂಭವನೀಯತೆ 1/2.",
+      "key_takeaway": "ಸಂಭವನೀಯತೆ = ಅನುಕೂಲಕರ ಫಲಿತಾಂಶ / ಒಟ್ಟು ಫಲಿತಾಂಶ.",
+      "quiz": {
+        "question": "ಒಂದು ದಾಳವನ್ನು ಉರುಳಿಸಿದಾಗ 4 ಬರುವ ಸಂಭವನೀಯತೆ ಎಷ್ಟು?",
+        "expected": "1/6",
+        "accept": [
+          "1/6"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "P(E) = \\frac{\\text{Favourable outcomes}}{\\text{Total outcomes}}"
+      }
+    },
+    "mr": {
+      "topic": "संभाव्यता (Probability)",
+      "simple_explanation": "एखादी घटना घडण्याची शक्यता किती आहे हे संभाव्यता दाखवते (0 ते 1 दरम्यान). अनुकूल परिणामांना एकूण परिणामांनी भागल्यास संभाव्यता मिळते.",
+      "real_world_analogy": "नाणे फेकल्यास छापा येण्याची संभाव्यता 1/2 असते.",
+      "key_takeaway": "संभाव्यता = अनुकूल परिणाम / एकूण परिणाम.",
+      "quiz": {
+        "question": "एक फासा फेकल्यास 4 येण्याची संभाव्यता किती?",
+        "expected": "1/6",
+        "accept": [
+          "1/6"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "P(E) = \\frac{\\text{Favourable outcomes}}{\\text{Total outcomes}}"
+      }
+    }
+  },
+  {
+    "id": "motion-and-speed",
+    "subject": "Science",
+    "class": 7,
+    "keywords": [
+      "speed",
+      "distance",
+      "time",
+      "velocity",
+      "motion",
+      "chaal",
+      "gati",
+      "चाल",
+      "दूरी",
+      "समय",
+      "ವೇಗ",
+      "ದೂರ",
+      "वेग",
+      "अंतर"
+    ],
+    "en": {
+      "topic": "Speed, distance and time",
+      "simple_explanation": "Speed tells us how fast an object moves—how much distance it covers in a unit of time. Speed equals distance divided by time.",
+      "real_world_analogy": "If a bus travels 120 km in 2 hours, its average speed is 60 km per hour.",
+      "key_takeaway": "Speed = Distance / Time.",
+      "quiz": {
+        "question": "If a bicycle covers 30 km in 2 hours, what is its speed in km/h?",
+        "expected": "15",
+        "accept": [
+          "15",
+          "15 km/h",
+          "15 kmph"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}"
+      }
+    },
+    "hi": {
+      "topic": "चाल, दूरी और समय (Speed, distance and time)",
+      "simple_explanation": "चाल बताती है कि कोई वस्तु कितनी तेज़ चल रही है, यानी एक इकाई समय में कितनी दूरी तय करती है। चाल बराबर दूरी बटा समय होता है।",
+      "real_world_analogy": "अगर बस 2 घंटे में 120 किमी चले, तो उसकी औसत चाल 60 किमी प्रति घंटा है।",
+      "key_takeaway": "चाल = दूरी / समय।",
+      "quiz": {
+        "question": "एक साइकिल 2 घंटे में 30 किमी चलती है, तो उसकी चाल कितनी होगी?",
+        "expected": "15",
+        "accept": [
+          "15",
+          "15 km/h"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}"
+      }
+    },
+    "kn": {
+      "topic": "ವೇಗ, ದೂರ ಮತ್ತು ಸಮಯ (Speed)",
+      "simple_explanation": "ಒಂದು ವಸ್ತು ಎಷ್ಟು ವೇಗವಾಗಿ ಚಲಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ವೇಗ ಹೇಳುತ್ತದೆ. ವೇಗ = ದೂರ / ಸಮಯ.",
+      "real_world_analogy": "ಬಸ್ 2 ಗಂಟೆಯಲ್ಲಿ 120 ಕಿ.ಮೀ ಕ್ರಮಿಸಿದರೆ ವೇಗ 60 ಕಿ.ಮೀ/ಗಂಟೆ.",
+      "key_takeaway": "ವೇಗ = ದೂರ / ಸಮಯ.",
+      "quiz": {
+        "question": "ಸೈಕಲ್ 2 ಗಂಟೆಯಲ್ಲಿ 30 ಕಿ.ಮೀ ಹೋದರೆ ವೇಗ ಎಷ್ಟು?",
+        "expected": "15",
+        "accept": [
+          "15",
+          "15 km/h"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}"
+      }
+    },
+    "mr": {
+      "topic": "वेग, अंतर आणि वेळ (Speed)",
+      "simple_explanation": "एखादी वस्तू किती वेगाने धावते हे वेगावरून कळते. वेग = अंतर भागिले वेळ.",
+      "real_world_analogy": "बस 2 तासांत 120 किमी गेल्यास तिचा वेग 60 किमी प्रति तास असतो.",
+      "key_takeaway": "वेग = अंतर / वेळ.",
+      "quiz": {
+        "question": "सायकल 2 तासांत 30 किमी जात असल्यास वेग किती?",
+        "expected": "15",
+        "accept": [
+          "15",
+          "15 km/h"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}"
+      }
+    }
+  },
+  {
+    "id": "heat-transfer",
+    "subject": "Science",
+    "class": 7,
+    "keywords": [
+      "heat transfer",
+      "conduction",
+      "convection",
+      "radiation",
+      "ushma",
+      "ऊष्मा",
+      "चालन",
+      "संवहन",
+      "विकिरण",
+      "ಉಷ್ಣ",
+      "उष्णता"
+    ],
+    "en": {
+      "topic": "Heat transfer",
+      "simple_explanation": "Heat always flows from a hotter object to a colder one in three ways: conduction through solids, convection in liquids and gases, and radiation across empty space.",
+      "real_world_analogy": "A metal spoon gets hot in tea (conduction), boiling water circulates (convection), and the Sun warms us (radiation).",
+      "key_takeaway": "Heat moves by conduction, convection and radiation.",
+      "quiz": {
+        "question": "How does heat from the Sun reach the Earth through empty space?",
+        "expected": "Radiation",
+        "accept": [
+          "radiation",
+          "विकिरण",
+          "ವಿಕಿರಣ",
+          "प्रारण"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Conduction (solids)",
+          "Convection (fluids)",
+          "Radiation (space)"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "ऊष्मा का स्थानांतरण (Heat transfer)",
+      "simple_explanation": "ऊष्मा हमेशा गर्म वस्तु से ठंडी वस्तु की ओर तीन तरीकों से जाती है: ठोस में चालन, द्रव व गैस में संवहन, और खाली स्थान में विकिरण द्वारा।",
+      "real_world_analogy": "चाय में धातु का चम्मच गर्म होना चालन, उबलता पानी संवहन और सूरज की धूप विकिरण है।",
+      "key_takeaway": "ऊष्मा चालन, संवहन और विकिरण से फैलती है।",
+      "quiz": {
+        "question": "सूरज की गर्मी धरती तक किस तरीके से पहुँचती है?",
+        "expected": "विकिरण",
+        "accept": [
+          "विकिरण",
+          "radiation"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Conduction (solids)",
+          "Convection (fluids)",
+          "Radiation (space)"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಉಷ್ಣದ ವರ್ಗಾವಣೆ (Heat transfer)",
+      "simple_explanation": "ಉಷ್ಣವು ಬಿಸಿಯಾದ ವಸ್ತುವಿನಿಂದ ತಣ್ಣನೆಯ ವಸ್ತುವಿಗೆ ವಹನ, ಸಂವಹನ ಮತ್ತು ವಿಕಿರಣ ಎಂಬ ಮೂರು ವಿಧಾನಗಳಲ್ಲಿ ಹರಿಯುತ್ತದೆ.",
+      "real_world_analogy": "ಬಿಸಿ ಚಹಾದಲ್ಲಿ ಚಮಚ ಬಿಸಿಯಾಗುವುದು ವಹನ, ಸೂರ್ಯನ ಶಾಖ ಬರುವುದು ವಿಕಿರಣ.",
+      "key_takeaway": "ಉಷ್ಣವು ವಹನ, ಸಂವಹನ ಮತ್ತು ವಿಕಿರಣದಿಂದ ಹರಿಯುತ್ತದೆ.",
+      "quiz": {
+        "question": "ಸೂರ್ಯನ ಶಾಖ ಭೂಮಿಗೆ ಯಾವ ವಿಧಾನದಿಂದ ಬರುತ್ತದೆ?",
+        "expected": "ವಿಕಿರಣ",
+        "accept": [
+          "ವಿಕಿರಣ",
+          "radiation"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Conduction (solids)",
+          "Convection (fluids)",
+          "Radiation (space)"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "उष्णतेचे संक्रमण (Heat transfer)",
+      "simple_explanation": "उष्णता नेहमी गरम वस्तूकडून थंड वस्तूकडे वहन, अभिसरण आणि प्रारण या तीन मार्गांनी जाते.",
+      "real_world_analogy": "चहातील चमचा गरम होणे हे वहन, तर सूर्याची उष्णता पृथ्वीवर येणे हे प्रारण आहे.",
+      "key_takeaway": "उष्णतेचे संक्रमण वहन, अभिसरण आणि प्रारण यांनी होते.",
+      "quiz": {
+        "question": "सूर्याची उष्णता पृथ्वीवर कोणत्या मार्गाने पोहोचते?",
+        "expected": "प्रारण",
+        "accept": [
+          "प्रारण",
+          "radiation"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Conduction (solids)",
+          "Convection (fluids)",
+          "Radiation (space)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "human-digestive-system",
+    "subject": "Science",
+    "class": 7,
+    "keywords": [
+      "digestion",
+      "digestive",
+      "stomach",
+      "small intestine",
+      "pachan",
+      "पाचन",
+      "आमाशय",
+      "छोटी आंत",
+      "ಜೀರ್ಣಕ್ರಿಯೆ",
+      "पचन"
+    ],
+    "en": {
+      "topic": "Human digestive system",
+      "simple_explanation": "Digestion breaks complex food into simple nutrients the body can absorb. It starts with saliva in the mouth, continues in the acidic stomach, and finishes absorption in the small intestine.",
+      "real_world_analogy": "Digestion is like turning big sugarcane stalks into fine sugar crystals so they dissolve easily in water.",
+      "key_takeaway": "Mouth starts digestion; the small intestine absorbs most nutrients.",
+      "quiz": {
+        "question": "Where is most digested food absorbed into the blood?",
+        "expected": "Small intestine",
+        "accept": [
+          "small intestine",
+          "छोटी आंत",
+          "ಸಣ್ಣ ಕರುಳು",
+          "लहान आतडे"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Mouth",
+          "Oesophagus",
+          "Stomach",
+          "Small intestine"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "पाचन तंत्र (Digestive system)",
+      "simple_explanation": "पाचन भोजन को छोटे पोषक तत्वों में तोड़ता है ताकि शरीर उन्हें सोख सके। यह मुँह में लार से शुरू होकर आमाशय में जाता है और छोटी आंत में पूरा अवशोषण होता है।",
+      "real_world_analogy": "जैसे गन्ने को पीसकर बारीक रस निकाला जाता है, वैसे ही पाचन भोजन को सरल बनाता है।",
+      "key_takeaway": "पाचन मुँह से शुरू होता है और छोटी आंत में मुख्य अवशोषण होता है।",
+      "quiz": {
+        "question": "पचे हुए भोजन का मुख्य अवशोषण कहाँ होता है?",
+        "expected": "छोटी आंत",
+        "accept": [
+          "छोटी आंत",
+          "small intestine"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Mouth",
+          "Oesophagus",
+          "Stomach",
+          "Small intestine"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಜೀರ್ಣಾಂಗ ವ್ಯವಸ್ಥೆ (Digestive system)",
+      "simple_explanation": "ಜೀರ್ಣಕ್ರಿಯೆಯು ಆಹಾರವನ್ನು ದೇಹ ಹೀರಿಕೊಳ್ಳುವ ಸರಳ ಪೋಷಕಾಂಶಗಳಾಗಿ ಒಡೆಯುತ್ತದೆ. ಬಾಯಿಯಲ್ಲಿ ಆರಂಭವಾಗಿ ಸಣ್ಣ ಕರುಳಿನಲ್ಲಿ ಪೋಷಕಾಂಶಗಳು ಹೀರಲ್ಪಡುತ್ತವೆ.",
+      "real_world_analogy": "ಕಬ್ಬನ್ನು ಅರೆದು ರಸ ತೆಗೆಯುವಂತೆ ಜೀರ್ಣಕ್ರಿಯೆ ಆಹಾರದಿಂದ ಶಕ್ತಿ ಪಡೆಯುತ್ತದೆ.",
+      "key_takeaway": "ಬಾಯಿಯಲ್ಲಿ ಆರಂಭ, ಸಣ್ಣ ಕರುಳಿನಲ್ಲಿ ಹೀರಿಕೊಳ್ಳುವಿಕೆ.",
+      "quiz": {
+        "question": "ಜೀರ್ಣವಾದ ಆಹಾರದ ಪೋಷಕಾಂಶಗಳು ಎಲ್ಲಿ ಹೀರಲ್ಪಡುತ್ತವೆ?",
+        "expected": "ಸಣ್ಣ ಕರುಳು",
+        "accept": [
+          "ಸಣ್ಣ ಕರುಳು",
+          "small intestine"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Mouth",
+          "Oesophagus",
+          "Stomach",
+          "Small intestine"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "पचनसंस्था (Digestive system)",
+      "simple_explanation": "पचन अन्नाचे रूपांतर शरीरात शोषल्या जाणाऱ्या सोप्या पोषक घटकांमध्ये करते. तोंडातून सुरू होऊन लहान आतड्यात अन्न शोषले जाते.",
+      "real_world_analogy": "उसाचा रस काढण्याप्रमाणे पचन अन्नातून पोषक द्रव्ये वेगळी करते.",
+      "key_takeaway": "पचन तोंडात सुरू होते आणि लहान आतड्यात शोषले जाते.",
+      "quiz": {
+        "question": "पचलेले अन्न मुख्यतः कोठे शोषले जाते?",
+        "expected": "लहान आतडे",
+        "accept": [
+          "लहान आतडे",
+          "small intestine"
+        ]
+      },
+      "visual": {
+        "type": "flow",
+        "steps": [
+          "Mouth",
+          "Oesophagus",
+          "Stomach",
+          "Small intestine"
+        ]
+      }
+    }
+  },
+  {
+    "id": "triangles-angle-sum",
+    "subject": "Maths",
+    "class": 7,
+    "keywords": [
+      "triangle angle",
+      "angle sum",
+      "180 degrees",
+      "trikon",
+      "tribhuj",
+      "त्रिभुज के कोण",
+      "180 डिग्री",
+      "ತ್ರಿಭುಜದ ಕೋನ",
+      "त्रिकोणाचे कोन"
+    ],
+    "en": {
+      "topic": "Angle sum of a triangle",
+      "simple_explanation": "No matter what shape a triangle has, the three interior angles always add up to 180 degrees.",
+      "real_world_analogy": "Tear the three corners of a paper triangle and place them side by side—they always form a straight line of 180 degrees.",
+      "key_takeaway": "Sum of the three angles of any triangle = 180°.",
+      "quiz": {
+        "question": "If two angles of a triangle are 50° and 60°, what is the third angle?",
+        "expected": "70",
+        "accept": [
+          "70",
+          "70 degrees",
+          "70°"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\angle A + \\angle B + \\angle C = 180^\\circ"
+      }
+    },
+    "hi": {
+      "topic": "त्रिभुज के कोणों का योग",
+      "simple_explanation": "त्रिभुज चाहे किसी भी आकार का हो, उसके तीनों अंदरूनी कोणों का योग हमेशा 180 डिग्री होता है।",
+      "real_world_analogy": "कागज के त्रिभुज के तीनों कोनों को फाड़कर साथ रखने पर वे हमेशा 180° की सीधी रेखा बनाते हैं।",
+      "key_takeaway": "त्रिभुज के तीनों कोणों का योग = 180°.",
+      "quiz": {
+        "question": "यदि त्रिभुज के दो कोण 50° और 60° हैं, तो तीसरा कोण कितना होगा?",
+        "expected": "70",
+        "accept": [
+          "70",
+          "70 डिग्री",
+          "70°"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\angle A + \\angle B + \\angle C = 180^\\circ"
+      }
+    },
+    "kn": {
+      "topic": "ತ್ರಿಭುಜದ ಕೋನಗಳ ಮೊತ್ತ",
+      "simple_explanation": "ಯಾವುದೇ ತ್ರಿಭುಜದ ಮೂರು ಒಳ ಕೋನಗಳ ಮೊತ್ತವು ಯಾವಾಗಲೂ 180 ಡಿಗ್ರಿಯಾಗಿರುತ್ತದೆ.",
+      "real_world_analogy": "ಕಾಗದದ ತ್ರಿಭುಜದ ಮೂರು ಮೂಲೆಗಳನ್ನು ಹರಿದು ಪಕ್ಕಪಕ್ಕದಲ್ಲಿಟ್ಟರೆ 180° ಸರಳ ರೇಖೆ ಬರುತ್ತದೆ.",
+      "key_takeaway": "ತ್ರಿಭುಜದ ಮೂರು ಕೋನಗಳ ಮೊತ್ತ = 180°.",
+      "quiz": {
+        "question": "ಎರಡು ಕೋನಗಳು 50° ಮತ್ತು 60° ಆದರೆ ಮೂರನೇ ಕೋನ ಎಷ್ಟು?",
+        "expected": "70",
+        "accept": [
+          "70",
+          "70 ಡಿಗ್ರಿ"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\angle A + \\angle B + \\angle C = 180^\\circ"
+      }
+    },
+    "mr": {
+      "topic": "त्रिकोणाच्या कोनांची बेरीज",
+      "simple_explanation": "त्रिकोण कोणत्याही आकाराचा असो, त्याच्या तिन्ही कोनांची बेरीज नेहमी 180 अंश असते.",
+      "real_world_analogy": "कागदाच्या त्रिकोणाचे तीन कोपरे फाडून शेजारी ठेवल्यास 180 अंशाची सरळ रेषा तयार होते.",
+      "key_takeaway": "त्रिकोणाच्या तिन्ही कोनांची बेरीज = 180°.",
+      "quiz": {
+        "question": "दोन कोन 50° आणि 60° असल्यास तिसरा कोन किती?",
+        "expected": "70",
+        "accept": [
+          "70",
+          "70 अंश"
+        ]
+      },
+      "visual": {
+        "type": "equation",
+        "latex": "\\angle A + \\angle B + \\angle C = 180^\\circ"
       }
     }
   }

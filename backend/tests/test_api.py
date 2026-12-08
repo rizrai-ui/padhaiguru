@@ -156,3 +156,50 @@ def test_piper_tts_provider_config_and_request(monkeypatch, tmp_path):
     assert called["url"] == "http://192.168.1.19:5050/synthesize"
     assert called["json"]["lang"] == "hi_IN"
     assert "का वर्ग" in called["json"]["text"]
+
+
+def test_sqlite_database_has_all_lessons_in_four_languages():
+    from app import db
+    lessons = db.load_lessons()
+    assert len(lessons) >= 20
+    for item in lessons:
+        for code in ("en", "hi", "kn", "mr"):
+            assert code in item and item[code]["topic"] and item[code]["quiz"]["question"]
+    assert "friction" in db.fts_candidates(["friction"])
+
+
+def test_kannada_and_marathi_answers_and_suggestions():
+    kn = client.post("/api/ask", json={"question": "ಗುರುತ್ವಾಕರ್ಷಣೆ ಎಂದರೆ ಏನು", "lang": "kn"}).json()
+    mr = client.post("/api/ask", json={"question": "ओहमचा नियम सांगा", "lang": "mr"}).json()
+    assert kn["found"] and kn["language_used"] == "kn" and kn["sources"][0]["id"] == "gravity"
+    assert mr["found"] and mr["language_used"] == "mr" and mr["sources"][0]["id"] == "electric-current"
+
+    kn_sug = client.get("/api/suggestions", params={"class_level": 8, "lang": "kn"}).json()["topics"]
+    mr_sug = client.get("/api/suggestions", params={"class_level": 8, "lang": "mr"}).json()["topics"]
+    assert len(kn_sug) == 4 and len(mr_sug) == 4
+
+
+def test_ollama_config_and_grounded_refusal(monkeypatch):
+    from app import llm
+    monkeypatch.setenv("LLM_PROVIDER", "ollama")
+    health = client.get("/api/health").json()
+    assert health["llm"]["provider"] == "ollama" and health["llm"]["ready"] is True
+    assert health["llm"]["model"] == "qwen2.5:3b"
+
+    async def fake_chat(*a, **kw):
+        return '{"covered": false}'
+
+    monkeypatch.setattr(llm, "_chat", fake_chat)
+    r = client.post("/api/ask", json={"question": "friction in quantum chromodynamics?", "lang": "en"}).json()
+    assert r["found"] is False and r["reason"] == "not_found"
+
+
+@pytest.mark.parametrize("query", [
+    "who won the IPL match yesterday",
+    "best biryani recipe in bangalore",
+    "latest bollywood movie release",
+    "stock market nifty prediction",
+])
+def test_out_of_scope_questions_refuse_honestly(query):
+    body = client.post("/api/ask", json={"question": query, "lang": "en"}).json()
+    assert body["found"] is False and body["reason"] == "not_found"

@@ -29,13 +29,28 @@ app.add_middleware(CORSMiddleware, allow_origins=settings().cors_origins, allow_
 UNCLEAR = {
     "en": "I couldn't hear your question clearly. Could you please say it again?",
     "hi": "मैं आपका सवाल ठीक से सुन नहीं पाया। क्या आप दोबारा बोलेंगे?",
+    "kn": "ನಿಮ್ಮ ಪ್ರಶ್ನೆ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೊಮ್ಮೆ ಹೇಳಿ?",
+    "mr": "मला तुमचा प्रश्न नीट ऐकू आला नाही. कृपया पुन्हा सांगाल का?",
 }
 NOT_FOUND = {
     "en": "I could not find this topic in my notes yet. You can ask me about: {topics}.",
     "hi": "यह विषय अभी मेरे नोट्स में नहीं मिला। आप इनके बारे में पूछ सकते हैं: {topics}।",
+    "kn": "ಈ ವಿಷಯ ನನ್ನ ನೋಟ್ಸ್‌ನಲ್ಲಿ ಇನ್ನೂ ಸಿಕ್ಕಿಲ್ಲ. ನೀವು ಇವುಗಳ ಬಗ್ಗೆ ಕೇಳಬಹುದು: {topics}.",
+    "mr": "हा विषय अजून माझ्या नोट्समध्ये सापडला नाही. तुम्ही याबद्दल विचारू शकता: {topics}.",
 }
-QUIZ_RIGHT = {"en": "Correct! Well done.", "hi": "बिल्कुल सही! शाबाश।"}
-QUIZ_WRONG = {"en": "Not quite. The answer is: {answer}.", "hi": "ठीक नहीं। सही उत्तर है: {answer}।"}
+QUIZ_RIGHT = {
+    "en": "Correct! Well done.",
+    "hi": "बिल्कुल सही! शाबाश।",
+    "kn": "ಸರಿ! ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.",
+    "mr": "बरोबर! शाब्बास.",
+}
+QUIZ_WRONG = {
+    "en": "Not quite. The answer is: {answer}.",
+    "hi": "ठीक नहीं। सही उत्तर है: {answer}।",
+    "kn": "ಸರಿಯಲ್ಲ. ಸರಿ ಉತ್ತರ: {answer}.",
+    "mr": "बरोबर नाही. अचूक उत्तर आहे: {answer}.",
+}
+SUPPORTED_DEMO_LANGS = ("en", "hi", "kn", "mr")
 
 
 def _text(table: dict, lang: str, **fmt) -> str:
@@ -111,7 +126,8 @@ async def ask(req: AskRequest):
 
     hits = rag.search(question)
     if not hits:
-        message = _text(NOT_FOUND, lang, topics=", ".join(rag.topics(lang if lang in ("en", "hi") else "en")))
+        note_lang = lang if lang in SUPPORTED_DEMO_LANGS else "en"
+        message = _text(NOT_FOUND, lang, topics=", ".join(rag.topics(note_lang)[:6]))
         return {"found": False, "reason": "not_found", "language": lang, "message": message}
 
     best = hits[0][1]
@@ -122,6 +138,10 @@ async def ask(req: AskRequest):
             answer["language_used"] = lang
             answer["accept"] = [answer.get("expected_answer", "")]
             mode = "llm"
+        except llm.NotCoveredError:
+            note_lang = lang if lang in SUPPORTED_DEMO_LANGS else "en"
+            message = _text(NOT_FOUND, lang, topics=", ".join(rag.topics(note_lang)[:6]))
+            return {"found": False, "reason": "not_found", "language": lang, "message": message}
         except Exception:
             log.exception("LLM failed, falling back to demo answer")
             mode = "demo_fallback"
@@ -181,7 +201,7 @@ def quiz_check(req: QuizRequest):
 @app.get("/api/suggestions")
 def suggestions(class_level: int = 8, lang: str = "en", recent: str = ""):
     ids = [x for x in recent.split(",") if x]
-    return {"topics": rag.suggest(class_level, lang if lang in ("en", "hi") else "en", ids)}
+    return {"topics": rag.suggest(class_level, lang if lang in SUPPORTED_DEMO_LANGS else "en", ids)}
 
 
 class FeedbackRequest(BaseModel):

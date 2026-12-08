@@ -35,6 +35,11 @@ class LLMError(Exception):
     pass
 
 
+class NotCoveredError(LLMError):
+    """Raised when the model confirms the study notes do not cover the question."""
+    pass
+
+
 async def _chat(messages: list, max_tokens: int = 900) -> str:
     s = settings()
     headers = {"Authorization": f"Bearer {s.llm_key}", "Content-Type": "application/json"}
@@ -61,14 +66,14 @@ async def explain(question: str, lang: str, class_level: int, chunks: list) -> d
     language = LANGUAGES.get(lang, LANGUAGES["en"])[1]
     notes = []
     for chunk in chunks:
-        block = chunk.get("en")
+        block = chunk.get(lang) or chunk.get("en")
         notes.append(f"[{block['topic']}] {block['simple_explanation']} Example: {block['real_world_analogy']}")
     system = SYSTEM_PROMPT.format(language=language, class_level=class_level)
     user = "Study notes:\n" + "\n".join(notes) + f"\n\nStudent's spoken question: {question}"
     raw = await _chat([{"role": "system", "content": system}, {"role": "user", "content": user}])
     data = parse_json(raw)
     if not data.get("covered", True):
-        raise LLMError("model says the notes do not cover this question")
+        raise NotCoveredError("model says the notes do not cover this question")
     for key in ("topic", "simple_explanation", "real_world_analogy", "key_takeaway", "active_recall_question"):
         if not data.get(key):
             raise LLMError(f"missing field: {key}")

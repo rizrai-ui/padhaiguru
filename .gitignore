@@ -4,3 +4,6 @@ __pycache__/
 .pytest_cache/
 node_modules/
 .next/
+*.db
+intro-video/node_modules/
+intro-video/out/

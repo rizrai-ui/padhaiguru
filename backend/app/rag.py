@@ -1,18 +1,18 @@
-"""Tiny keyword retrieval over the study notes in data/knowledge.json.
+"""Hybrid SQLite FTS5 + IDF keyword retrieval over the study notes.
 
-No embeddings and no API key: each note carries multilingual keywords
-(English, Hindi and Hinglish spellings) and we score a question by
-IDF-weighted word overlap. Good enough for a prototype and easy to explain.
+Uses SQLite FTS5 (db.py) for fast indexing and IDF-weighted overlap + fuzzy
+keyword matching (difflib) so speech-to-text spellings in English, Hindi,
+Kannada, and Marathi still resolve accurately.
 """
 import difflib
-import json
 import math
 import random
 import re
-from pathlib import Path
 
-DATA_FILE = Path(__file__).parent / "data" / "knowledge.json"
-MIN_SCORE = 1.0  # below this we say "not in my books" instead of guessing
+from . import db
+
+DATA_FILE = db.DATA_FILE
+MIN_SCORE = 2.0  # below this (or without a keyword / 2+ term hits) we refuse instead of guessing
 
 # Split on whitespace/punctuation only. (Python's \w would cut Hindi words at
 # the vowel signs, so we avoid it.)
@@ -25,6 +25,8 @@ tell explain please about sir madam
 kya kaise kyun kyu hai hain ho hota hoti hote karta karti karte kar batao bataiye bataao samjhao samjhaiye
 yeh ye woh wo ka ki ke ko mein me se par aur ya toh to bhi
 क्या कैसे क्यों है हैं होता होती होते करता करती करते कर बताओ बताइए समझाओ यह ये वह वो का की के को में से पर और या तो भी
+ಏನು ಹೇಗೆ ಯಾಕೆ ಬಗ್ಗೆ ತಿಳಿಸಿ ವಿವರಿಸಿ ಇದು ಅದು
+काय कसे का सांगा माहिती म्हणजे हे ते आहे आहेत
 """.split())
 
 
@@ -33,7 +35,7 @@ def tokenize(text: str) -> list:
 
 
 def _load() -> list:
-    return json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    return db.load_lessons()
 
 
 CHUNKS = _load()
@@ -48,16 +50,25 @@ def _all_text(chunk: dict) -> str:
     return " ".join(parts)
 
 
+def reload():
+    """Reload lessons from SQLite (re-seeding if knowledge.json changed)."""
+    global CHUNKS, _TERMS, _KEYWORDS, _DF, _VOCAB
+    CHUNKS = _load()
+    _TERMS = [set(tokenize(_all_text(c))) for c in CHUNKS]
+    _KEYWORDS = [set(tokenize(" ".join(c.get("keywords", [])))) for c in CHUNKS]
+    _DF = {}
+    for _terms in _TERMS:
+        for _t in _terms:
+            _DF[_t] = _DF.get(_t, 0) + 1
+    _VOCAB = sorted(set().union(*_KEYWORDS))
+
+
 # Build the index once at import time.
-_TERMS = [set(tokenize(_all_text(c))) for c in CHUNKS]
-_KEYWORDS = [set(tokenize(" ".join(c.get("keywords", [])))) for c in CHUNKS]
+_TERMS = []
+_KEYWORDS = []
 _DF: dict = {}
-for _terms in _TERMS:
-    for _t in _terms:
-        _DF[_t] = _DF.get(_t, 0) + 1
-
-
-_VOCAB = sorted(set().union(*_KEYWORDS))
+_VOCAB = []
+reload()
 
 
 def _expand(tokens: list) -> set:
@@ -77,8 +88,11 @@ def search(query: str, k: int = 2) -> list:
     n = len(CHUNKS)
     scored = []
     for chunk, terms, kws in zip(CHUNKS, _TERMS, _KEYWORDS):
+        hits = q_tokens & terms
+        if not (q_tokens & kws) and len(hits) < 2:
+            continue
         score = 0.0
-        for t in q_tokens & terms:
+        for t in hits:
             idf = math.log(1 + n / _DF[t])
             score += idf * (2 if t in kws else 1)  # keyword hits count double
         if score >= MIN_SCORE:
