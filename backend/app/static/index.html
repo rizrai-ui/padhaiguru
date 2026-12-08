@@ -648,16 +648,26 @@ $('qa').addEventListener('focus', () => setTimeout(revealQuiz, 300));
 });
 
 /* ---------- start-up ---------- */
+const READY_LANGS = ['en', 'hi', 'kn', 'mr'];
 async function init() {
   try { health = await (await fetch('/api/health')).json(); } catch { status(t('offline')); }
-  let codes = health ? Object.keys(health.languages) : ['hi', 'en'];
-  if (!health || !health.llm.ready) codes = codes.filter(c => ['en', 'hi', 'kn', 'mr'].includes(c));  // offer the 4 languages that have verified lessons
-  codes.sort((x, y) => (y === 'en') - (x === 'en'));  // English first
-  if (!codes.includes(lang)) lang = 'en';
-  $('lang').innerHTML = codes.map(c => `<option value="${c}">${NATIVE[c] || c}</option>`).join('');
+  let codes = health ? Object.keys(health.languages) : [...READY_LANGS];
+  codes.sort((x, y) => {
+    if (x === 'en') return -1; if (y === 'en') return 1;
+    const rx = READY_LANGS.includes(x), ry = READY_LANGS.includes(y);
+    return (ry - rx);
+  });
+  if (!READY_LANGS.includes(lang)) lang = 'en';
+  $('lang').innerHTML = codes.map(c => {
+    const ok = READY_LANGS.includes(c);
+    return `<option value="${c}"${ok ? '' : ' disabled'}>${NATIVE[c] || c}${ok ? '' : ' (Coming soon)'}</option>`;
+  }).join('');
   $('cls').innerHTML = [6, 7, 8, 9, 10].map(n => `<option value="${n}">Class ${n}</option>`).join('');
   $('lang').value = lang; $('cls').value = cls;
-  $('lang').onchange = e => { lang = e.target.value; store.set('lang', lang); applyLabels(); buildChips(); setPill(); toast(savedMsg()); };
+  $('lang').onchange = e => {
+    if (!READY_LANGS.includes(e.target.value)) { $('lang').value = lang; return; }
+    lang = e.target.value; store.set('lang', lang); applyLabels(); buildChips(); setPill(); toast(savedMsg());
+  };
   $('cls').onchange = e => { cls = +e.target.value; store.set('cls', cls); buildChips(); toast(savedMsg()); };
   setPill();
   applyLabels(); buildChips();
