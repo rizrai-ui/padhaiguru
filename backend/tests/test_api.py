@@ -92,7 +92,7 @@ def test_suggestions_are_short_deduplicated_and_in_the_requested_language():
     en = client.get("/api/suggestions", params={"class_level": 8, "lang": "en"}).json()["topics"]
     hi = client.get("/api/suggestions", params={"class_level": 8, "lang": "hi"}).json()["topics"]
     assert 1 <= len(en) <= 4 and len(en) == len({x["id"] for x in en})
-    assert any("घर्षण" in x["topic"] for x in hi)
+    assert all(any("\u0900" <= ch <= "\u097f" for ch in x["topic"]) for x in hi)
 
 
 def test_recent_topics_come_first():

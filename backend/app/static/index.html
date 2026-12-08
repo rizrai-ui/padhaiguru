@@ -452,7 +452,7 @@ function stopSpeech() {
   mode = null; ttsState = 'idle'; afterSpeech = null; setPlay(false); markNow(null);
 }
 let allVoices = [];
-function loadVoices() { if ('speechSynthesis' in window) allVoices = speechSynthesis.getVoices() || []; }
+function loadVoices() { if ('speechSynthesis' in window) { allVoices = speechSynthesis.getVoices() || []; setPill(); } }
 if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.addEventListener('voiceschanged', loadVoices); }
 function pickVoice(code) {  // prefer Google / Natural / female voices over robotic desktop defaults
   if (!allVoices.length) loadVoices();
@@ -631,8 +631,12 @@ const subj = x => ({hi:{Science:'विज्ञान',Maths:'गणित',Geo
 const busy = on => document.querySelectorAll('#mic,#dockMic').forEach(b => b.classList.toggle('busy', on));
 function setPill() {  // the technical notes become one small pill; tap it for the full explanation
   if (!health) return;
-  const ttsLabel = health.tts.ready ? (health.tts.provider === 'piper' ? 'Piper voice' : 'Sarvam voice') : 'Browser voice';
-  $('pill').innerHTML = `<span class="ico">i</span>${health.demo_mode ? 'Demo mode' : 'Live'} · ${ttsLabel}`;
+  let ttsLabel = health.tts.ready ? (health.tts.provider === 'piper' ? 'Piper voice' : 'Sarvam voice') : 'Browser voice';
+  if (!health.tts.ready) {
+    const v = pickVoice(BCP[lang] || 'en-IN');
+    ttsLabel += v ? ` (${v.name})` : ' (default)';
+  }
+  $('pill').innerHTML = `<span class="ico">i</span>${health.demo_mode ? 'Demo mode' : 'Live'} · ${esc(ttsLabel)}`;
   $('pillInfo').textContent = health.notices.join(' '); $('pillInfo').hidden = true;
 }
 $('pill').onclick = () => { $('pillInfo').hidden = !$('pillInfo').hidden; };
@@ -653,7 +657,7 @@ async function init() {
   $('lang').innerHTML = codes.map(c => `<option value="${c}">${NATIVE[c] || c}</option>`).join('');
   $('cls').innerHTML = [6, 7, 8, 9, 10].map(n => `<option value="${n}">Class ${n}</option>`).join('');
   $('lang').value = lang; $('cls').value = cls;
-  $('lang').onchange = e => { lang = e.target.value; store.set('lang', lang); applyLabels(); buildChips(); toast(savedMsg()); };
+  $('lang').onchange = e => { lang = e.target.value; store.set('lang', lang); applyLabels(); buildChips(); setPill(); toast(savedMsg()); };
   $('cls').onchange = e => { cls = +e.target.value; store.set('cls', cls); buildChips(); toast(savedMsg()); };
   setPill();
   applyLabels(); buildChips();
