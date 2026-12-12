@@ -33,6 +33,7 @@ def pronounce_for_tts(text: str, lang: str) -> str:
     text = re.sub(r"²", " squared" if not hi else " का वर्ग", text)
     text = re.sub(r"³", " cubed" if not hi else " का घन", text)
     text = re.sub(r"\b(\d*)ab\b", lambda m: f"{m.group(1) + ' ' if m.group(1) else ''}a b", text)
+    text = re.sub(r"\be\.g\.", "for example" if not hi else "उदाहरण के लिए", text, flags=re.IGNORECASE)
     text = text.replace("×", " times " if not hi else " गुणा ")
     text = text.replace("+", " plus " if not hi else " जमा ")
     text = text.replace("=", " equals " if not hi else " बराबर ")

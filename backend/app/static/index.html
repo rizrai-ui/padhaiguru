@@ -478,7 +478,8 @@ function browserSpeak(segs, l, from = 0) {
   const voice = pickVoice(targetLang);
   const parts = segs.slice(from);  // one utterance per sentence: long ones get cut off by some Chrome voices
   ttsKeep = parts.map((part, i) => {
-    const u = new SpeechSynthesisUtterance(part);
+    const spoken = part.replace(/\be\.g\./gi, l === 'en' ? 'for example' : '');
+    const u = new SpeechSynthesisUtterance(spoken);
     u.lang = voice ? voice.lang : targetLang;
     if (voice) u.voice = voice;
     u.rate = rate;
