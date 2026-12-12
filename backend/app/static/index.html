@@ -158,7 +158,7 @@ body.answered header{display:none}  /* language and class are changed from the a
     <div class="speeds" id="speeds" aria-label="Speed"></div>
     <button class="btn alt" id="copy"></button>
     <button class="btn alt" id="toggle"></button>
-    <button class="btn alt" id="moreBtn" aria-label="More speeds" aria-expanded="false">&#8942;</button>
+    <button class="btn alt" id="moreBtn" hidden aria-label="More speeds" aria-expanded="false">&#8942;</button>
     <div id="more" hidden><div id="menuSpeeds"></div></div>
   </div>
   <div id="cards"></div>
@@ -209,7 +209,7 @@ const TXT = {
 };
 const store = {get:k=>{try{return localStorage.getItem(k)}catch{return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
 let health = null, lang = store.get('lang') || 'en', cls = +(store.get('cls') || 8);
-let answer = null, audio = null, mode = null, rate = 1, lastSegs = [], lastLang = 'en', curSegs = [], curLang = 'en', curIdx = 0, resumeAt = null, answerSegs = [], cache = {}, speakId = 0, stopFn = null, listening = false;
+let answer = null, audio = null, mode = null, rate = 1, pace = 'normal', ttsTimer = null, lastSegs = [], lastLang = 'en', curSegs = [], curLang = 'en', curIdx = 0, resumeAt = null, answerSegs = [], cache = {}, speakId = 0, stopFn = null, listening = false;
 const t = k => (TXT[lang] || TXT.en)[k] || TXT.en[k];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const status = s => { $('status').textContent = s; if (s && document.body.classList.contains('answered')) toast(s); };
@@ -587,7 +587,7 @@ function syncVisual(segIdx) {
   if (next !== visStep) { visStep = next; drawVisual(); }
 }
 function stopSpeech() {
-  speakId++; ttsToken++; if (audio) { audio.pause(); audio = null; }
+  speakId++; ttsToken++; clearTimeout(ttsTimer); ttsTimer = null; if (audio) { audio.pause(); audio = null; }
   if ('speechSynthesis' in window) { speechSynthesis.cancel(); speechSynthesis.resume(); }  // resume() clears Chrome's stuck "paused" state
   mode = null; ttsState = 'idle'; afterSpeech = null; setPlay(false); markNow(null);
 }
@@ -651,21 +651,57 @@ function pronounceForBrowser(text, l) {
 function browserSpeak(segs, l, from = 0) {
   if (!('speechSynthesis' in window)) return;
   const token = ++ttsToken;
+  clearTimeout(ttsTimer); ttsTimer = null;
   speechSynthesis.cancel(); speechSynthesis.resume();
   const targetLang = BCP[l] || 'en-IN';
   const voice = pickVoice(targetLang);
   const parts = segs.slice(from);  // one utterance per sentence: long ones get cut off by some Chrome voices
+  const finish = () => {
+    if (token !== ttsToken) return;
+    ttsState = 'idle'; setPlay(false); markNow(null); if (curSegs === lastSegs) resumeAt = null; runAfter();
+  };
+  if (pace === 'relaxed') {
+    const queue = [];
+    parts.forEach((part, i) => {
+      const spoken = pronounceForBrowser(part, l);
+      const clauses = spoken.split(/(?<=[,;:])\s+(?=\S{3,})/).filter(Boolean);
+      clauses.forEach((cl, ci) => queue.push({
+        text: cl,
+        segIdx: from + i,
+        pauseAfter: ci === clauses.length - 1 ? 1500 : 450,
+      }));
+    });
+    if (!queue.length) { finish(); return; }
+    let qi = 0;
+    const playNext = () => {
+      if (token !== ttsToken) return;
+      if (qi >= queue.length) { finish(); return; }
+      const item = queue[qi++];
+      const u = new SpeechSynthesisUtterance(item.text);
+      u.lang = voice ? voice.lang : targetLang;
+      if (voice) u.voice = voice;
+      u.rate = 1;  // keep natural voice speed; spacing comes from pauses
+      u.onstart = () => { if (token === ttsToken) { curIdx = item.segIdx; if (curSegs === answerSegs) markNow(curIdx); } };
+      u.onend = () => {
+        if (token !== ttsToken) return;
+        if (qi >= queue.length) finish();
+        else ttsTimer = setTimeout(playNext, item.pauseAfter);
+      };
+      ttsKeep = [u];
+      speechSynthesis.speak(u);
+    };
+    mode = 'tts'; ttsState = 'playing'; setPlay(true);
+    playNext();
+    return;
+  }
   ttsKeep = parts.map((part, i) => {
     const spoken = pronounceForBrowser(part, l);
     const u = new SpeechSynthesisUtterance(spoken);
     u.lang = voice ? voice.lang : targetLang;
     if (voice) u.voice = voice;
-    u.rate = rate;
+    u.rate = 1;
     u.onstart = () => { if (token === ttsToken) { curIdx = from + i; if (curSegs === answerSegs) markNow(curIdx); } };
-    if (i === parts.length - 1) u.onend = () => {
-      if (token !== ttsToken) return;
-      ttsState = 'idle'; setPlay(false); markNow(null); if (curSegs === lastSegs) resumeAt = null; runAfter();
-    };
+    if (i === parts.length - 1) u.onend = finish;
     return u;
   });
   ttsKeep.forEach(u => speechSynthesis.speak(u));
@@ -704,24 +740,25 @@ async function speak(segs, l, feedback, from = 0, time = 0, then = null) {
 }
 $('play').onclick = () => {
   if (mode === 'audio' && audio && !audio.ended) audio.paused ? audio.play() : audio.pause();
-  else if (mode === 'tts' && ttsState === 'playing') { ttsToken++; speechSynthesis.cancel(); ttsState = 'paused'; setPlay(false); }  // pause = stop and remember the sentence (Android cannot truly pause speech)
+  else if (mode === 'tts' && ttsState === 'playing') { ttsToken++; clearTimeout(ttsTimer); ttsTimer = null; speechSynthesis.cancel(); ttsState = 'paused'; setPlay(false); }  // pause = stop and remember the sentence (Android cannot truly pause speech)
   else if (mode === 'tts' && ttsState === 'paused') browserSpeak(curSegs, curLang, curIdx);  // resume from the start of that sentence
   else if (lastSegs.length) { const r = resumeAt; speak(lastSegs, lastLang, false, r ? r.idx : 0, r ? r.time : 0); }  // finished, or interrupted earlier: continue from there
 };
 function startFrom(e) { const el = e.target.closest('.s'); if (el && answer) speak(answerSegs, answer.language_used, false, +el.dataset.i); }
 $('cards').onclick = startFrom;
 $('cards').onkeydown = e => { if (e.key === 'Enter') startFrom(e); };
-[0.5, 0.75, 1, 1.25, 1.5].forEach(x => {  // 0.5x, 1x and 1.5x sit on the bar; the rest live in the menu
-  const b = document.createElement('button'); b.textContent = x === 1 ? '1x' : x + 'x';
-  b.setAttribute('aria-label', 'Speed ' + x); b.className = 'spd' + (x === 1 ? ' sel' : '');
+[{id:'normal',label:'Normal'},{id:'relaxed',label:'Relaxed'}].forEach(p => {
+  const b = document.createElement('button'); b.textContent = p.label; b.dataset.pace = p.id;
+  b.setAttribute('aria-label', p.label + ' pace'); b.className = 'spd' + (p.id === 'normal' ? ' sel' : '');
   b.onclick = () => {
-    rate = x; document.querySelectorAll('.spd').forEach(c => c.classList.toggle('sel', c === b));
-    if (audio) audio.playbackRate = x; else if (mode === 'tts' && speechSynthesis.speaking) browserSpeak(curSegs, curLang, curIdx);
+    pace = p.id; rate = 1;
+    document.querySelectorAll('.spd').forEach(c => c.classList.toggle('sel', c === b));
+    if (mode === 'tts' && (ttsState === 'playing' || ttsTimer)) browserSpeak(curSegs, curLang, curIdx);
   };
-  ([0.5, 1, 1.5].includes(x) ? $('speeds') : $('menuSpeeds')).appendChild(b);
+  $('speeds').appendChild(b);
 });
 
-function resetSpeed() { rate = 1; document.querySelectorAll('.spd').forEach(c => c.classList.toggle('sel', c.textContent === '1x')); }
+function resetSpeed() { pace = 'normal'; rate = 1; document.querySelectorAll('.spd').forEach(c => c.classList.toggle('sel', c.dataset.pace === 'normal')); }
 
 /* ---------- buttons ---------- */
 $('mic').onclick = async () => { const text = await capture($('mic'), $('q')); if (text) { $('q').value = text; ask(text); } else if (text === '') status(t('unclear')); };
