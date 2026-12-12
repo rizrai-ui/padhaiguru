@@ -101,7 +101,8 @@ body.answered .hero,body.answered .chips,body.answered #notice{display:none}
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(var(--bg),var(--bg2))}
 header{flex-direction:column;justify-content:center;align-items:center;gap:10px;text-align:center}
 h1{font-size:2.1rem;font-weight:800;letter-spacing:-.5px;line-height:1.1;margin:4px 0 0}h1 b{color:var(--acc);font-weight:800}
-.set{justify-content:center}
+.set{display:flex;justify-content:center;align-items:center;gap:8px;width:min(100%,300px);margin:0 auto}
+.set select{min-width:0;text-overflow:ellipsis}#lang{flex:1 1 auto}#cls{flex:0 0 auto}
 #dock{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;justify-content:normal;padding-left:22px;padding-right:22px}
 #dockMic{justify-self:start}.fbg{flex-direction:column;justify-self:end;gap:8px}#dock .fbg button{width:40px;height:40px}
 #brand{position:sticky;top:0;z-index:8;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0;background:var(--bg)}
