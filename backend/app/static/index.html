@@ -610,6 +610,44 @@ function pickVoice(code) {  // prefer Google / Natural / female voices over robo
   };
   return matches.sort((a, b) => score(b) - score(a))[0];
 }
+function pronounceForBrowser(text, l) {
+  const L = (m) => m[l] || m.en;
+  let t = text
+    .replace(/\be\.g\./gi, L({en: 'for example', hi: 'उदाहरण के लिए', kn: 'ಉದಾಹರಣೆಗೆ', mr: 'उदाहरणार्थ'}))
+    .replace(/\bi\.e\./gi, L({en: 'that is', hi: 'अर्थात', kn: 'ಅಂದರೆ', mr: 'म्हणजेच'}))
+    .replace(/\betc\./gi, L({en: 'and so on', hi: 'आदि', kn: 'ಇತ್ಯಾದಿ', mr: 'इत्यादी'}))
+    .replace(/\bvs\.?\b/gi, L({en: 'versus', hi: 'बनाम', kn: 'ವಿರುದ್ಧ', mr: 'विरुद्ध'}))
+    .replace(/°C\b/g, L({en: ' degrees Celsius', hi: ' डिग्री सेल्सियस', kn: ' ಡಿಗ್ರಿ ಸೆಲ್ಸಿಯಸ್', mr: ' अंश सेल्सिअस'}))
+    .replace(/°F\b/g, L({en: ' degrees Fahrenheit', hi: ' डिग्री फ़ारेनहाइट', kn: ' ಡಿಗ್ರಿ ಫ್ಯಾರನ್‌ಹೀಟ್', mr: ' अंश फॅरेनहाइट'}))
+    .replace(/°/g, L({en: ' degrees', hi: ' डिग्री', kn: ' ಡಿಗ್ರಿ', mr: ' अंश'}))
+    .replace(/\bkm\/h\b/gi, L({en: 'kilometres per hour', hi: 'किलोमीटर प्रति घंटा', kn: 'ಕಿಲೋಮೀಟರ್ ಪ್ರತಿ ಗಂಟೆ', mr: 'किलोमीटर प्रति तास'}))
+    .replace(/\bm\/s²\b/gi, L({en: 'metres per second squared', hi: 'मीटर प्रति सेकंड वर्ग', kn: 'ಮೀಟರ್ ಪ್ರತಿ ಸೆಕೆಂಡ್ ವರ್ಗ', mr: 'मीटर प्रति सेकंद वर्ग'}))
+    .replace(/\bcm³\b/gi, L({en: 'cubic centimetres', hi: 'घन सेंटीमीटर', kn: 'ಘನ ಸೆಂಟಿಮೀಟರ್', mr: 'घन सेंटीमीटर'}))
+    .replace(/\bNaCl\b/g, 'N a C l')
+    .replace(/\bNaHCO₃\b/g, 'N a H C O 3')
+    .replace(/\bCO₂\b/g, 'C O 2')
+    .replace(/\bH₂O\b/g, 'H 2 O')
+    .replace(/([A-Za-z])([₀₁₂₃₄₅₆₇₈₉])/g, (_, el, sub) => el + ' ' + '₀₁₂₃₄₅₆₇₈₉'.indexOf(sub))
+    .replace(/\)\s*²/g, L({en: ') whole squared', hi: ') का वर्ग', kn: ') ವರ್ಗ', mr: ') चा वर्ग'}))
+    .replace(/²/g, L({en: ' squared', hi: ' वर्ग', kn: ' ವರ್ಗ', mr: ' वर्ग'}))
+    .replace(/³/g, L({en: ' cubed', hi: ' घन', kn: ' ಘನ', mr: ' घन'}))
+    .replace(/⁰/g, L({en: ' to the power 0', hi: ' की घात 0', kn: ' ಘಾತ 0', mr: ' चा घात 0'}))
+    .replace(/⁶/g, L({en: ' to the power 6', hi: ' की घात 6', kn: ' ಘಾತ 6', mr: ' चा घात 6'}))
+    .replace(/ⁿ/g, L({en: ' to the power n', hi: ' की घात n', kn: ' ಘಾತ n', mr: ' चा घात n'}))
+    .replace(/\b(\d*)ab\b/g, (_, n) => (n ? n + ' ' : '') + 'a b')
+    .replace(/×/g, L({en: ' times ', hi: ' गुणा ', kn: ' ಗುಣಿಸು ', mr: ' गुणिले '}))
+    .replace(/÷/g, L({en: ' divided by ', hi: ' भाग ', kn: ' ಭಾಗಿಸು ', mr: ' भागिले '}))
+    .replace(/\+/g, L({en: ' plus ', hi: ' जमा ', kn: ' ಪ್ಲಸ್ ', mr: ' अधिक '}))
+    .replace(/=/g, L({en: ' equals ', hi: ' बराबर ', kn: ' ಸಮ ', mr: ' बरोबर '}))
+    .replace(/±/g, L({en: ' plus or minus ', hi: ' जमा या घटा ', kn: ' ಪ್ಲಸ್ ಅಥವಾ ಮೈನಸ್ ', mr: ' अधिक किंवा वजा '}))
+    .replace(/≠/g, L({en: ' not equal to ', hi: ' बराबर नहीं ', kn: ' ಸಮನಲ್ಲ ', mr: ' बरोबर नाही '}))
+    .replace(/≤/g, L({en: ' less than or equal to ', hi: ' से कम या बराबर ', kn: ' ಕಡಿಮೆ ಅಥವಾ ಸಮ ', mr: ' पेक्षा लहान किंवा बरोबर '}))
+    .replace(/√/g, L({en: ' square root of ', hi: ' वर्गमूल ', kn: ' ವರ್ಗಮೂಲ ', mr: ' वर्गमूळ '}))
+    .replace(/π/g, L({en: ' pi ', hi: ' पाई ', kn: ' ಪೈ ', mr: ' पाय '}))
+    .replace(/→/g, L({en: ' gives ', hi: ' से बनता है ', kn: ' ಆಗುತ್ತದೆ ', mr: ' पासून तयार होते '}))
+    .replace(/↔/g, L({en: ' changes between ', hi: ' आपस में बदलता है ', kn: ' ಪರಸ್ಪರ ಬದಲಾಗುತ್ತದೆ ', mr: ' परस्पर बदलते '}));
+  return t.replace(/\s{2,}/g, ' ').trim();
+}
 function browserSpeak(segs, l, from = 0) {
   if (!('speechSynthesis' in window)) return;
   const token = ++ttsToken;
@@ -618,7 +656,7 @@ function browserSpeak(segs, l, from = 0) {
   const voice = pickVoice(targetLang);
   const parts = segs.slice(from);  // one utterance per sentence: long ones get cut off by some Chrome voices
   ttsKeep = parts.map((part, i) => {
-    const spoken = part.replace(/\be\.g\./gi, l === 'en' ? 'for example' : '');
+    const spoken = pronounceForBrowser(part, l);
     const u = new SpeechSynthesisUtterance(spoken);
     u.lang = voice ? voice.lang : targetLang;
     if (voice) u.voice = voice;
