@@ -75,8 +75,8 @@ def _expand(tokens: list) -> set:
     """Keep known words; map near-misses (speech-to-text spellings) to the closest keyword."""
     out = set()
     for t in tokens:
-        if t not in _DF and len(t) >= 4:
-            close = difflib.get_close_matches(t, _VOCAB, n=1, cutoff=0.8)
+        if t not in _DF and len(t) >= 6:
+            close = difflib.get_close_matches(t, _VOCAB, n=1, cutoff=0.88)
             t = close[0] if close else t
         out.add(t)
     return out
@@ -88,9 +88,9 @@ def search(query: str, k: int = 2) -> list:
     n = len(CHUNKS)
     scored = []
     for chunk, terms, kws in zip(CHUNKS, _TERMS, _KEYWORDS):
-        hits = q_tokens & terms
-        if not (q_tokens & kws) and len(hits) < 2:
+        if not (q_tokens & kws):
             continue
+        hits = q_tokens & terms
         score = 0.0
         for t in hits:
             idf = math.log(1 + n / _DF[t])

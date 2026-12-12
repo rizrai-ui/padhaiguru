@@ -161,7 +161,7 @@ def test_piper_tts_provider_config_and_request(monkeypatch, tmp_path):
 def test_sqlite_database_has_all_lessons_in_four_languages():
     from app import db
     lessons = db.load_lessons()
-    assert len(lessons) >= 20
+    assert len(lessons) == 200
     for item in lessons:
         for code in ("en", "hi", "kn", "mr"):
             assert code in item and item[code]["topic"] and item[code]["quiz"]["question"]
