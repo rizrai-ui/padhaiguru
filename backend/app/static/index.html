@@ -320,7 +320,14 @@ function render(d) {
 }
 
 /* ---------- speaking: server TTS if configured, else the browser voice ---------- */
-const toSegs = t => (t.match(/[^.!?।]+[.!?।]*/g) || [t]).map(x => x.trim()).filter(Boolean);
+const toSegs = t => {
+  const safe = t
+    .replace(/\b(?:e\.g\.|i\.e\.|etc\.|vs\.)/gi, m => m.replace(/\./g, '\u0000'))
+    .replace(/(\d)\.(\d)/g, '$1\u0000$2');
+  return (safe.match(/[^.!?।]+[.!?।]*/g) || [safe])
+    .map(x => x.replace(/\u0000/g, '.').trim())
+    .filter(Boolean);
+};
 const joinSegs = segs => segs.map(x => /[.!?।]$/.test(x) ? x : x + '.').join(' ');
 let ttsState = 'idle', ttsToken = 0, ttsKeep = [], afterSpeech = null;
 function runAfter() { const f = afterSpeech; afterSpeech = null; if (f) setTimeout(f, 350); }  // runs once, only when speech ends by itself
