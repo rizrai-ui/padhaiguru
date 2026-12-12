@@ -31,6 +31,10 @@
           "thermal",
           "हीट"
         ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "friction"
       }
     },
     "hi": {
@@ -48,6 +52,10 @@
           "heat",
           "हीट"
         ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "friction"
       }
     },
     "kn": {
@@ -64,6 +72,10 @@
           "heat",
           "warm"
         ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "friction"
       }
     },
     "mr": {
@@ -79,6 +91,10 @@
           "गरमी",
           "heat"
         ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "friction"
       }
     }
   },
@@ -126,7 +142,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{sunlight}} C_6H_{12}O_6 + 6O_2"
+        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{sunlight}} C_6H_{12}O_6 + 6O_2",
+        "scene": "photosynthesis"
       }
     },
     "hi": {
@@ -149,7 +166,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{सूर्य का प्रकाश}} C_6H_{12}O_6 + 6O_2"
+        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{सूर्य का प्रकाश}} C_6H_{12}O_6 + 6O_2",
+        "scene": "photosynthesis"
       }
     },
     "kn": {
@@ -169,7 +187,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{sunlight}} C_6H_{12}O_6 + 6O_2"
+        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{sunlight}} C_6H_{12}O_6 + 6O_2",
+        "scene": "photosynthesis"
       }
     },
     "mr": {
@@ -189,7 +208,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{सूर्यप्रकाश}} C_6H_{12}O_6 + 6O_2"
+        "latex": "6CO_2 + 6H_2O \\xrightarrow{\\text{सूर्यप्रकाश}} C_6H_{12}O_6 + 6O_2",
+        "scene": "photosynthesis"
       }
     }
   },
@@ -594,7 +614,8 @@
           "Solid (tight)",
           "Liquid (flows)",
           "Gas (spreads)"
-        ]
+        ],
+        "scene": "states-of-matter"
       }
     },
     "hi": {
@@ -617,7 +638,8 @@
           "Solid (tight)",
           "Liquid (flows)",
           "Gas (spreads)"
-        ]
+        ],
+        "scene": "states-of-matter"
       }
     },
     "kn": {
@@ -639,7 +661,8 @@
           "Solid (tight)",
           "Liquid (flows)",
           "Gas (spreads)"
-        ]
+        ],
+        "scene": "states-of-matter"
       }
     },
     "mr": {
@@ -661,7 +684,8 @@
           "Solid (tight)",
           "Liquid (flows)",
           "Gas (spreads)"
-        ]
+        ],
+        "scene": "states-of-matter"
       }
     }
   },
@@ -893,7 +917,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "\\angle i = \\angle r"
+        "latex": "\\angle i = \\angle r",
+        "scene": "light-reflection"
       }
     },
     "hi": {
@@ -912,7 +937,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "\\angle i = \\angle r"
+        "latex": "\\angle i = \\angle r",
+        "scene": "light-reflection"
       }
     },
     "kn": {
@@ -930,7 +956,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "\\angle i = \\angle r"
+        "latex": "\\angle i = \\angle r",
+        "scene": "light-reflection"
       }
     },
     "mr": {
@@ -948,7 +975,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "\\angle i = \\angle r"
+        "latex": "\\angle i = \\angle r",
+        "scene": "light-reflection"
       }
     }
   },
@@ -992,7 +1020,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "V = I \\times R"
+        "latex": "V = I \\times R",
+        "scene": "electric-circuit"
       }
     },
     "hi": {
@@ -1012,7 +1041,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "V = I \\times R"
+        "latex": "V = I \\times R",
+        "scene": "electric-circuit"
       }
     },
     "kn": {
@@ -1030,7 +1060,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "V = I \\times R"
+        "latex": "V = I \\times R",
+        "scene": "electric-circuit"
       }
     },
     "mr": {
@@ -1048,7 +1079,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "V = I \\times R"
+        "latex": "V = I \\times R",
+        "scene": "electric-circuit"
       }
     }
   },
@@ -2075,7 +2107,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "C = 2\\pi r,\\quad A = \\pi r^2"
+        "latex": "C = 2\\pi r,\\quad A = \\pi r^2",
+        "scene": "circle"
       }
     },
     "hi": {
@@ -2093,7 +2126,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "C = 2\\pi r,\\quad A = \\pi r^2"
+        "latex": "C = 2\\pi r,\\quad A = \\pi r^2",
+        "scene": "circle"
       }
     },
     "kn": {
@@ -2111,7 +2145,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "C = 2\\pi r,\\quad A = \\pi r^2"
+        "latex": "C = 2\\pi r,\\quad A = \\pi r^2",
+        "scene": "circle"
       }
     },
     "mr": {
@@ -2129,7 +2164,8 @@
       },
       "visual": {
         "type": "equation",
-        "latex": "C = 2\\pi r,\\quad A = \\pi r^2"
+        "latex": "C = 2\\pi r,\\quad A = \\pi r^2",
+        "scene": "circle"
       }
     }
   },
@@ -7402,6 +7438,10 @@
           "ಇಲ್ಲ",
           "नाही"
         ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "electric-circuit"
       }
     },
     "hi": {
@@ -7416,6 +7456,10 @@
           "नहीं",
           "no"
         ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "electric-circuit"
       }
     },
     "kn": {
@@ -7430,6 +7474,10 @@
           "ಇಲ್ಲ",
           "no"
         ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "electric-circuit"
       }
     },
     "mr": {
@@ -7444,6 +7492,10 @@
           "नाही",
           "no"
         ]
+      },
+      "visual": {
+        "type": "steps",
+        "scene": "electric-circuit"
       }
     }
   },

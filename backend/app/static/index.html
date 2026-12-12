@@ -418,6 +418,104 @@ const SCENES = {
         </g>
       </svg>`;
     }
+  },
+  'photosynthesis': {
+    steps: [
+      {seg: 1, cap: ['Green leaves absorb sunlight via chlorophyll', 'पत्तियाँ क्लोरोफिल से सूर्य का प्रकाश सोखती हैं']},
+      {seg: 2, cap: ['Plant takes in CO₂ from air and water from soil', 'हवा से CO₂ और मिट्टी से पानी लेती हैं']},
+      {seg: 3, cap: ['Produces glucose (food) and releases oxygen', 'ग्लूकोज़ (भोजन) और ऑक्सीजन बनाती हैं']}
+    ],
+    svg(s) {
+      return `<svg class="vis-svg" viewBox="0 0 280 180" role="img" aria-label="Photosynthesis diagram">
+        <circle cx="44" cy="36" r="18" fill="var(--acc)" opacity="${s >= 0 ? 1 : 0.4}"/>
+        <line x1="64" y1="48" x2="108" y2="78" stroke="var(--acc)" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <path d="M90 100 Q140 50 205 90 Q160 140 90 100 Z" fill="color-mix(in srgb,var(--ok) 35%,var(--card))" stroke="var(--ok)" stroke-width="2"/>
+        <line x1="95" y1="100" x2="185" y2="92" stroke="var(--ok)" stroke-width="1.5"/>
+        <text x="52" y="138" font-size="12" font-weight="700" opacity="${s >= 1 ? 1 : 0.3}">H₂O + CO₂ →</text>
+        <text x="155" y="148" font-size="12" font-weight="700" opacity="${s >= 2 ? 1 : 0.3}">Glucose + O₂ ↑</text>
+      </svg>`;
+    }
+  },
+  'friction': {
+    steps: [
+      {seg: 1, cap: ['Two rough surfaces rub and oppose motion', 'दो खुरदरी सतहें रगड़ खाकर गति रोकती हैं']},
+      {seg: 2, cap: ['Tiny bumps catch on each other', 'छोटे-छोटे उभार आपस में अटकते हैं']},
+      {seg: 3, cap: ['Movement energy turns into heat', 'गति की ऊर्जा गर्मी में बदलती है']}
+    ],
+    svg(s) {
+      return `<svg class="vis-svg" viewBox="0 0 280 165" role="img" aria-label="Friction diagram">
+        <polyline points="20,120 40,114 60,120 80,114 100,120 120,114 140,120 160,114 180,120 200,114 220,120 240,114 260,120" fill="none" stroke="var(--mute)" stroke-width="2.5"/>
+        <rect x="85" y="64" width="90" height="48" rx="6" fill="color-mix(in srgb,var(--margin) 40%,var(--card))" stroke="var(--ink)" stroke-width="2"/>
+        <text x="130" y="93" text-anchor="middle" font-size="13" font-weight="700">Motion →</text>
+        <line x1="175" y1="114" x2="120" y2="114" stroke="var(--bad)" stroke-width="3" opacity="${s >= 0 ? 1 : 0.3}"/>
+        <text x="72" y="144" font-size="12" font-weight="700" fill="var(--bad)" opacity="${s >= 0 ? 1 : 0.3}">← Friction</text>
+        <text x="196" y="88" font-size="13" font-weight="700" fill="var(--acc)" opacity="${s >= 2 ? 1 : 0.25}">Heat 🔥</text>
+      </svg>`;
+    }
+  },
+  'light-reflection': {
+    steps: [
+      {seg: 1, cap: ['Light hits the mirror (angle of incidence i)', 'प्रकाश दर्पण से टकराता है (आपतन कोण i)']},
+      {seg: 2, cap: ['Bounces back at equal angle (∠i = ∠r)', 'समान कोण पर लौटता है (∠i = ∠r)']}
+    ],
+    svg(s) {
+      return `<svg class="vis-svg" viewBox="0 0 280 170" role="img" aria-label="Reflection of light">
+        <line x1="40" y1="135" x2="240" y2="135" stroke="var(--ink)" stroke-width="4"/>
+        <line x1="140" y1="35" x2="140" y2="135" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <line x1="65" y1="50" x2="140" y2="135" stroke="var(--acc)" stroke-width="3"/>
+        <line x1="140" y1="135" x2="215" y2="50" stroke="var(--ok)" stroke-width="3" opacity="${s >= 1 ? 1 : 0.3}"/>
+        <text x="115" y="92" font-size="13" font-weight="700">∠i</text>
+        <text x="152" y="92" font-size="13" font-weight="700" opacity="${s >= 1 ? 1 : 0.3}">∠r</text>
+        <text x="140" y="154" text-anchor="middle" font-size="12" fill="var(--mute)">Mirror (∠i = ∠r)</text>
+      </svg>`;
+    }
+  },
+  'electric-circuit': {
+    steps: [
+      {seg: 1, cap: ['Cell pushes electric current around the loop', 'सेल परिपथ में विद्युत धारा बहाता है']},
+      {seg: 2, cap: ['Closed switch lets current light the bulb', 'स्विच बंद होने पर बल्ब जलता है']}
+    ],
+    svg(s) {
+      return `<svg class="vis-svg" viewBox="0 0 280 165" role="img" aria-label="Electric circuit">
+        <rect x="60" y="36" width="160" height="92" rx="10" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
+        <rect x="46" y="66" width="28" height="32" rx="4" fill="var(--card)" stroke="var(--margin)" stroke-width="2"/>
+        <text x="60" y="87" text-anchor="middle" font-size="12" font-weight="700">+ −</text>
+        <circle cx="220" cy="82" r="18" fill="${s >= 1 ? 'var(--acc)' : 'var(--card)'}" stroke="var(--ink)" stroke-width="2"/>
+        <text x="220" y="86" text-anchor="middle" font-size="12" font-weight="700">Bulb</text>
+        <text x="140" y="28" text-anchor="middle" font-size="12" font-weight="700">Current (I) →</text>
+      </svg>`;
+    }
+  },
+  'circle': {
+    steps: [
+      {seg: 1, cap: ['Radius r goes from centre O to edge', 'त्रिज्या r केंद्र से किनारे तक की दूरी है']},
+      {seg: 2, cap: ['Circumference = 2πr, Area = πr²', 'परिधि = 2πr, क्षेत्रफल = πr²']}
+    ],
+    svg(s) {
+      return `<svg class="vis-svg" viewBox="0 0 260 180" role="img" aria-label="Circle radius and area">
+        <circle cx="130" cy="90" r="64" fill="${s >= 1 ? 'color-mix(in srgb,var(--margin) 35%,var(--card))' : 'var(--card)'}" stroke="var(--acc)" stroke-width="3"/>
+        <circle cx="130" cy="90" r="3.5" fill="var(--ink)"/>
+        <line x1="130" y1="90" x2="194" y2="90" stroke="var(--ink)" stroke-width="2.5"/>
+        <text x="162" y="82" text-anchor="middle" font-size="14" font-weight="700">r</text>
+        <text x="130" y="172" text-anchor="middle" font-size="12" fill="var(--mute)">C = 2πr · A = πr²</text>
+      </svg>`;
+    }
+  },
+  'states-of-matter': {
+    steps: [
+      {seg: 1, cap: ['Solid: tightly packed particles, fixed shape', 'ठोस: कण पास-पास, निश्चित आकार']},
+      {seg: 2, cap: ['Liquid: particles slide and flow', 'द्रव: कण बहते हैं और आकार लेते हैं']},
+      {seg: 3, cap: ['Gas: particles spread everywhere', 'गैस: कण हर जगह फैल जाते हैं']}
+    ],
+    svg(s) {
+      const box = (x, label, active) => `<rect x="${x}" y="30" width="70" height="90" rx="8" fill="var(--card)" stroke="${active ? 'var(--acc)' : 'var(--line)'}" stroke-width="${active ? 2.5 : 1.5}"/><text x="${x + 35}" y="140" text-anchor="middle" font-size="12" font-weight="700">${label}</text>`;
+      return `<svg class="vis-svg" viewBox="0 0 280 155" role="img" aria-label="States of matter">
+        ${box(20, 'Solid', s === 0)}${box(105, 'Liquid', s === 1)}${box(190, 'Gas', s === 2)}
+        <circle cx="42" cy="60" r="6" fill="var(--margin)"/><circle cx="56" cy="60" r="6" fill="var(--margin)"/><circle cx="42" cy="74" r="6" fill="var(--margin)"/><circle cx="56" cy="74" r="6" fill="var(--margin)"/>
+        <circle cx="126" cy="86" r="6" fill="var(--ok)"/><circle cx="144" cy="92" r="6" fill="var(--ok)"/><circle cx="156" cy="78" r="6" fill="var(--ok)"/><circle cx="136" cy="70" r="6" fill="var(--ok)"/>
+        <circle cx="206" cy="46" r="5" fill="var(--acc)"/><circle cx="242" cy="54" r="5" fill="var(--acc)"/><circle cx="215" cy="96" r="5" fill="var(--acc)"/><circle cx="244" cy="102" r="5" fill="var(--acc)"/>
+      </svg>`;
+    }
   }
 };
 function initVisual(vis, hi) {
