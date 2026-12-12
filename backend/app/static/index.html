@@ -305,7 +305,7 @@ function render(d) {
   const lab = x => `<h3 class="s" data-i="${segs.push(x) - 1}" tabindex="0">${esc(x)}</h3>`;
   let h = `<div class="card"><h2 class="s" data-i="0" tabindex="0">${esc(d.topic)}</h2>
     <h3>${esc(T.expl)}</h3><p>${para(d.simple_explanation)}</p>`;
-  if (d.visual && d.visual.scene && SCENES[d.visual.scene]) h += '<div class="vis-player" id="vplayer"></div>';
+  if (d.visual && d.visual.scene && SCENES[d.visual.scene] || d.found) h += '<div class="vis-player" id="vplayer"></div>';
   if (d.visual && (d.visual.type === 'equation' || d.visual.latex)) h += '<div class="vis" id="eq"></div>';
   if (d.visual && d.visual.type === 'flow') h += '<ol class="flow" id="vflow">' + d.visual.steps.map((s, idx) => `<li data-step="${idx}">${esc(s)}</li>`).join('') + '</ol>';
   h += `${lab(T.ex)}<p>${para(d.real_world_analogy)}</p>
@@ -314,7 +314,7 @@ function render(d) {
   showOnly(h); answerSegs = segs;
   const eq = $('eq');
   if (eq) { if (window.katex) katex.render(d.visual.latex, eq, {throwOnError: false, displayMode: true}); else eq.textContent = d.visual.latex; }
-  initVisual(d.visual, hi);
+  initVisual(d, hi);
   $('player').hidden = false; $('quiz').hidden = false;
   $('qq').textContent = d.active_recall_question; $('qa').value = ''; $('fb').textContent = ''; $('next').textContent = t('skip');
 }
@@ -331,7 +331,7 @@ function markNow(i) {
 }
 
 /* ---------- step-by-step visual player (v15) ---------- */
-let visScene = null, visStep = 0, visHi = false;
+let visScene = null, visStep = 0, visHi = false, visData = null;
 const SCENES = {
   'a-plus-b-square': {
     steps: [
@@ -518,8 +518,49 @@ const SCENES = {
     }
   }
 };
-function initVisual(vis, hi) {
-  visScene = vis && vis.scene && SCENES[vis.scene] ? SCENES[vis.scene] : null;
+function autoScene(d) {
+  const vis = d.visual || {}, subj = (d.sources && d.sources[0] && d.sources[0].subject) || 'Science';
+  const short = (s, n = 44) => s && s.length > n ? s.slice(0, n - 1) + '…' : (s || '');
+  if (vis.type === 'flow' && Array.isArray(vis.steps) && vis.steps.length) {
+    return {
+      steps: vis.steps.map((st, idx) => ({seg: Math.min(idx + 1, 5), cap: [st, st]})),
+      svg(s) {
+        const items = vis.steps.slice(0, 4), w = 260 / items.length;
+        return `<svg class="vis-svg" viewBox="0 0 280 120" role="img" aria-label="${esc(d.topic)}">` +
+          items.map((st, i) => {
+            const x = 10 + i * w, on = i === s;
+            return `<rect x="${x}" y="30" width="${w - 10}" height="56" rx="10" fill="${on ? 'color-mix(in srgb,var(--acc) 35%,var(--card))' : 'var(--card)'}" stroke="${on ? 'var(--acc)' : 'var(--line)'}" stroke-width="${on ? 2.5 : 1.5}"/>` +
+              `<text x="${x + (w - 10) / 2}" y="62" text-anchor="middle" font-size="10.5" font-weight="${on ? 800 : 600}">${esc(short(st, 14))}</text>` +
+              (i < items.length - 1 ? `<text x="${x + w - 5}" y="62" text-anchor="middle" font-size="13" fill="var(--mute)">→</text>` : '');
+          }).join('') + `</svg>`;
+      }
+    };
+  }
+  return {
+    steps: [
+      {seg: 1, cap: [short(d.topic, 52), short(d.topic, 52)]},
+      {seg: 3, cap: [short(d.real_world_analogy, 58), short(d.real_world_analogy, 58)]},
+      {seg: 5, cap: [short(d.key_takeaway, 58), short(d.key_takeaway, 58)]}
+    ],
+    svg(s) {
+      const cols = [subj === 'Maths' ? 'var(--acc)' : 'var(--margin)', 'var(--ok)', 'var(--acc)'];
+      const labels = [visHi ? 'सिद्धांत' : 'Concept', visHi ? 'उदाहरण' : 'Example', visHi ? 'याद रखें' : 'Key Idea'];
+      const vals = [short(d.topic, 16), short(d.real_world_analogy, 16), short(d.key_takeaway, 16)];
+      return `<svg class="vis-svg" viewBox="0 0 280 128" role="img" aria-label="${esc(d.topic)}">` +
+        [0, 1, 2].map(i => {
+          const x = 12 + i * 88, on = s === i;
+          return `<rect x="${x}" y="22" width="80" height="82" rx="10" fill="${on ? 'color-mix(in srgb,' + cols[i] + ' 26%,var(--card))' : 'var(--card)'}" stroke="${on ? cols[i] : 'var(--line)'}" stroke-width="${on ? 2.5 : 1.5}"/>` +
+            `<text x="${x + 40}" y="46" text-anchor="middle" font-size="10" font-weight="700" fill="var(--mute)">${labels[i]}</text>` +
+            `<text x="${x + 40}" y="72" text-anchor="middle" font-size="11" font-weight="${on ? 800 : 600}">${esc(vals[i])}</text>` +
+            (i < 2 ? `<text x="${x + 84}" y="66" text-anchor="middle" font-size="13" fill="var(--mute)">→</text>` : '');
+        }).join('') + `</svg>`;
+    }
+  };
+}
+function initVisual(d, hi) {
+  visData = d;
+  const vis = d && d.visual;
+  visScene = (vis && vis.scene && SCENES[vis.scene]) ? SCENES[vis.scene] : (d && d.found ? autoScene(d) : null);
   visStep = 0; visHi = !!hi;
   if (visScene) drawVisual();
   const flow = $('vflow');
