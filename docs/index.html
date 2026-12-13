@@ -102,7 +102,8 @@ footer a{color:var(--acc);text-decoration:none}
     <form id="regForm" style="display:grid;gap:10px">
       <input id="regName" type="text" placeholder="Your name (optional)" style="width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit">
       <input id="regContact" type="text" required placeholder="Email or phone number *" style="width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit">
-      <button type="submit" style="padding:12px 18px;border-radius:10px;border:1px solid var(--mint);background:var(--bg2);color:var(--mint);font:inherit;font-weight:700;cursor:pointer">Register Interest →</button>
+      <button id="regBtn" type="submit" style="padding:12px 18px;border-radius:10px;border:1px solid var(--mint);background:var(--bg2);color:var(--mint);font:inherit;font-weight:700;cursor:pointer">Register Interest →</button>
+      <p id="regMsg" style="font-size:.88rem;color:var(--mint);display:none"></p>
     </form>
   </section>
 
@@ -114,13 +115,38 @@ footer a{color:var(--acc);text-decoration:none}
 </div>
 
 <script>
-document.getElementById('regForm').onsubmit = function (e) {
+document.getElementById('regForm').onsubmit = async function (e) {
   e.preventDefault();
   const name = (document.getElementById('regName').value || '').trim() || 'Interested visitor';
   const contact = (document.getElementById('regContact').value || '').trim();
   if (!contact) return;
+  const btn = document.getElementById('regBtn');
+  const msg = document.getElementById('regMsg');
+  btn.disabled = true; btn.textContent = 'Sending…';
+  msg.style.display = 'none';
+  try {
+    const r = await fetch('https://formsubmit.co/ajax/padhaiguru.demo@gmail.com', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+      body: JSON.stringify({
+        name,
+        contact,
+        _subject: 'PadhaiGuru Interest: ' + name,
+        _captcha: 'false',
+      }),
+    });
+    if (r.ok) {
+      msg.style.color = 'var(--mint)';
+      msg.textContent = "Thanks! We've received your details and will reach out soon.";
+      msg.style.display = 'block';
+      document.getElementById('regForm').reset();
+      btn.textContent = 'Sent ✓';
+      return;
+    }
+  } catch {}
+  btn.disabled = false; btn.textContent = 'Register Interest →';
   const sub = encodeURIComponent('PadhaiGuru Interest: ' + name);
-  const body = encodeURIComponent(`Hi PadhaiGuru team,\n\nI'd like to connect / learn more.\n\nName: ${name}\nEmail / Phone: ${contact}\n`);
+  const body = encodeURIComponent(`Hi PadhaiGuru team,\n\nName: ${name}\nEmail / Phone: ${contact}\n`);
   window.location.href = `mailto:padhaiguru.demo@gmail.com?subject=${sub}&body=${body}`;
 };
 (async function warmRender() {
