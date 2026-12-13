@@ -96,13 +96,33 @@ footer a{color:var(--acc);text-decoration:none}
     </div>
   </section>
 
+  <section class="try" style="margin-bottom:22px">
+    <h2>Partner, Pilot, or Get Updates</h2>
+    <p style="font-size:.9rem;color:var(--mute);margin-bottom:14px">Schools, teachers, mentors, or investors — leave your email or phone number, or write directly to <a href="mailto:padhaiguru.demo@gmail.com" style="color:var(--acc);font-weight:600;text-decoration:none">padhaiguru.demo@gmail.com</a>.</p>
+    <form id="regForm" style="display:grid;gap:10px">
+      <input id="regName" type="text" placeholder="Your name (optional)" style="width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit">
+      <input id="regContact" type="text" required placeholder="Email or phone number *" style="width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit">
+      <button type="submit" style="padding:12px 18px;border-radius:10px;border:1px solid var(--mint);background:var(--bg2);color:var(--mint);font:inherit;font-weight:700;cursor:pointer">Register Interest →</button>
+    </form>
+  </section>
+
   <footer>
+    <a href="mailto:padhaiguru.demo@gmail.com">padhaiguru.demo@gmail.com</a> ·
     <a href="https://github.com/rizrai-ui/padhaiguru" target="_blank" rel="noopener">GitHub Repository</a> ·
     <a href="https://padhaiguru.onrender.com" target="_blank" rel="noopener">Live App</a>
   </footer>
 </div>
 
 <script>
+document.getElementById('regForm').onsubmit = function (e) {
+  e.preventDefault();
+  const name = (document.getElementById('regName').value || '').trim() || 'Interested visitor';
+  const contact = (document.getElementById('regContact').value || '').trim();
+  if (!contact) return;
+  const sub = encodeURIComponent('PadhaiGuru Interest: ' + name);
+  const body = encodeURIComponent(`Hi PadhaiGuru team,\n\nI'd like to connect / learn more.\n\nName: ${name}\nEmail / Phone: ${contact}\n`);
+  window.location.href = `mailto:padhaiguru.demo@gmail.com?subject=${sub}&body=${body}`;
+};
 (async function warmRender() {
   const dot = document.getElementById('srvDot');
   const txt = document.getElementById('srvTxt');
