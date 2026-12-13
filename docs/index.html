@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1d22">
+<link rel="icon" href="./logo.png">
+<title>PadhaiGuru — Voice-First NCERT Tutor for Bharat</title>
+<style>
+:root{--bg:#0d1d22;--bg2:#091418;--ink:#e6f1ee;--mute:#9ab3b7;--card:#142a31;--line:#24424b;--acc:#f4c47a;--onacc:#3a2606;--mint:#6fd0a2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at 80% 10%,rgba(244,196,122,.12),transparent 45%),linear-gradient(165deg,var(--bg),var(--bg2));color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif;min-height:100vh}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 56px}
+.brand{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:12px 0 22px}
+.brand img{width:68px;height:68px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.brand h1{font-size:2.2rem;font-weight:800;letter-spacing:-.02em}
+.brand h1 b{color:var(--acc)}
+.tag{font-size:1.08rem;color:var(--mute);max-width:560px}
+.cta-box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;text-align:center;margin-bottom:22px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:340px;padding:15px 24px;border-radius:14px;background:var(--acc);color:var(--onacc);font-size:1.08rem;font-weight:800;text-decoration:none;box-shadow:0 8px 24px rgba(244,196,122,.28)}
+.cta:active{transform:scale(.98)}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:6px 14px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);font-size:.82rem;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--acc);animation:pulse 1.2s infinite}
+.dot.ready{background:var(--mint);animation:none}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px 0 24px}
+.pill{padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:.82rem;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:22px}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--mint);border-radius:16px;padding:16px}
+.card.acc{border-left-color:var(--acc)}
+.card h2{font-size:1.02rem;margin-bottom:6px;color:var(--ink)}
+.card p{font-size:.9rem;color:var(--mute)}
+.try{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.try h2{font-size:1rem;color:var(--acc);margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em}
+.try ul{list-style:none;display:grid;gap:8px}
+.try li{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.92rem}
+.try li b{color:var(--mint)}
+footer{text-align:center;margin-top:26px;font-size:.82rem;color:var(--mute)}
+footer a{color:var(--acc);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="brand">
+    <img src="./logo.png" alt="PadhaiGuru logo">
+    <h1>Padhai<b>Guru</b></h1>
+    <p class="tag">India's voice-first, visual NCERT tutor for Class 6–10 students — built for budget Android phones and regional languages.</p>
+  </header>
+
+  <section class="cta-box">
+    <a class="cta" href="https://padhaiguru.onrender.com" target="_blank" rel="noopener">Open Live App →</a>
+    <div>
+      <span class="status" id="srvStatus"><span class="dot" id="srvDot"></span><span id="srvTxt">Waking live demo server…</span></span>
+    </div>
+    <div class="pills">
+      <span class="pill">200 NCERT Lessons</span>
+      <span class="pill">English · हिन्दी · मराठी · ಕನ್ನಡ</span>
+      <span class="pill">Interactive SVG Visuals</span>
+      <span class="pill">Zero Login Required</span>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card acc">
+      <h2>Voice-First + Visual</h2>
+      <p>Students tap the mic and ask doubts naturally instead of typing formulas like <b>(a + b)²</b> or <b>CO₂</b>. Answers pair spoken audio with step-synced SVG diagrams and KaTeX math.</p>
+    </div>
+    <div class="card">
+      <h2>Math &amp; Science Speech</h2>
+      <p>Built-in pronunciation normalizes <b>²</b>, <b>×</b>, <b>÷</b>, <b>CO₂</b>, <b>°C</b>, and <b>e.g. → for example</b>, with <b>Normal</b> and <b>Relaxed</b> spaced pacing for note-taking.</p>
+    </div>
+    <div class="card acc">
+      <h2>Grounded &amp; Honest</h2>
+      <p>Powered by SQLite FTS5 across 200 Class 6–10 lessons in 4 languages. Off-syllabus questions refuse honestly instead of hallucinating.</p>
+    </div>
+  </section>
+
+  <section class="try">
+    <h2>Try asking in the live app</h2>
+    <ul>
+      <li><b>Flagship Math + SVG:</b> "(a + b)²" or "Pythagoras theorem"</li>
+      <li><b>Regional Language:</b> Switch to हिन्दी, मराठी, or ಕನ್ನಡ and tap any suggestion chip</li>
+      <li><b>Note-Taking Pace:</b> Tap <b>Relaxed</b> on the audio bar for natural pauses between points</li>
+      <li><b>Off-Script Safety:</b> Ask "Who won yesterday's IPL match?" to test honest refusal</li>
+    </ul>
+  </section>
+
+  <footer>
+    <a href="https://github.com/rizrai-ui/padhaiguru" target="_blank" rel="noopener">GitHub Repository</a> ·
+    <a href="https://padhaiguru.onrender.com" target="_blank" rel="noopener">Live App</a>
+  </footer>
+</div>
+
+<script>
+(async function warmRender() {
+  const dot = document.getElementById('srvDot');
+  const txt = document.getElementById('srvTxt');
+  try {
+    const res = await fetch('https://padhaiguru.onrender.com/api/health', {cache: 'no-store'});
+    if (res.ok) {
+      dot.classList.add('ready');
+      txt.textContent = 'Live demo server is awake and ready ✓';
+      return;
+    }
+  } catch {}
+  txt.textContent = 'Tap "Open Live App →" above (free server may take ~30s on first wake)';
+})();
+</script>
+</body>
+</html>
