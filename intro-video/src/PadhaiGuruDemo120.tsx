@@ -565,29 +565,55 @@ const Scene6Outro: React.FC = () => {
         color: INK,
       }}
     >
-      <div style={{transform: `scale(${0.92 + s * 0.08})`}}>
-        <Img
-          src={staticFile('logo.png')}
-          style={{width: 124, height: 124, borderRadius: 28, margin: '0 auto 24px', boxShadow: '0 14px 36px rgba(0,0,0,0.45)'}}
-        />
-        <h1 style={{fontSize: 78, fontWeight: 800, margin: '0 0 16px'}}>
-          Padhai<span style={{color: ACC}}>Guru</span>
-        </h1>
-        <p style={{fontSize: 34, color: MUTE, marginBottom: 36}}>
-          Grounded · Visual · Voice-First · Built for Bharat
-        </p>
+      <div
+        style={{
+          transform: `scale(${0.92 + s * 0.08})`,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 80,
+          maxWidth: 1440,
+          width: '100%',
+          textAlign: 'left',
+        }}
+      >
+        <div style={{flex: 1}}>
+          <Img
+            src={staticFile('logo.png')}
+            style={{width: 112, height: 112, borderRadius: 26, marginBottom: 22, boxShadow: '0 14px 36px rgba(0,0,0,0.45)'}}
+          />
+          <h1 style={{fontSize: 78, fontWeight: 800, margin: '0 0 16px'}}>
+            Padhai<span style={{color: ACC}}>Guru</span>
+          </h1>
+          <p style={{fontSize: 32, color: MUTE, marginBottom: 32}}>
+            Grounded · Visual · Voice-First · Built for Bharat
+          </p>
+          <div
+            style={{
+              display: 'inline-block',
+              padding: '16px 34px',
+              borderRadius: 999,
+              background: ACC,
+              color: ONACC,
+              fontSize: 28,
+              fontWeight: 800,
+            }}
+          >
+            https://rizrai-ui.github.io/padhaiguru/
+          </div>
+        </div>
         <div
           style={{
-            display: 'inline-block',
-            padding: '18px 40px',
-            borderRadius: 999,
-            background: ACC,
-            color: ONACC,
-            fontSize: 32,
-            fontWeight: 800,
+            background: '#ffffff',
+            padding: 28,
+            borderRadius: 32,
+            border: `8px solid ${ACC}`,
+            textAlign: 'center',
+            boxShadow: '0 24px 60px rgba(0,0,0,0.5)',
           }}
         >
-          https://padhaiguru.onrender.com
+          <Img src={staticFile('qr.png')} style={{width: 340, height: 340, display: 'block'}} />
+          <div style={{color: BG, fontSize: 24, fontWeight: 800, marginTop: 14}}>Scan to Try Live Demo</div>
         </div>
       </div>
     </AbsoluteFill>
