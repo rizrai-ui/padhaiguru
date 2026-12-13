@@ -119,6 +119,7 @@ tr:last-child td{border-bottom:0}
         </ul>
       </div>
     </div>
+    <div class="banner"><b>Real-world evidence:</b> Users treat YouTube as entertainment (Shorts); students fear asking "basic" doubts when school logins track them; teachers are stretched thin with non-teaching duties.</div>
   </section>
 
   <!-- Slide 4 -->
@@ -170,17 +171,18 @@ tr:last-child td{border-bottom:0}
 
   <!-- Slide 6 -->
   <section class="slide">
-    <div class="kicker">Architecture &amp; Fallbacks</div>
-    <h2>What it depends on, and what if it fails</h2>
+    <div class="kicker">Risks, Challenges &amp; Unknowns</div>
+    <h2>Key risks, fallbacks &amp; what we don't know yet</h2>
     <table>
-      <thead><tr><th>Layer</th><th>What We Use</th><th>If It Fails or Gets Costly (Live Fallback)</th></tr></thead>
+      <thead><tr><th>Risk Area</th><th>What We Use</th><th>Fallback &amp; Mitigation</th></tr></thead>
       <tbody>
-        <tr><td><b>Speech</b></td><td>Browser Google voices + optional Sarvam / Piper adapter</td><td>Works natively with zero paid API keys or lag; typing box always available.</td></tr>
-        <tr><td><b>Explanations</b></td><td>Grounded SQLite FTS5 + swappable LLM adapter</td><td><b>Demo mode</b> answers straight from built-in NCERT notes with zero keys.</td></tr>
-        <tr><td><b>Visuals</b></td><td>9 flagship SVGs + universal 3-step SVG player</td><td>Lightweight <code>~50 KB</code> frontend; production scales via lazy-loaded templates.</td></tr>
-        <tr><td><b>Verification</b></td><td>25 automated <code>pytest</code> API &amp; refusal tests</td><td>Zero console or mobile overflow errors verified at <code>390px</code> viewport.</td></tr>
+        <tr><td><b>API Cost &amp; Lag</b></td><td>Browser Google voices + optional Sarvam / Piper</td><td>Zero-key Demo mode &amp; native browser voices; typing box always available.</td></tr>
+        <tr><td><b>Accuracy</b></td><td>Grounded SQLite FTS5 + curated NCERT DB</td><td>Honest out-of-scope refusal; unverified languages gated as <i>Coming soon</i>.</td></tr>
+        <tr><td><b>Consent &amp; Privacy</b></td><td>Zero-login, zero-PII MVP (on-device history)</td><td>Opt-in anonymous quiz stats; school-hosted DB only if an NGO/school requests it.</td></tr>
+        <tr><td><b>Low-End Devices</b></td><td>~50 KB frontend + 9 flagship &amp; universal SVGs</td><td>Relaxed spaced pacing for note-taking; lazy-loaded templates at scale.</td></tr>
       </tbody>
     </table>
+    <div class="banner"><b>What we don't know yet:</b> (1) Mic accuracy in noisy homes on ₹6,000 Android phones, (2) 30-day organic retention without login nudges, (3) volunteer review speed for new state boards.</div>
   </section>
 
   <!-- Slide 7 -->
@@ -234,6 +236,7 @@ tr:last-child td{border-bottom:0}
         <tr><td>Device &amp; Cost Fit</td><td>Heavy apps, paid API dependency</td><td><b>Lightweight web app</b>, zero-cost Demo mode</td></tr>
       </tbody>
     </table>
+    <div class="banner"><b>Hard-to-Copy Moat:</b> <b>Trust</b> (zero-login removes student ego/fear + zero hallucination) · <b>Data</b> (curated regional NCERT + Hinglish) · <b>Distribution</b> (Tier 2/3 teachers &amp; NGOs).</div>
   </section>
 
   <!-- Slide 10 -->
