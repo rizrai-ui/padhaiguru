@@ -892,8 +892,7 @@ $('qa').addEventListener('focus', () => setTimeout(revealQuiz, 300));
 /* ---------- start-up ---------- */
 const READY_LANGS = ['hi', 'en'];
 async function init() {
-  try { health = await (await fetch('/api/health')).json(); } catch { status(t('offline')); }
-  if (!READY_LANGS.includes(lang)) lang = 'en';
+  if (!READY_LANGS.includes(lang)) lang = 'hi';
   $('lang').innerHTML = READY_LANGS.map(c => `<option value="${c}">${NATIVE[c] || c}</option>`).join('');
   $('cls').innerHTML = [6, 7, 8, 9, 10].map(n => `<option value="${n}">Class ${n}</option>`).join('');
   $('lang').value = lang; $('cls').value = cls;
@@ -902,8 +901,8 @@ async function init() {
     lang = e.target.value; store.set('lang', lang); applyLabels(); buildChips(); setPill(); toast(savedMsg());
   };
   $('cls').onchange = e => { cls = +e.target.value; store.set('cls', cls); buildChips(); toast(savedMsg()); };
-  setPill();
   applyLabels(); buildChips();
+  try { health = await (await fetch('/api/health')).json(); setPill(); } catch { status(t('offline')); }
 }
 init();
 </script>
