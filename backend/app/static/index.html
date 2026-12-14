@@ -3,14 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1D3B3F">
+<meta name="theme-color" content="#f5f7f6">
 <link rel="icon" href="/logo.png">
 <title>PadhaiGuru</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
 <style>
-:root{--bg:#eef3f1;--bg2:#e3ece9;--ink:#1d3b3f;--mute:#4f666a;--card:#fafcfb;--line:#d2e1dc;--acc:#f1b863;--onacc:#3a2606;--margin:#7fb5a5;--ok:#2f7a57;--bad:#b4513f}
-@media(prefers-color-scheme:dark){:root{--bg:#0d1d22;--bg2:#091418;--ink:#e6f1ee;--mute:#8fa9ad;--card:#142a31;--line:#24424b;--acc:#f4c47a;--margin:#4f8f80;--ok:#6fd0a2;--bad:#f09a86}}
+:root{--bg:#f5f7f6;--bg2:#eaf0ee;--ink:#1d3b3f;--mute:#556b6e;--card:#ffffff;--line:#d5e2de;--acc:#f1b863;--onacc:#3a2606;--margin:#7fb5a5;--ok:#2f7a57;--bad:#b4513f}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 "Noto Sans Devanagari","Segoe UI",system-ui,sans-serif}
 main{max-width:640px;margin:0 auto;padding:16px 16px 48px}
@@ -110,7 +109,7 @@ h1{font-size:2.1rem;font-weight:800;letter-spacing:-.5px;line-height:1.1;margin:
 body.answered #brand{flex-direction:row;justify-content:center;gap:10px;height:52px;padding:0}
 body.answered #brand img{height:34px;border-radius:9px}body.answered #brand h1{font-size:1.35rem}
 body.answered .bar{top:52px}
-#brand{gap:12px}#brand img{box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 16%,transparent),0 6px 18px rgba(0,0,0,.28)}
+#brand{gap:12px}#brand img{box-shadow:0 4px 12px rgba(29,59,63,.14)}
 body.answered #brand{gap:14px}h1{letter-spacing:-.2px}
 .pill{display:inline-flex;align-items:center;gap:8px;margin:14px auto 0;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);color:var(--mute);font-size:.82rem;cursor:pointer}
 .ico{width:18px;height:18px;border-radius:50%;border:1px solid currentColor;display:inline-grid;place-items:center;font-size:.7rem;font-weight:700}
@@ -877,20 +876,11 @@ $('qa').addEventListener('focus', () => setTimeout(revealQuiz, 300));
 });
 
 /* ---------- start-up ---------- */
-const READY_LANGS = ['en', 'hi', 'kn', 'mr'];
+const READY_LANGS = ['hi', 'en'];
 async function init() {
   try { health = await (await fetch('/api/health')).json(); } catch { status(t('offline')); }
-  let codes = health ? Object.keys(health.languages) : [...READY_LANGS];
-  codes.sort((x, y) => {
-    if (x === 'en') return -1; if (y === 'en') return 1;
-    const rx = READY_LANGS.includes(x), ry = READY_LANGS.includes(y);
-    return (ry - rx);
-  });
   if (!READY_LANGS.includes(lang)) lang = 'en';
-  $('lang').innerHTML = codes.map(c => {
-    const ok = READY_LANGS.includes(c);
-    return `<option value="${c}"${ok ? '' : ' disabled'}>${NATIVE[c] || c}${ok ? '' : ' (Coming soon)'}</option>`;
-  }).join('');
+  $('lang').innerHTML = READY_LANGS.map(c => `<option value="${c}">${NATIVE[c] || c}</option>`).join('');
   $('cls').innerHTML = [6, 7, 8, 9, 10].map(n => `<option value="${n}">Class ${n}</option>`).join('');
   $('lang').value = lang; $('cls').value = cls;
   $('lang').onchange = e => {
