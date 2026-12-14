@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f5f7f6">
-<link rel="icon" href="/logo.png">
+<meta name="theme-color" content="#fff8ec">
+<link rel="icon" href="/logo-light.png">
 <title>PadhaiGuru</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
@@ -130,11 +130,25 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
 #quiz{scroll-margin-bottom:150px}body.typing #dock{display:none}
 body.answered header{display:none}  /* language and class are changed from the ask screen */
 [hidden]{display:none!important}
+/* PadhaiGuru: warm light theme for first-time learners */
+:root{--bg:#fff8ec;--bg2:#fdefd6;--ink:#1f3d3a;--mute:#6b6458;--card:#ffffff;--line:#eadfcb;
+  --acc:#f5a623;--onacc:#3a2300;--margin:#5fb49c;--ok:#2e7d32;--bad:#c0392b;color-scheme:light}
+body{font-size:19px}
+h1 b{color:#c77700}
+.card,.hero,#qbar,.chips button,select,input,textarea{box-shadow:0 1px 3px rgba(60,40,10,.10)}
+.hero{border-color:var(--line)}
+#brand img{box-shadow:0 2px 8px rgba(60,40,10,.18)}
+#mic{box-shadow:0 8px 24px rgba(245,166,35,.45)}
+#dock button{box-shadow:0 2px 8px rgba(60,40,10,.16)}
+.s.now{background:#ffe7b0}
+.s:hover{background:#fff0cf}
+.chips button,.btn,select,.speeds button{min-height:48px}
+#notice{display:none}
 </style>
 </head>
 <body>
 <main>
-<div id="brand"><img src="/logo.png" alt="" width="82" height="64"><h1><span>Padhai</span><b>Guru</b></h1></div>
+<div id="brand"><img src="/logo-light.png" alt="" width="82" height="64"><h1><span>Padhai</span><b>Guru</b></h1></div>
 <header>
   <div class="set">
     <select id="lang" aria-label="Language"></select>
@@ -208,7 +222,7 @@ const TXT = {
       nosr:'या ब्राउझरमध्ये आवाज ओळखला जात नाही. Chrome वापरा किंवा टाइप करा.',offline:'सर्व्हरशी संपर्क होऊ शकला नाही.',switching:'ब्राउझर माइकवर स्विच करत आहे.'}
 };
 const store = {get:k=>{try{return localStorage.getItem(k)}catch{return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
-let health = null, lang = store.get('lang') || 'en', cls = +(store.get('cls') || 8);
+let health = null, lang = store.get('lang') || 'hi', cls = +(store.get('cls') || 8);
 let answer = null, audio = null, mode = null, rate = 1, pace = 'normal', ttsTimer = null, lastSegs = [], lastLang = 'en', curSegs = [], curLang = 'en', curIdx = 0, resumeAt = null, answerSegs = [], cache = {}, speakId = 0, stopFn = null, listening = false;
 const t = k => (TXT[lang] || TXT.en)[k] || TXT.en[k];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
