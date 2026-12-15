@@ -594,7 +594,7 @@
     ],
     "en": {
       "topic": "States of matter",
-      "simple_explanation": "According to NCERT Class 6 Science, all matter exists in three main states: solid, liquid, and gas. In a solid, particles are packed tightly together with strong attraction, so solids keep a fixed shape and fixed volume. In a liquid, particles are slightly looser and can slide past each other, giving liquids a fixed volume but no fixed shape — they flow and take the shape of their container. In a gas, particles are very far apart and move freely in all directions, so gases have neither a fixed shape nor a fixed volume and fill the entire space available.",
+      "simple_explanation": "All matter exists in three main states: solid, liquid, and gas. In a solid, particles are packed tightly together with strong attraction, so solids keep a fixed shape and fixed volume. In a liquid, particles are slightly looser and can slide past each other, giving liquids a fixed volume but no fixed shape — they flow and take the shape of their container. In a gas, particles are very far apart and move freely in all directions, so gases have neither a fixed shape nor a fixed volume and fill the entire space available.",
       "real_world_analogy": "Take an ice cube (solid): it keeps its cube shape on a plate. When heated, it melts into water (liquid) which takes the shape of a glass. When boiled further, it turns into steam (gas) that spreads throughout the kitchen.",
       "key_takeaway": "Solids keep shape, liquids flow, and gases fill the whole space.",
       "quiz": {
@@ -620,7 +620,7 @@
     },
     "hi": {
       "topic": "पदार्थ की अवस्थाएँ (States of matter)",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार पदार्थ मुख्य रूप से तीन अवस्थाओं में पाया जाता है: ठोस, द्रव और गैस। ठोस में कण बहुत पास-पास और मज़बूती से बंधे होते हैं, इसलिए ठोस का आकार और आयतन दोनों निश्चित होते हैं। द्रव में कण थोड़े ढीले होते हैं और एक-दूसरे पर फिसल सकते हैं, इसलिए द्रव का आयतन तो निश्चित होता है लेकिन आकार बर्तन के अनुसार बदल जाता है। गैस में कण बहुत दूर-दूर होते हैं और हर दिशा में तेज़ी से घूमते हैं, इसलिए गैस का न तो आकार निश्चित होता है और न ही आयतन — वह पूरी खाली जगह में फैल जाती है।",
+      "simple_explanation": "पदार्थ मुख्य रूप से तीन अवस्थाओं में पाया जाता है: ठोस, द्रव और गैस। ठोस में कण बहुत पास-पास और मज़बूती से बंधे होते हैं, इसलिए ठोस का आकार और आयतन दोनों निश्चित होते हैं। द्रव में कण थोड़े ढीले होते हैं और एक-दूसरे पर फिसल सकते हैं, इसलिए द्रव का आयतन तो निश्चित होता है लेकिन आकार बर्तन के अनुसार बदल जाता है। गैस में कण बहुत दूर-दूर होते हैं और हर दिशा में तेज़ी से घूमते हैं, इसलिए गैस का न तो आकार निश्चित होता है और न ही आयतन — वह पूरी खाली जगह में फैल जाती है।",
       "real_world_analogy": "बर्फ का टुकड़ा ठोस है क्योंकि प्लेट में रखने पर उसका आकार नहीं बदलता। पिघलने पर वह पानी (द्रव) बनता है और गिलास या कटोरी का आकार ले लेता है। उबालने पर भाप (गैस) बनकर पूरे कमरे में फैल जाता है।",
       "key_takeaway": "ठोस का आकार निश्चित, द्रव बहता है और गैस पूरी जगह घेरती है।",
       "quiz": {
@@ -1645,7 +1645,7 @@
     ],
     "en": {
       "topic": "Fractions and decimals",
-      "simple_explanation": "In NCERT Class 6 Maths, a fraction represents equal parts of a whole or a collection. It is written as numerator over denominator: the bottom number (denominator) tells how many equal parts the whole is divided into, and the top number (numerator) tells how many of those parts we are taking. Fractions with denominators like 10, 100, or 1000 can also be written as decimals using a decimal point. Understanding both helps us measure lengths, weights, and money accurately.",
+      "simple_explanation": "A fraction represents equal parts of a whole or a collection. It is written as numerator over denominator: the bottom number (denominator) tells how many equal parts the whole is divided into, and the top number (numerator) tells how many of those parts we are taking. Fractions with denominators like 10, 100, or 1000 can also be written as decimals using a decimal point. Understanding both helps us measure lengths, weights, and money accurately.",
       "real_world_analogy": "If you cut 1 roti into 4 equal pieces and eat 1 piece, you ate 1/4 of the roti. Dividing 1 by 4 gives 0.25 in decimal form. Similarly, 3/4 is 0.75, and 1/2 is 0.50.",
       "key_takeaway": "Fractions and decimals both represent parts of a whole.",
       "quiz": {
@@ -1673,7 +1673,7 @@
     },
     "hi": {
       "topic": "भिन्न और दशमलव (Fractions and decimals)",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार भिन्न (Fraction) किसी पूरी वस्तु या समूह के बराबर हिस्सों को दर्शाती है। इसे अंश बटा हर (numerator/denominator) के रूप में लिखा जाता है: नीचे की संख्या (हर) बताती है कि पूरी चीज़ को कितने बराबर भागों में बाँटा गया है, और ऊपर की संख्या (अंश) बताती है कि उनमें से कितने भाग लिए गए हैं। जिन भिन्नों के हर में 10, 100 या 1000 होता है, उन्हें दशमलव बिंदु लगाकर आसानी से लिखा जा सकता है।",
+      "simple_explanation": "भिन्न (Fraction) किसी पूरी वस्तु या समूह के बराबर हिस्सों को दर्शाती है। इसे अंश बटा हर (numerator/denominator) के रूप में लिखा जाता है: नीचे की संख्या (हर) बताती है कि पूरी चीज़ को कितने बराबर भागों में बाँटा गया है, और ऊपर की संख्या (अंश) बताती है कि उनमें से कितने भाग लिए गए हैं। जिन भिन्नों के हर में 10, 100 या 1000 होता है, उन्हें दशमलव बिंदु लगाकर आसानी से लिखा जा सकता है।",
       "real_world_analogy": "यदि 1 रोटी के 4 बराबर टुकड़े किए जाएँ और आप 1 टुकड़ा लें, तो वह 1/4 भिन्न कहलाएगी। दशमलव में 1/4 का मान 0.25 और आधा (1/2) का मान 0.50 होता है।",
       "key_takeaway": "भिन्न और दशमलव दोनों किसी पूरे भाग के हिस्से दिखाते हैं।",
       "quiz": {
@@ -1769,7 +1769,7 @@
     ],
     "en": {
       "topic": "Ratios and proportions",
-      "simple_explanation": "In NCERT Class 6 Maths, a ratio compares two quantities of the same kind and same unit by division, written as a : b (read as 'a is to b'). To simplify a ratio, divide both numbers by their HCF. When two ratios are equal, the four quantities are said to be in proportion, written as a : b :: c : d. Remember that quantities must be in the same unit before finding a ratio — for example, convert rupees to paise or metres to centimetres first.",
+      "simple_explanation": "A ratio compares two quantities of the same kind and same unit by division, written as a : b (read as 'a is to b'). To simplify a ratio, divide both numbers by their HCF. When two ratios are equal, the four quantities are said to be in proportion, written as a : b :: c : d. Remember that quantities must be in the same unit before finding a ratio — for example, convert rupees to paise or metres to centimetres first.",
       "real_world_analogy": "If a classroom has 20 boys and 30 girls, the ratio of boys to girls is 20 : 30, which simplifies to 2 : 3. If another class has 4 boys and 6 girls (4 : 6 = 2 : 3), both classes are in proportion.",
       "key_takeaway": "A ratio compares quantities; equal ratios form a proportion.",
       "quiz": {
@@ -1797,7 +1797,7 @@
     },
     "hi": {
       "topic": "अनुपात और समानुपात (Ratio and proportion)",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार अनुपात (Ratio) एक ही प्रकार और एक ही इकाई की दो मात्राओं की भाग द्वारा तुलना है, जिसे a : b लिखा जाता है। अनुपात को सरल करने के लिए दोनों संख्याओं को उनके म.स. (HCF) से भाग दिया जाता है। जब दो अनुपात बराबर होते हैं, तो चारों राशियाँ समानुपात (Proportion) में कहलाती हैं। ध्यान रखें कि अनुपात निकालने से पहले दोनों राशियों की इकाई एक समान होनी चाहिए (जैसे दोनों को सेमी या पैसे में बदलना)।",
+      "simple_explanation": "अनुपात (Ratio) एक ही प्रकार और एक ही इकाई की दो मात्राओं की भाग द्वारा तुलना है, जिसे a : b लिखा जाता है। अनुपात को सरल करने के लिए दोनों संख्याओं को उनके म.स. (HCF) से भाग दिया जाता है। जब दो अनुपात बराबर होते हैं, तो चारों राशियाँ समानुपात (Proportion) में कहलाती हैं। ध्यान रखें कि अनुपात निकालने से पहले दोनों राशियों की इकाई एक समान होनी चाहिए (जैसे दोनों को सेमी या पैसे में बदलना)।",
       "real_world_analogy": "यदि कक्षा में 20 लड़के और 30 लड़कियाँ हैं, तो अनुपात 20 : 30 होगा, जिसे 10 से भाग देने पर सरल अनुपात 2 : 3 मिलता है। इसी तरह 4 : 6 भी 2 : 3 के बराबर है, इसलिए ये समानुपात में हैं।",
       "key_takeaway": "अनुपात तुलना करता है; बराबर अनुपात समानुपात बनाते हैं।",
       "quiz": {
@@ -2071,7 +2071,7 @@
     ],
     "en": {
       "topic": "Area and perimeter",
-      "simple_explanation": "In NCERT Class 6 Mensuration, perimeter is the total distance covered along the outer boundary of a closed figure, measured in units like cm or m. For a rectangle, Perimeter = 2 × (length + breadth), and for a square, Perimeter = 4 × side. Area is the amount of flat surface enclosed inside a closed figure, measured in square units like cm² or m². For a rectangle, Area = length × breadth, and for a square, Area = side × side.",
+      "simple_explanation": "Perimeter is the total distance covered along the outer boundary of a closed figure, measured in units like cm or m. For a rectangle, Perimeter = 2 × (length + breadth), and for a square, Perimeter = 4 × side. Area is the amount of flat surface enclosed inside a closed figure, measured in square units like cm² or m². For a rectangle, Area = length × breadth, and for a square, Area = side × side.",
       "real_world_analogy": "To put a fence around a 10 m by 5 m garden, you measure its boundary (Perimeter = 2 × (10 + 5) = 30 m). To lay grass tiles inside that same garden, you measure its surface (Area = 10 × 5 = 50 m²).",
       "key_takeaway": "Perimeter is the boundary length; area is the space inside.",
       "quiz": {
@@ -2092,7 +2092,7 @@
     },
     "hi": {
       "topic": "क्षेत्रफल और परिमाप (Area and perimeter)",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 क्षेत्रमिति के अनुसार किसी बंद आकृति की बाहरी सीमा की कुल लंबाई को परिमाप (Perimeter) कहते हैं, जिसे सेमी या मीटर में मापा जाता है। आयत का परिमाप = 2 × (लंबाई + चौड़ाई) और वर्ग का परिमाप = 4 × भुजा होता है। किसी आकृति के अंदर घिरी हुई कुल सतह को क्षेत्रफल (Area) कहते हैं, जिसे वर्ग सेमी या वर्ग मीटर में मापा जाता है। आयत का क्षेत्रफल = लंबाई × चौड़ाई और वर्ग का क्षेत्रफल = भुजा × भुजा होता है।",
+      "simple_explanation": "किसी बंद आकृति की बाहरी सीमा की कुल लंबाई को परिमाप (Perimeter) कहते हैं, जिसे सेमी या मीटर में मापा जाता है। आयत का परिमाप = 2 × (लंबाई + चौड़ाई) और वर्ग का परिमाप = 4 × भुजा होता है। किसी आकृति के अंदर घिरी हुई कुल सतह को क्षेत्रफल (Area) कहते हैं, जिसे वर्ग सेमी या वर्ग मीटर में मापा जाता है। आयत का क्षेत्रफल = लंबाई × चौड़ाई और वर्ग का क्षेत्रफल = भुजा × भुजा होता है।",
       "real_world_analogy": "10 मीटर लंबे और 5 मीटर चौड़े बगीचे के चारों ओर तार लगाने के लिए परिमाप = 2 × (10 + 5) = 30 मीटर चाहिए। उसी बगीचे में घास बिछाने के लिए क्षेत्रफल = 10 × 5 = 50 वर्ग मीटर होगा।",
       "key_takeaway": "परिमाप बाहरी घेरा है; क्षेत्रफल अंदर की जगह है।",
       "quiz": {
@@ -4768,7 +4768,7 @@
     ],
     "en": {
       "topic": "Separation of mixtures",
-      "simple_explanation": "NCERT Class 6 Science explains how we separate useful substances from mixtures using simple physical methods. Handpicking removes large impurities like stones from rice. Threshing separates grain from stalks, while winnowing uses wind to separate lighter husk from heavier grain. Sieving separates different-sized particles like bran from flour. For mixtures in water, heavy insoluble particles settle down (sedimentation), clear water is poured off (decantation), fine particles are trapped by filter paper (filtration), and dissolved salt is recovered by evaporation.",
+      "simple_explanation": "Useful substances are separated from mixtures using simple physical methods. Handpicking removes large impurities like stones from rice. Threshing separates grain from stalks, while winnowing uses wind to separate lighter husk from heavier grain. Sieving separates different-sized particles like bran from flour. For mixtures in water, heavy insoluble particles settle down (sedimentation), clear water is poured off (decantation), fine particles are trapped by filter paper (filtration), and dissolved salt is recovered by evaporation.",
       "real_world_analogy": "At home, we use a strainer (filtration) to separate tea leaves from tea, a sieve to remove bran from wheat flour, and winnowing (soop) in villages to clean wheat grains from chaff.",
       "key_takeaway": "Match the method to particle size or boiling point.",
       "quiz": {
@@ -4795,7 +4795,7 @@
     },
     "hi": {
       "topic": "मिश्रणों का पृथक्करण",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान में मिश्रण से उपयोगी पदार्थों को अलग करने की कई विधियाँ बताई गई हैं। हस्तचयन (हाथ से चुनना) से चावल या दाल से कंकड़ निकाले जाते हैं। थ्रेशिंग से डंडियों से अनाज अलग होता है, और निष्पावन (फटकना) में हवा की मदद से हल्का भूसा भारी अनाज से अलग होता है। चालन (छानना) से आटे से चोकर अलग करते हैं। पानी में घुले या मिले पदार्थों के लिए अवसादन (नीचे बैठना), निस्तारण (ऊपर का साफ पानी निकालना), निस्यंदन (फ़िल्टर से छानना) और वाष्पन (भाप बनाकर नमक पाना) विधियाँ उपयोग होती हैं।",
+      "simple_explanation": "मिश्रण से उपयोगी पदार्थों को अलग करने की कई सरल विधियाँ हैं। हस्तचयन (हाथ से चुनना) से चावल या दाल से कंकड़ निकाले जाते हैं। थ्रेशिंग से डंडियों से अनाज अलग होता है, और निष्पावन (फटकना) में हवा की मदद से हल्का भूसा भारी अनाज से अलग होता है। चालन (छानना) से आटे से चोकर अलग करते हैं। पानी में घुले या मिले पदार्थों के लिए अवसादन (नीचे बैठना), निस्तारण (ऊपर का साफ पानी निकालना), निस्यंदन (फ़िल्टर से छानना) और वाष्पन (भाप बनाकर नमक पाना) विधियाँ उपयोग होती हैं।",
       "real_world_analogy": "घर में चाय की पत्ती को छलनी से छानना निस्यंदन है, आटा छानना चालन है, और समुद्र के पानी को सुखाकर नमक प्राप्त करना वाष्पन विधि का उदाहरण है।",
       "key_takeaway": "निस्पंदन, वाष्पन और आसवन मिश्रण अलग करने के तरीके हैं।",
       "quiz": {
@@ -7635,7 +7635,7 @@
     ],
     "en": {
       "topic": "Magnets and their poles",
-      "simple_explanation": "According to NCERT Class 6 Science (Fun with Magnets), magnets attract magnetic materials such as iron, nickel, and cobalt, while non-magnetic materials like plastic, wood, and paper are not attracted. Every magnet has two poles — a North pole and a South pole — where magnetic strength is strongest. A freely suspended bar magnet always aligns in the North-South direction. Opposite poles (N and S) attract each other, while like poles (N and N, or S and S) repel each other.",
+      "simple_explanation": "Magnets attract magnetic materials such as iron, nickel, and cobalt, while non-magnetic materials like plastic, wood, and paper are not attracted. Every magnet has two poles — a North pole and a South pole — where magnetic strength is strongest. A freely suspended bar magnet always aligns in the North-South direction. Opposite poles (N and S) attract each other, while like poles (N and N, or S and S) repel each other.",
       "real_world_analogy": "If you roll a bar magnet in iron filings, most filings stick to the two ends (poles) and very few in the middle. Hanging the magnet by a thread makes it point North-South.",
       "key_takeaway": "Opposite poles attract; like poles repel.",
       "quiz": {
@@ -7656,7 +7656,7 @@
     },
     "hi": {
       "topic": "चुंबक और उसके ध्रुव",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार चुंबक लोहा, निकिल और कोबाल्ट जैसे चुंबकीय पदार्थों को अपनी ओर खींचता है, जबकि प्लास्टिक, लकड़ी और कागज़ अचुंबकीय हैं। हर चुंबक के दो ध्रुव होते हैं — उत्तरी ध्रुव (N) और दक्षिणी ध्रुव (S) — जहाँ चुंबकीय शक्ति सबसे अधिक होती है। स्वतंत्र रूप से लटकाया गया चुंबक हमेशा उत्तर-दक्षिण दिशा में ठहरता है। विपरीत ध्रुव (N-S) एक-दूसरे को आकर्षित करते हैं और समान ध्रुव (N-N या S-S) एक-दूसरे को प्रतिकर्षित करते हैं।",
+      "simple_explanation": "चुंबक लोहा, निकिल और कोबाल्ट जैसे चुंबकीय पदार्थों को अपनी ओर खींचता है, जबकि प्लास्टिक, लकड़ी और कागज़ अचुंबकीय हैं। हर चुंबक के दो ध्रुव होते हैं — उत्तरी ध्रुव (N) और दक्षिणी ध्रुव (S) — जहाँ चुंबकीय शक्ति सबसे अधिक होती है। स्वतंत्र रूप से लटकाया गया चुंबक हमेशा उत्तर-दक्षिण दिशा में ठहरता है। विपरीत ध्रुव (N-S) एक-दूसरे को आकर्षित करते हैं और समान ध्रुव (N-N या S-S) एक-दूसरे को प्रतिकर्षित करते हैं।",
       "real_world_analogy": "लोहे के बुरादे में चुंबक घुमाने पर सबसे ज़्यादा बुरादा चुंबक के दोनों सिरों (ध्रुवों) पर चिपकता है। धागे से लटकाने पर चुंबक हमेशा उत्तर-दक्षिण दिशा दिखाता है।",
       "key_takeaway": "विपरीत ध्रुव आकर्षित; समान ध्रुव प्रतिकर्षित।",
       "quiz": {
@@ -7732,7 +7732,7 @@
     ],
     "en": {
       "topic": "Shadows and eclipses",
-      "simple_explanation": "In NCERT Class 6 Science (Light, Shadows and Reflections), light always travels in a straight line. A shadow is formed when an opaque object blocks the path of light from a source like the Sun or a torch. Three things are needed to form a shadow: a light source, an opaque object, and a screen (such as a wall or the ground). Shadows are always dark regardless of the object's colour, and their size changes depending on how close the object is to the light source.",
+      "simple_explanation": "Light always travels in a straight line. A shadow is formed when an opaque object blocks the path of light from a source like the Sun or a torch. Three things are needed to form a shadow: a light source, an opaque object, and a screen (such as a wall or the ground). Shadows are always dark regardless of the object's colour, and their size changes depending on how close the object is to the light source.",
       "real_world_analogy": "When you stand in sunlight, your body blocks the light and casts a dark shadow on the ground. At noon when the Sun is overhead, your shadow is shortest; in the morning and evening it is longest.",
       "key_takeaway": "Light travels straight; opaque objects cast shadows.",
       "quiz": {
@@ -7757,7 +7757,7 @@
     },
     "hi": {
       "topic": "छाया और ग्रहण",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार प्रकाश हमेशा सीधी रेखा में चलता है। जब कोई अपारदर्शी वस्तु प्रकाश के रास्ते में आ जाती है और उसे रोकती है, तो दूसरी ओर एक अंधेरा क्षेत्र बनता है जिसे छाया (Shadow) कहते हैं। छाया बनने के लिए तीन चीज़ें ज़रूरी हैं: प्रकाश का स्रोत, अपारदर्शी वस्तु और एक पर्दा (जैसे दीवार या ज़मीन)। वस्तु चाहे किसी भी रंग की हो, उसकी छाया हमेशा काली होती है, और प्रकाश के पास या दूर होने से छाया का आकार बदलता है।",
+      "simple_explanation": "प्रकाश हमेशा सीधी रेखा में चलता है। जब कोई अपारदर्शी वस्तु प्रकाश के रास्ते में आ जाती है और उसे रोकती है, तो दूसरी ओर एक अंधेरा क्षेत्र बनता है जिसे छाया (Shadow) कहते हैं। छाया बनने के लिए तीन चीज़ें ज़रूरी हैं: प्रकाश का स्रोत, अपारदर्शी वस्तु और एक पर्दा (जैसे दीवार या ज़मीन)। वस्तु चाहे किसी भी रंग की हो, उसकी छाया हमेशा काली होती है, और प्रकाश के पास या दूर होने से छाया का आकार बदलता है।",
       "real_world_analogy": "धूप में खड़े होने पर हमारा शरीर सूर्य की रोशनी रोकता है और ज़मीन पर हमारी छाया बनती है। दोपहर में जब सूर्य ठीक ऊपर होता है तब छाया सबसे छोटी और सुबह-शाम सबसे लंबी होती है।",
       "key_takeaway": "प्रकाश सीधी रेखा में चलता है; ग्रहण भी छाया ही हैं।",
       "quiz": {
@@ -7957,7 +7957,7 @@
     ],
     "en": {
       "topic": "Composition of air",
-      "simple_explanation": "According to NCERT Class 6 Science (Air Around Us), air is not a single substance — it is a mixture of several gases. About 78% of air is nitrogen, about 21% is oxygen, and the remaining 1% consists of carbon dioxide, water vapour, argon, and dust particles. Oxygen supports breathing in living things and burning of fuels, while nitrogen controls rapid burning. Carbon dioxide makes up less than 1% of air and is used by plants during photosynthesis.",
+      "simple_explanation": "Air is not a single substance — it is a mixture of several gases. About 78% of air is nitrogen, about 21% is oxygen, and the remaining 1% consists of carbon dioxide, water vapour, argon, and dust particles. Oxygen supports breathing in living things and burning of fuels, while nitrogen controls rapid burning. Carbon dioxide makes up less than 1% of air and is used by plants during photosynthesis.",
       "real_world_analogy": "If you cover a burning candle with an inverted glass, it goes out after a few seconds because the 21% oxygen inside the glass gets used up.",
       "key_takeaway": "Air = 78% Nitrogen + 21% Oxygen + 1% others.",
       "quiz": {
@@ -7992,7 +7992,7 @@
     },
     "hi": {
       "topic": "हवा का संघटन",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार वायु कोई एक पदार्थ नहीं, बल्कि कई गैसों का मिश्रण है। वायु में लगभग 78% नाइट्रोजन, लगभग 21% ऑक्सीजन, और शेष 1% में कार्बन डाइऑक्साइड, जलवाष्प, अन्य गैसें तथा धूल के कण होते हैं। ऑक्सीजन सभी जीवों के साँस लेने और वस्तुओं के जलने के लिए ज़रूरी है, जबकि नाइट्रोजन जलने की गति को नियंत्रित रखती है। कार्बन डाइऑक्साइड का उपयोग पौधे प्रकाश संश्लेषण में करते हैं।",
+      "simple_explanation": "वायु कोई एक पदार्थ नहीं, बल्कि कई गैसों का मिश्रण है। वायु में लगभग 78% नाइट्रोजन, लगभग 21% ऑक्सीजन, और शेष 1% में कार्बन डाइऑक्साइड, जलवाष्प, अन्य गैसें तथा धूल के कण होते हैं। ऑक्सीजन सभी जीवों के साँस लेने और वस्तुओं के जलने के लिए ज़रूरी है, जबकि नाइट्रोजन जलने की गति को नियंत्रित रखती है। कार्बन डाइऑक्साइड का उपयोग पौधे प्रकाश संश्लेषण में करते हैं।",
       "real_world_analogy": "जलती हुई मोमबत्ती को गिलास से ढकने पर वह कुछ सेकंड में बुझ जाती है क्योंकि गिलास के अंदर की ऑक्सीजन समाप्त हो जाती है।",
       "key_takeaway": "हवा = 78% नाइट्रोजन + 21% ऑक्सीजन + 1% अन्य।",
       "quiz": {
@@ -9516,7 +9516,7 @@
     ],
     "en": {
       "topic": "Balanced diet and nutrients",
-      "simple_explanation": "In NCERT Class 6 Science (Components of Food), our food contains five main nutrients: carbohydrates and fats (energy-giving foods), proteins (body-building foods for growth and repair), and vitamins and minerals (protective foods that guard against diseases). Along with these, our body also needs dietary fibre (roughage) for smooth digestion and water to absorb nutrients and remove waste. A balanced diet includes all these nutrients in the right quantities for good health.",
+      "simple_explanation": "Our food contains five main nutrients: carbohydrates and fats (energy-giving foods), proteins (body-building foods for growth and repair), and vitamins and minerals (protective foods that guard against diseases). Along with these, our body also needs dietary fibre (roughage) for smooth digestion and water to absorb nutrients and remove waste. A balanced diet includes all these nutrients in the right quantities for good health.",
       "real_world_analogy": "A traditional Indian thali with roti or rice (carbohydrates), dal (proteins), ghee (fats), green vegetables and salad (vitamins, minerals, roughage), and water makes a complete balanced diet.",
       "key_takeaway": "Carbs: energy; Proteins: growth; Vitamins: protection.",
       "quiz": {
@@ -9551,7 +9551,7 @@
     },
     "hi": {
       "topic": "संतुलित आहार और पोषक तत्व",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (भोजन के घटक) के अनुसार हमारे भोजन में पाँच मुख्य पोषक तत्व होते हैं: कार्बोहाइड्रेट और वसा (ऊर्जा देने वाले), प्रोटीन (शरीर की वृद्धि और मरम्मत करने वाले), तथा विटामिन और खनिज (रोगों से रक्षा करने वाले)। इनके साथ-साथ पाचन के लिए आहारी रेशे (रूक्षांश) और पोषक तत्वों को सोखने के लिए पानी भी बहुत ज़रूरी है। जिस भोजन में ये सभी पोषक तत्व सही मात्रा में हों, उसे संतुलित आहार कहते हैं।",
+      "simple_explanation": "हमारे भोजन में पाँच मुख्य पोषक तत्व होते हैं: कार्बोहाइड्रेट और वसा (ऊर्जा देने वाले), प्रोटीन (शरीर की वृद्धि और मरम्मत करने वाले), तथा विटामिन और खनिज (रोगों से रक्षा करने वाले)। इनके साथ-साथ पाचन के लिए आहारी रेशे (रूक्षांश) और पोषक तत्वों को सोखने के लिए पानी भी बहुत ज़रूरी है। जिस भोजन में ये सभी पोषक तत्व सही मात्रा में हों, उसे संतुलित आहार कहते हैं।",
       "real_world_analogy": "रोटी या चावल (कार्बोहाइड्रेट), दाल (प्रोटीन), थोड़ा घी (वसा), हरी सब्ज़ी व सलाद (विटामिन, खनिज और रेशे) और पानी — यह पूरी भारतीय थाली एक संतुलित आहार है।",
       "key_takeaway": "कार्ब्स: ऊर्जा; प्रोटीन: वृद्धि; विटामिन: सुरक्षा।",
       "quiz": {
@@ -9666,7 +9666,7 @@
     ],
     "en": {
       "topic": "Vitamins and deficiency diseases",
-      "simple_explanation": "NCERT Class 6 Science explains that if a person's diet lacks a particular vitamin or mineral for a long time, they suffer from a deficiency disease. Lack of Vitamin A causes loss of vision (night blindness). Lack of Vitamin B1 causes beriberi (weak muscles), lack of Vitamin C causes scurvy (bleeding gums), and lack of Vitamin D causes rickets (soft, bent bones). Similarly, lack of iodine causes goitre (swollen neck gland) and lack of iron causes anaemia (weakness).",
+      "simple_explanation": "If a person's diet lacks a particular vitamin or mineral for a long time, they suffer from a deficiency disease. Lack of Vitamin A causes loss of vision (night blindness). Lack of Vitamin B1 causes beriberi (weak muscles), lack of Vitamin C causes scurvy (bleeding gums), and lack of Vitamin D causes rickets (soft, bent bones). Similarly, lack of iodine causes goitre (swollen neck gland) and lack of iron causes anaemia (weakness).",
       "real_world_analogy": "Eating carrots and papaya prevents Vitamin A deficiency, oranges and amla prevent scurvy (Vitamin C), and iodised salt prevents goitre.",
       "key_takeaway": "Vit C → Scurvy; Vit D → Rickets; Iron → Anaemia.",
       "quiz": {
@@ -9700,7 +9700,7 @@
     },
     "hi": {
       "topic": "विटामिन और अभावजन्य रोग",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार जब भोजन में लंबे समय तक किसी विटामिन या खनिज की कमी रहती है, तो अभावजन्य रोग हो जाते हैं। विटामिन A की कमी से रतौंधी (कम दिखना), विटामिन B1 की कमी से बेरी-बेरी (कमज़ोर मांसपेशियाँ), विटामिन C की कमी से स्कर्वी (मसूड़ों से खून आना) और विटामिन D की कमी से रिकेट्स (हड्डियों का मुड़ना) होता है। इसी तरह आयोडीन की कमी से घेंघा (गला सूजना) और लोहे (आयरन) की कमी से अरक्तता (खून की कमी) होती है।",
+      "simple_explanation": "जब भोजन में लंबे समय तक किसी विटामिन या खनिज की कमी रहती है, तो अभावजन्य रोग हो जाते हैं। विटामिन A की कमी से रतौंधी (कम दिखना), विटामिन B1 की कमी से बेरी-बेरी (कमज़ोर मांसपेशियाँ), विटामिन C की कमी से स्कर्वी (मसूड़ों से खून आना) और विटामिन D की कमी से रिकेट्स (हड्डियों का मुड़ना) होता है। इसी तरह आयोडीन की कमी से घेंघा (गला सूजना) और लोहे (आयरन) की कमी से अरक्तता (खून की कमी) होती है।",
       "real_world_analogy": "गाजर और पपीता खाने से विटामिन A, आंवला व नींबू से विटामिन C, और आयोडीन युक्त नमक से घेंघा रोग से बचाव होता है।",
       "key_takeaway": "विटामिन C → स्कर्वी; D → रिकेट्स; आयोडीन → घेंघा।",
       "quiz": {
@@ -10253,7 +10253,7 @@
     ],
     "en": {
       "topic": "Habitats and adaptation",
-      "simple_explanation": "According to NCERT Class 6 Science (The Living Organisms and Their Surroundings), the natural home where an organism lives is called its habitat (terrestrial on land, or aquatic in water). Special features or habits that help a plant or animal survive easily in its habitat are called adaptations. These features develop over thousands of years and help organisms find food, water, and protection from heat, cold, or predators.",
+      "simple_explanation": "The natural home where an organism lives is called its habitat (terrestrial on land, or aquatic in water). Special features or habits that help a plant or animal survive easily in its habitat are called adaptations. These features develop over thousands of years and help organisms find food, water, and protection from heat, cold, or predators.",
       "real_world_analogy": "A camel has long legs, padded feet, and stores water to survive hot deserts; a fish has a streamlined body, gills, and fins to swim and breathe in water; a cactus has spines instead of leaves to save water.",
       "key_takeaway": "Habitat is home; adaptation helps survive there.",
       "quiz": {
@@ -10279,7 +10279,7 @@
     },
     "hi": {
       "topic": "आवास और अनुकूलन",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार किसी जीव का प्राकृतिक घर उसका आवास (Habitat) कहलाता है — जैसे स्थलीय आवास (ज़मीन पर) और जलीय आवास (पानी में)। किसी जीव के शरीर की वे विशेष बनावटें या आदतें जो उसे अपने आवास में जीवित रहने के योग्य बनाती हैं, अनुकूलन (Adaptation) कहलाती हैं। इन्हीं विशेषताओं के कारण जीव गर्मी, ठंड या पानी की कमी में भी सुरक्षित रह पाते हैं।",
+      "simple_explanation": "किसी जीव का प्राकृतिक घर उसका आवास (Habitat) कहलाता है — जैसे स्थलीय आवास (ज़मीन पर) और जलीय आवास (पानी में)। किसी जीव के शरीर की वे विशेष बनावटें या आदतें जो उसे अपने आवास में जीवित रहने के योग्य बनाती हैं, अनुकूलन (Adaptation) कहलाती हैं। इन्हीं विशेषताओं के कारण जीव गर्मी, ठंड या पानी की कमी में भी सुरक्षित रह पाते हैं।",
       "real_world_analogy": "ऊँट के लंबे पैर और गद्देदार तलवे उसे गर्म रेगिस्तान में चलने में मदद करते हैं; मछली का धारा-रेखीय शरीर और गिल उसे पानी में तैरने व साँस लेने में मदद करते हैं; नागफनी में पत्तियाँ काँटों में बदल जाती हैं ताकि पानी बचा रहे।",
       "key_takeaway": "आवास = घर; अनुकूलन = वहाँ जीने की क्षमता।",
       "quiz": {
@@ -11344,7 +11344,7 @@
     ],
     "en": {
       "topic": "Melting and boiling points of water",
-      "simple_explanation": "In NCERT Class 6 Science, water is found in all three states on Earth: solid (ice/snow), liquid (water), and gas (water vapour/steam). Pure water freezes into solid ice at 0°C (freezing point) and ice melts back into liquid water at 0°C (melting point). On heating, liquid water boils and turns into steam at 100°C (boiling point). Water can also change slowly into vapour below 100°C through evaporation.",
+      "simple_explanation": "Water is found in all three states on Earth: solid (ice/snow), liquid (water), and gas (water vapour/steam). Pure water freezes into solid ice at 0°C (freezing point) and ice melts back into liquid water at 0°C (melting point). On heating, liquid water boils and turns into steam at 100°C (boiling point). Water can also change slowly into vapour below 100°C through evaporation.",
       "real_world_analogy": "Keep water in a freezer at 0°C and it turns into solid ice. Boil water in a kettle and at 100°C you see steam rising from the spout.",
       "key_takeaway": "Water freezes at 0°C and boils at 100°C.",
       "quiz": {
@@ -11371,7 +11371,7 @@
     },
     "hi": {
       "topic": "पानी का गलनांक और क्वथनांक",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार पृथ्वी पर जल तीनों अवस्थाओं में मिलता है: ठोस (बर्फ), द्रव (पानी) और गैस (जलवाष्प/भाप)। शुद्ध पानी 0°C पर जम कर बर्फ बनता है और बर्फ 0°C पर ही पिघलकर फिर पानी बन जाती है (गलनांक)। पानी को गर्म करने पर 100°C पर वह उबलकर भाप (क्वथनांक) बन जाता है। बिना उबाले भी धूप से पानी धीरे-धीरे वाष्प बनकर उड़ता रहता है।",
+      "simple_explanation": "पृथ्वी पर जल तीनों अवस्थाओं में मिलता है: ठोस (बर्फ), द्रव (पानी) और गैस (जलवाष्प/भाप)। शुद्ध पानी 0°C पर जम कर बर्फ बनता है और बर्फ 0°C पर ही पिघलकर फिर पानी बन जाती है (गलनांक)। पानी को गर्म करने पर 100°C पर वह उबलकर भाप (क्वथनांक) बन जाता है। बिना उबाले भी धूप से पानी धीरे-धीरे वाष्प बनकर उड़ता रहता है।",
       "real_world_analogy": "फ़्रीज़र में 0°C पर पानी जम कर बर्फ बन जाता है, और गैस पर केतली में 100°C पर पानी उबलकर भाप बनकर ऊपर उठता है।",
       "key_takeaway": "बर्फ: 0°C; उबलना: 100°C.",
       "quiz": {
@@ -11681,7 +11681,7 @@
     ],
     "en": {
       "topic": "Skeleton and body joints",
-      "simple_explanation": "According to NCERT Class 6 Science (Body Movements), the framework of all bones inside our body is called the skeleton. It gives shape to our body, protects soft internal organs like the brain (skull) and heart/lungs (rib cage), and works with muscles to help us move. Bones are joined together at joints, while softer, flexible tissue called cartilage is found in places like the ear lobe and nose tip.",
+      "simple_explanation": "The framework of all bones inside our body is called the skeleton. It gives shape to our body, protects soft internal organs like the brain (skull) and heart/lungs (rib cage), and works with muscles to help us move. Bones are joined together at joints, while softer, flexible tissue called cartilage is found in places like the ear lobe and nose tip.",
       "real_world_analogy": "Your skull protects your brain like a helmet, your rib cage protects your heart and lungs, and your backbone (made of 33 small vertebrae) lets you bend forward and backward.",
       "key_takeaway": "Ball-and-socket moves all ways; hinge bends one way.",
       "quiz": {
@@ -11707,7 +11707,7 @@
     },
     "hi": {
       "topic": "कंकाल और शरीर के जोड़",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (शरीर में गति) के अनुसार हमारे शरीर की सभी हड्डियों का ढाँचा कंकाल (Skeleton) कहलाता है। कंकाल शरीर को आकार देता है, दिमाग (खोपड़ी) और हृदय व फेफड़ों (पसली पिंजर) जैसे कोमल अंगों की रक्षा करता है, और मांसपेशियों के साथ मिलकर चलने-फिरने में मदद करता है। जहाँ दो हड्डियाँ मिलती हैं वहाँ संधि (जोड़) होती है, और कान के ऊपरी भाग व नाक में लचीली उपास्थि (Cartilage) होती है।",
+      "simple_explanation": "हमारे शरीर की सभी हड्डियों का ढाँचा कंकाल (Skeleton) कहलाता है। कंकाल शरीर को आकार देता है, दिमाग (खोपड़ी) और हृदय व फेफड़ों (पसली पिंजर) जैसे कोमल अंगों की रक्षा करता है, और मांसपेशियों के साथ मिलकर चलने-फिरने में मदद करता है। जहाँ दो हड्डियाँ मिलती हैं वहाँ संधि (जोड़) होती है, और कान के ऊपरी भाग व नाक में लचीली उपास्थि (Cartilage) होती है।",
       "real_world_analogy": "खोपड़ी हेलमेट की तरह हमारे दिमाग की रक्षा करती है, पसलियाँ दिल और फेफड़ों को बचाती हैं, और रीढ़ की हड्डी हमें झुकने व सीधे खड़े होने में मदद करती है।",
       "key_takeaway": "कंधा: कंदुक-खल्लिका; कोहनी-घुटना: कब्जा संधि।",
       "quiz": {
@@ -12527,7 +12527,7 @@
     ],
     "en": {
       "topic": "Magnetic compass",
-      "simple_explanation": "NCERT Class 6 Science explains that a magnetic compass is a small glass-covered box containing a freely rotating magnetised needle. Because the Earth itself acts like a giant magnet, the needle always aligns along the Earth's North-South direction. Sailors, travellers, and pilots use a compass to find directions even when the sky is cloudy or at sea where there are no landmarks.",
+      "simple_explanation": "A magnetic compass is a small glass-covered box containing a freely rotating magnetised needle. Because the Earth itself acts like a giant magnet, the needle always aligns along the Earth's North-South direction. Sailors, travellers, and pilots use a compass to find directions even when the sky is cloudy or at sea where there are no landmarks.",
       "real_world_analogy": "Place a compass flat on a table and rotate the dial until the painted red tip of the needle lines up with North (N) — you immediately know East, West, and South.",
       "key_takeaway": "Compass needle always points North–South.",
       "quiz": {
@@ -12548,7 +12548,7 @@
     },
     "hi": {
       "topic": "दिशासूचक (Magnetic compass)",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार दिक्सूचक (Magnetic Compass) काँच के ढक्कन वाली एक छोटी डिब्बी होती है जिसके अंदर एक चुंबकीय सुई स्वतंत्र रूप से घूमती है। चूँकि पृथ्वी स्वयं एक बड़े चुंबक की तरह काम करती है, इसलिए यह सुई हमेशा उत्तर-दक्षिण दिशा में ठहरती है। नाविक, यात्री और पायलट बादल होने पर या समुद्र में भी इसकी मदद से सही दिशा का पता लगाते हैं।",
+      "simple_explanation": "दिक्सूचक (Magnetic Compass) काँच के ढक्कन वाली एक छोटी डिब्बी होती है जिसके अंदर एक चुंबकीय सुई स्वतंत्र रूप से घूमती है। चूँकि पृथ्वी स्वयं एक बड़े चुंबक की तरह काम करती है, इसलिए यह सुई हमेशा उत्तर-दक्षिण दिशा में ठहरती है। नाविक, यात्री और पायलट बादल होने पर या समुद्र में भी इसकी मदद से सही दिशा का पता लगाते हैं।",
       "real_world_analogy": "दिक्सूचक को मेज़ पर रखकर डिब्बी को तब तक घुमाएँ जब तक सुई का लाल सिरा उत्तर (N) पर न आ जाए — इससे पूर्व, पश्चिम और दक्षिण दिशाएँ तुरंत पता चल जाती हैं।",
       "key_takeaway": "कंपास की सुई हमेशा उत्तर-दक्षिण रहती है।",
       "quiz": {
@@ -12619,7 +12619,7 @@
     ],
     "en": {
       "topic": "Transparent, translucent and opaque",
-      "simple_explanation": "In NCERT Class 6 Science, materials are grouped into three types based on how much light passes through them. Transparent materials allow light to pass completely so you can see clearly through them. Translucent materials let only some light pass, so objects look blurry. Opaque materials block all light completely, so you cannot see through them at all — and opaque objects cast dark shadows.",
+      "simple_explanation": "Materials are grouped into three types based on how much light passes through them. Transparent materials allow light to pass completely so you can see clearly through them. Translucent materials let only some light pass, so objects look blurry. Opaque materials block all light completely, so you cannot see through them at all — and opaque objects cast dark shadows.",
       "real_world_analogy": "Clear window glass and clean water are transparent; butter paper or oiled paper is translucent; a wooden door, brick wall, and steel plate are opaque.",
       "key_takeaway": "Transparent: clear; Translucent: blurry; Opaque: blocks light.",
       "quiz": {
@@ -12644,7 +12644,7 @@
     },
     "hi": {
       "topic": "पारदर्शी, पारभासी और अपारदर्शी",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार प्रकाश के आर-पार जाने के आधार पर वस्तुएँ तीन प्रकार की होती हैं। पारदर्शी (Transparent) वस्तुओं से प्रकाश पूरा निकल जाता है और हम आर-पार साफ देख सकते हैं। पारभासी (Translucent) वस्तुओं से थोड़ा-बहुत प्रकाश निकलता है, इसलिए चीज़ें धुंधली दिखती हैं। अपारदर्शी (Opaque) वस्तुएँ प्रकाश को बिल्कुल रोक देती हैं, इनसे आर-पार नहीं दिखता और यही छाया बनाती हैं।",
+      "simple_explanation": "प्रकाश के आर-पार जाने के आधार पर वस्तुएँ तीन प्रकार की होती हैं। पारदर्शी (Transparent) वस्तुओं से प्रकाश पूरा निकल जाता है और हम आर-पार साफ देख सकते हैं। पारभासी (Translucent) वस्तुओं से थोड़ा-बहुत प्रकाश निकलता है, इसलिए चीज़ें धुंधली दिखती हैं। अपारदर्शी (Opaque) वस्तुएँ प्रकाश को बिल्कुल रोक देती हैं, इनसे आर-पार नहीं दिखता और यही छाया बनाती हैं।",
       "real_world_analogy": "साफ काँच और साफ पानी पारदर्शी हैं; तेल लगा कागज़ या घिसा काँच पारभासी है; लकड़ी का दरवाज़ा, दीवार और स्टील की थाली अपारदर्शी हैं।",
       "key_takeaway": "पारदर्शी: साफ; पारभासी: धुंधला; अपारदर्शी: बंद।",
       "quiz": {
@@ -13028,7 +13028,7 @@
     ],
     "en": {
       "topic": "Prime and composite numbers",
-      "simple_explanation": "In NCERT Class 6 Maths (Playing with Numbers), a prime number is a natural number greater than 1 that has exactly two factors: 1 and itself. A composite number has more than two factors. Note that 1 is neither prime nor composite because it has only one factor. Also, 2 is the smallest prime number and the only even prime number — every other even number is divisible by 2.",
+      "simple_explanation": "A prime number is a natural number greater than 1 that has exactly two factors: 1 and itself. A composite number has more than two factors. Note that 1 is neither prime nor composite because it has only one factor. Also, 2 is the smallest prime number and the only even prime number — every other even number is divisible by 2.",
       "real_world_analogy": "Numbers like 2, 3, 5, 7, 11, and 13 are prime (only divisible by 1 and themselves). Numbers like 4 (factors 1, 2, 4), 6 (1, 2, 3, 6), and 9 (1, 3, 9) are composite.",
       "key_takeaway": "2 is the smallest and only even prime number.",
       "quiz": {
@@ -13058,7 +13058,7 @@
     },
     "hi": {
       "topic": "अभाज्य और भाज्य संख्याएँ",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार वे प्राकृत संख्याएँ जिनके केवल दो गुणनखंड (1 और वह संख्या स्वयं) होते हैं, अभाज्य संख्याएँ (Prime) कहलाती हैं। जिन संख्याओं के दो से अधिक गुणनखंड होते हैं, वे भाज्य संख्याएँ (Composite) कहलाती हैं। ध्यान रखें कि 1 न तो अभाज्य है और न ही भाज्य। साथ ही, 2 सबसे छोटी अभाज्य संख्या है और एकमात्र सम अभाज्य संख्या है।",
+      "simple_explanation": "वे प्राकृत संख्याएँ जिनके केवल दो गुणनखंड (1 और वह संख्या स्वयं) होते हैं, अभाज्य संख्याएँ (Prime) कहलाती हैं। जिन संख्याओं के दो से अधिक गुणनखंड होते हैं, वे भाज्य संख्याएँ (Composite) कहलाती हैं। ध्यान रखें कि 1 न तो अभाज्य है और न ही भाज्य। साथ ही, 2 सबसे छोटी अभाज्य संख्या है और एकमात्र सम अभाज्य संख्या है।",
       "real_world_analogy": "2, 3, 5, 7, 11 और 13 अभाज्य संख्याएँ हैं क्योंकि ये केवल 1 और खुद से भाग होती हैं। वहीं 4, 6, 8, 9 और 12 भाज्य संख्याएँ हैं क्योंकि इनके दो से ज़्यादा गुणनखंड हैं।",
       "key_takeaway": "अभाज्य संख्या के ठीक 2 गुणनखंड होते हैं।",
       "quiz": {
@@ -13156,7 +13156,7 @@
     ],
     "en": {
       "topic": "HCF and LCM",
-      "simple_explanation": "In NCERT Class 6 Maths, the Highest Common Factor (HCF) of two or more numbers is the largest number that divides all of them completely without a remainder. The Lowest Common Multiple (LCM) is the smallest number that is a common multiple of all the given numbers. We find HCF and LCM easily using prime factorisation. A handy rule for two numbers is: HCF × LCM = Product of the two numbers.",
+      "simple_explanation": "The Highest Common Factor (HCF) of two or more numbers is the largest number that divides all of them completely without a remainder. The Lowest Common Multiple (LCM) is the smallest number that is a common multiple of all the given numbers. We find HCF and LCM easily using prime factorisation. A handy rule for two numbers is: HCF × LCM = Product of the two numbers.",
       "real_world_analogy": "For 12 and 18: factors of 12 are 1, 2, 3, 4, 6, 12 and of 18 are 1, 2, 3, 6, 9, 18, so HCF = 6. Their smallest common multiple is 36, so LCM = 36.",
       "key_takeaway": "HCF × LCM = Product of the two numbers.",
       "quiz": {
@@ -13185,7 +13185,7 @@
     },
     "hi": {
       "topic": "म.स. (HCF) और ल.स. (LCM)",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार दो या अधिक संख्याओं का महत्तम समापवर्तक (HCF / म.स.) वह सबसे बड़ी संख्या है जो उन सभी संख्याओं को पूरा-पूरा भाग दे दे। लघुत्तम समापवर्त्य (LCM / ल.स.) वह सबसे छोटी संख्या है जो दी गई सभी संख्याओं से पूरी तरह विभाजित हो जाए। इन्हें अभाज्य गुणनखंड विधि से आसानी से निकाला जाता है।",
+      "simple_explanation": "दो या अधिक संख्याओं का महत्तम समापवर्तक (HCF / म.स.) वह सबसे बड़ी संख्या है जो उन सभी संख्याओं को पूरा-पूरा भाग दे दे। लघुत्तम समापवर्त्य (LCM / ल.स.) वह सबसे छोटी संख्या है जो दी गई सभी संख्याओं से पूरी तरह विभाजित हो जाए। इन्हें अभाज्य गुणनखंड विधि से आसानी से निकाला जाता है।",
       "real_world_analogy": "12 और 18 के लिए: दोनों को पूरा काटने वाली सबसे बड़ी संख्या 6 है, इसलिए म.स. (HCF) = 6। और दोनों के पहाड़े में आने वाली सबसे छोटी साझा संख्या 36 है, इसलिए ल.स. (LCM) = 36।",
       "key_takeaway": "पहली संख्या × दूसरी संख्या = HCF × LCM.",
       "quiz": {
@@ -13276,7 +13276,7 @@
     ],
     "en": {
       "topic": "Divisibility rules (2, 3, 5, 9)",
-      "simple_explanation": "NCERT Class 6 Maths gives quick divisibility tests so you can check if a large number divides cleanly without doing long division. A number is divisible by 2 if its last digit is 0, 2, 4, 6, or 8; by 5 if it ends in 0 or 5; and by 10 if it ends in 0. A number is divisible by 3 if the sum of its digits is divisible by 3, and by 9 if the sum of its digits is divisible by 9.",
+      "simple_explanation": "Quick divisibility tests help you check if a large number divides cleanly without doing long division. A number is divisible by 2 if its last digit is 0, 2, 4, 6, or 8; by 5 if it ends in 0 or 5; and by 10 if it ends in 0. A number is divisible by 3 if the sum of its digits is divisible by 3, and by 9 if the sum of its digits is divisible by 9.",
       "real_world_analogy": "Take 345: it ends in 5, so it is divisible by 5. Its digit sum is 3 + 4 + 5 = 12, which is divisible by 3, so 345 is also divisible by 3!",
       "key_takeaway": "Sum of digits tests divisibility by 3 and 9.",
       "quiz": {
@@ -13303,7 +13303,7 @@
     },
     "hi": {
       "topic": "विभाज्यता के नियम (2, 3, 5, 9)",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित में बड़ी संख्याओं को बिना भाग दिए जाँचने के आसान नियम हैं। कोई संख्या 2 से विभाज्य होती है यदि उसका अंतिम अंक 0, 2, 4, 6 या 8 हो; 5 से विभाज्य होती है यदि अंतिम अंक 0 या 5 हो; और 10 से विभाज्य होती है यदि अंतिम अंक 0 हो। यदि संख्या के सभी अंकों का जोड़ 3 से कटता है तो संख्या 3 से विभाज्य होगी, और यदि जोड़ 9 से कटता है तो संख्या 9 से विभाज्य होगी।",
+      "simple_explanation": "विभाज्यता के नियमों से हम बड़ी संख्याओं को बिना लंबा भाग दिए जाँच सकते हैं। कोई संख्या 2 से विभाज्य होती है यदि उसका अंतिम अंक 0, 2, 4, 6 या 8 हो; 5 से विभाज्य होती है यदि अंतिम अंक 0 या 5 हो; और 10 से विभाज्य होती है यदि अंतिम अंक 0 हो। यदि संख्या के सभी अंकों का जोड़ 3 से कटता है तो संख्या 3 से विभाज्य होगी, और यदि जोड़ 9 से कटता है तो संख्या 9 से विभाज्य होगी।",
       "real_world_analogy": "जैसे 345 का अंतिम अंक 5 है, इसलिए यह 5 से कटेगी। इसके अंकों का जोड़ 3 + 4 + 5 = 12 है जो 3 के पहाड़े में आता है, इसलिए 345 संख्या 3 से भी पूरी तरह विभाजित होगी।",
       "key_takeaway": "अंकों का योग 3 व 9 की विभाज्यता बताता है।",
       "quiz": {
@@ -13392,7 +13392,7 @@
     ],
     "en": {
       "topic": "Integers and negative numbers",
-      "simple_explanation": "In NCERT Class 6 Maths (Integers), integers include all positive numbers (+1, +2, +3...), zero (0), and negative numbers (-1, -2, -3...). On a number line, 0 sits in the middle: positive integers go to the right (getting larger) and negative integers go to the left (getting smaller). Moving right always means adding, and moving left means subtracting. Remember: -1 is greater than -5 because -1 lies to the right of -5.",
+      "simple_explanation": "Integers include all positive numbers (+1, +2, +3...), zero (0), and negative numbers (-1, -2, -3...). On a number line, 0 sits in the middle: positive integers go to the right (getting larger) and negative integers go to the left (getting smaller). Moving right always means adding, and moving left means subtracting. Remember: -1 is greater than -5 because -1 lies to the right of -5.",
       "real_world_analogy": "Ground floor is 0, 2 floors up is +2, and 1 basement floor below ground is -1. Similarly, 5°C above zero is +5°C, while 3°C below zero in Shimla is -3°C.",
       "key_takeaway": "Integers = {..., -2, -1, 0, 1, 2, ...}.",
       "quiz": {
@@ -13420,7 +13420,7 @@
     },
     "hi": {
       "topic": "पूर्णांक और ऋणात्मक संख्याएँ",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार धनात्मक संख्याएँ (+1, +2, +3...), शून्य (0) और ऋणात्मक संख्याएँ (-1, -2, -3...) मिलकर पूर्णांक (Integers) बनाती हैं। संख्या रेखा पर 0 बीच में होता है: दाईं ओर जाने पर धनात्मक संख्याएँ बढ़ती हैं और बाईं ओर जाने पर ऋणात्मक संख्याएँ घटती हैं। ध्यान रखें कि -1, -5 से बड़ा होता है क्योंकि संख्या रेखा पर -1 दाईं ओर है।",
+      "simple_explanation": "धनात्मक संख्याएँ (+1, +2, +3...), शून्य (0) और ऋणात्मक संख्याएँ (-1, -2, -3...) मिलकर पूर्णांक (Integers) बनाती हैं। संख्या रेखा पर 0 बीच में होता है: दाईं ओर जाने पर धनात्मक संख्याएँ बढ़ती हैं और बाईं ओर जाने पर ऋणात्मक संख्याएँ घटती हैं। ध्यान रखें कि -1, -5 से बड़ा होता है क्योंकि संख्या रेखा पर -1 दाईं ओर है।",
       "real_world_analogy": "इमारत का ग्राउंड फ्लोर 0 है, दूसरी मंज़िल +2 और नीचे का बेसमेंट -1 है। इसी तरह शून्य से 3°C नीचे की ठंड को -3°C लिखा जाता है।",
       "key_takeaway": "संख्या रेखा पर दाएँ वाली संख्या बड़ी होती है।",
       "quiz": {
@@ -14861,7 +14861,7 @@
     ],
     "en": {
       "topic": "Indian vs international number system",
-      "simple_explanation": "In NCERT Class 6 Maths (Knowing Our Numbers), the Indian and International number systems use different comma placements for large numbers. In the Indian system, the first comma comes after 3 digits (hundreds), then every 2 digits: Ones, Tens, Hundreds, Thousands, Ten Thousands, Lakhs, Ten Lakhs, Crores. In the International system, commas come after every 3 digits: Thousands, Millions, Billions. Remember: 10 Lakhs equals 1 Million, and 1 Crore equals 10 Million.",
+      "simple_explanation": "The Indian and International number systems use different comma placements for large numbers. In the Indian system, the first comma comes after 3 digits (hundreds), then every 2 digits: Ones, Tens, Hundreds, Thousands, Ten Thousands, Lakhs, Ten Lakhs, Crores. In the International system, commas come after every 3 digits: Thousands, Millions, Billions. Remember: 10 Lakhs equals 1 Million, and 1 Crore equals 10 Million.",
       "real_world_analogy": "In the Indian system, 5000000 is written as 50,00,000 (Fifty Lakh). In the International system, the same number is written as 5,000,000 (Five Million).",
       "key_takeaway": "1 Lakh = 100 Thousand; 1 Crore = 10 Million.",
       "quiz": {
@@ -14888,7 +14888,7 @@
     },
     "hi": {
       "topic": "भारतीय और अंतर्राष्ट्रीय संख्या पद्धति",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार बड़ी संख्याओं को पढ़ने के दो तरीके हैं। भारतीय संख्या पद्धति में पहला अल्पविराम (कॉमा) 3 अंकों के बाद और फिर हर 2 अंकों के बाद लगता है: इकाई, दहाई, सैकड़ा, हज़ार, दस हज़ार, लाख, दस लाख, करोड़। अंतर्राष्ट्रीय पद्धति में हर 3 अंकों के बाद कॉमा लगता है: हज़ार, मिलियन, बिलियन। याद रखें: 10 लाख = 1 मिलियन और 1 करोड़ = 10 मिलियन होता है।",
+      "simple_explanation": "बड़ी संख्याओं को पढ़ने के दो तरीके हैं। भारतीय संख्या पद्धति में पहला अल्पविराम (कॉमा) 3 अंकों के बाद और फिर हर 2 अंकों के बाद लगता है: इकाई, दहाई, सैकड़ा, हज़ार, दस हज़ार, लाख, दस लाख, करोड़। अंतर्राष्ट्रीय पद्धति में हर 3 अंकों के बाद कॉमा लगता है: हज़ार, मिलियन, बिलियन। याद रखें: 10 लाख = 1 मिलियन और 1 करोड़ = 10 मिलियन होता है।",
       "real_world_analogy": "5000000 को भारतीय पद्धति में 50,00,000 (पचास लाख) और अंतर्राष्ट्रीय पद्धति में 5,000,000 (पाँच मिलियन) लिखा जाता है।",
       "key_takeaway": "1 करोड़ = 100 लाख = 10 मिलियन।",
       "quiz": {
@@ -14979,7 +14979,7 @@
     ],
     "en": {
       "topic": "Roman numerals",
-      "simple_explanation": "NCERT Class 6 Maths introduces Roman numerals, which use 7 basic letters: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, and M = 1000. Key rules: a symbol cannot be repeated more than 3 times (so 4 is IV, not IIII). Writing a smaller symbol to the right adds it (VI = 5 + 1 = 6), while writing a smaller symbol to the left subtracts it (IV = 5 - 1 = 4, IX = 10 - 1 = 9). Remember, V, L, and D are never repeated or subtracted.",
+      "simple_explanation": "Roman numerals use 7 basic letters: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, and M = 1000. Key rules: a symbol cannot be repeated more than 3 times (so 4 is IV, not IIII). Writing a smaller symbol to the right adds it (VI = 5 + 1 = 6), while writing a smaller symbol to the left subtracts it (IV = 5 - 1 = 4, IX = 10 - 1 = 9). Remember, V, L, and D are never repeated or subtracted.",
       "real_world_analogy": "Clock dials often use Roman numerals: 4 is written as IV, 9 as IX, 12 as XII, and Class 6 is written as Class VI.",
       "key_takeaway": "Smaller before larger subtracts: IV = 4, XL = 40.",
       "quiz": {
@@ -15005,7 +15005,7 @@
     },
     "hi": {
       "topic": "रोमन अंक (Roman numerals)",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित में रोमन अंकों के 7 मुख्य प्रतीक सिखाए जाते हैं: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500 और M = 1000। मुख्य नियम: कोई भी प्रतीक लगातार 3 से अधिक बार नहीं दोहराया जाता। बड़े प्रतीक के दाईं ओर छोटा प्रतीक लिखने पर जुड़ता है (VI = 5 + 1 = 6), और बाईं ओर लिखने पर घटता है (IV = 5 - 1 = 4, IX = 10 - 1 = 9)। V, L और D कभी दोहराए या घटाए नहीं जाते।",
+      "simple_explanation": "रोमन अंकों में 7 मुख्य प्रतीक होते हैं: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500 और M = 1000। मुख्य नियम: कोई भी प्रतीक लगातार 3 से अधिक बार नहीं दोहराया जाता। बड़े प्रतीक के दाईं ओर छोटा प्रतीक लिखने पर जुड़ता है (VI = 5 + 1 = 6), और बाईं ओर लिखने पर घटता है (IV = 5 - 1 = 4, IX = 10 - 1 = 9)। V, L और D कभी दोहराए या घटाए नहीं जाते।",
       "real_world_analogy": "घड़ी के डायल पर 4 को IV, 9 को IX, 12 को XII और कक्षा 6 को Class VI लिखा जाता है।",
       "key_takeaway": "बड़े से पहले छोटा चिह्न घटाया जाता है।",
       "quiz": {
@@ -15164,7 +15164,7 @@
     ],
     "en": {
       "topic": "Commutative and distributive properties",
-      "simple_explanation": "In NCERT Class 6 Maths (Whole Numbers), number properties make mental calculations much faster. The Commutative Property says you can add or multiply two whole numbers in any order (a + b = b + a, and a × b = b × a), though this does not work for subtraction or division. The Associative Property lets you group numbers conveniently, and the Distributive Property (a × (b + c) = a × b + a × c) splits big multiplications into easy parts.",
+      "simple_explanation": "Number properties make mental calculations much faster. The Commutative Property says you can add or multiply two whole numbers in any order (a + b = b + a, and a × b = b × a), though this does not work for subtraction or division. The Associative Property lets you group numbers conveniently, and the Distributive Property (a × (b + c) = a × b + a × c) splits big multiplications into easy parts.",
       "real_world_analogy": "To calculate 25 × 102 mentally, use the distributive property: 25 × (100 + 2) = 2500 + 50 = 2550.",
       "key_takeaway": "a(b + c) = ab + ac.",
       "quiz": {
@@ -15189,7 +15189,7 @@
     },
     "hi": {
       "topic": "क्रमविनिमेय और वितरण नियम",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार संख्या गुणधर्मों से बड़ी गणनाएँ मन में जल्दी हो जाती हैं। क्रमविनिमेय नियम (Commutative) कहता है कि जोड़ और गुणा में क्रम बदलने से उत्तर नहीं बदलता (a + b = b + a और a × b = b × a), लेकिन घटाव और भाग में यह लागू नहीं होता। वितरण नियम (Distributive) कहता है कि a × (b + c) = a × b + a × c होता है, जिससे गुणा बहुत आसान बन जाता है।",
+      "simple_explanation": "संख्या गुणधर्मों से बड़ी गणनाएँ मन में जल्दी हो जाती हैं। क्रमविनिमेय नियम (Commutative) कहता है कि जोड़ और गुणा में क्रम बदलने से उत्तर नहीं बदलता (a + b = b + a और a × b = b × a), लेकिन घटाव और भाग में यह लागू नहीं होता। वितरण नियम (Distributive) कहता है कि a × (b + c) = a × b + a × c होता है, जिससे गुणा बहुत आसान बन जाता है।",
       "real_world_analogy": "25 × 102 निकालने के लिए वितरण नियम से इसे 25 × (100 + 2) = 2500 + 50 = 2550 आसानी से गिना जा सकता है।",
       "key_takeaway": "a(b + c) = ab + ac.",
       "quiz": {
@@ -16146,7 +16146,7 @@
     ],
     "en": {
       "topic": "Types of angles",
-      "simple_explanation": "In NCERT Class 6 Maths, an angle is formed when two rays start from a common endpoint (the vertex). Angles are classified by their degree measure: an Acute angle is less than 90°, a Right angle is exactly 90° (like a square corner), an Obtuse angle is between 90° and 180°, a Straight angle is 180° (a straight line), a Reflex angle is between 180° and 360°, and one full turn is a Complete angle of 360°.",
+      "simple_explanation": "An angle is formed when two rays start from a common endpoint (the vertex). Angles are classified by their degree measure: an Acute angle is less than 90°, a Right angle is exactly 90° (like a square corner), an Obtuse angle is between 90° and 180°, a Straight angle is 180° (a straight line), a Reflex angle is between 180° and 360°, and one full turn is a Complete angle of 360°.",
       "real_world_analogy": "At 3 o'clock, clock hands form a 90° right angle; at 2 o'clock they form an acute angle (< 90°); at 6 o'clock they form a 180° straight line.",
       "key_takeaway": "Acute < 90°, Right = 90°, Obtuse > 90°.",
       "quiz": {
@@ -16169,7 +16169,7 @@
     },
     "hi": {
       "topic": "कोणों के प्रकार",
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार जब दो किरणें एक ही बिंदु से शुरू होती हैं, तो कोण (Angle) बनता है। माप के अनुसार कोण के प्रकार हैं: न्यूनकोण (0° से 90° के बीच), समकोण (ठीक 90°), अधिककोण (90° से 180° के बीच), ऋजुकोण (ठीक 180° यानी सीधी रेखा), प्रतिवर्ती कोण (180° से 360° के बीच) और संपूर्ण कोण (पूरा एक चक्कर = 360°)।",
+      "simple_explanation": "जब दो किरणें एक ही बिंदु से शुरू होती हैं, तो कोण (Angle) बनता है। माप के अनुसार कोण के प्रकार हैं: न्यूनकोण (0° से 90° के बीच), समकोण (ठीक 90°), अधिककोण (90° से 180° के बीच), ऋजुकोण (ठीक 180° यानी सीधी रेखा), प्रतिवर्ती कोण (180° से 360° के बीच) और संपूर्ण कोण (पूरा एक चक्कर = 360°)।",
       "real_world_analogy": "घड़ी में 3 बजे सुइयाँ 90° का समकोण बनाती हैं, 2 बजे न्यूनकोण (< 90°), और 6 बजे 180° का ऋजुकोण बनाती हैं।",
       "key_takeaway": "न्यून < 90°, समकोण = 90°, अधिक > 90°.",
       "quiz": {
@@ -16795,7 +16795,7 @@
         ],
         "expected": "omnivores"
       },
-      "simple_explanation": "According to NCERT Class 6 Science Chapter 1 (Food: Where Does It Come From?), our food comes from both plants (grains, vegetables, fruits, pulses, oils) and animals (milk, eggs, meat, honey). Based on their eating habits, animals are grouped into three categories: Herbivores eat only plants and plant products; Carnivores eat only other animals; and Omnivores eat both plants and animals.",
+      "simple_explanation": "Our food comes from both plants (grains, vegetables, fruits, pulses, oils) and animals (milk, eggs, meat, honey). Based on their eating habits, animals are grouped into three categories: Herbivores eat only plants and plant products; Carnivores eat only other animals; and Omnivores eat both plants and animals.",
       "real_world_analogy": "A cow and goat eat grass and leaves (herbivores), a lion and tiger hunt deer (carnivores), while a crow, dog, and human eat both grains and animal products (omnivores).",
       "visual": {
         "scene": "c6-compare",
@@ -16821,7 +16821,7 @@
         ],
         "expected": "सर्वाहारी"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान पाठ 1 (भोजन: यह कहाँ से आता है?) के अनुसार हमारा भोजन मुख्य रूप से पौधों (अनाज, सब्ज़ी, फल, दालें, तेल) और जंतुओं (दूध, अंडे, मांस, शहद) से मिलता है। भोजन करने के तरीके के आधार पर जंतुओं को तीन वर्गों में बाँटा जाता है: शाकाहारी जो केवल पौधे खाते हैं, मांसाहारी जो केवल दूसरे जंतुओं को खाते हैं, और सर्वाहारी जो पौधे और जंतु दोनों खाते हैं।",
+      "simple_explanation": "हमारा भोजन मुख्य रूप से पौधों (अनाज, सब्ज़ी, फल, दालें, तेल) और जंतुओं (दूध, अंडे, मांस, शहद) से मिलता है। भोजन करने के तरीके के आधार पर जंतुओं को तीन वर्गों में बाँटा जाता है: शाकाहारी जो केवल पौधे खाते हैं, मांसाहारी जो केवल दूसरे जंतुओं को खाते हैं, और सर्वाहारी जो पौधे और जंतु दोनों खाते हैं।",
       "real_world_analogy": "गाय, बकरी और हिरण केवल घास-पत्तियाँ खाते हैं (शाकाहारी), शेर और बाघ केवल मांस खाते हैं (मांसाहारी), जबकि कौवा, कुत्ता और मनुष्य दोनों खाते हैं (सर्वाहारी)।",
       "visual": {
         "scene": "c6-compare",
@@ -16920,7 +16920,7 @@
         ],
         "expected": "soluble"
       },
-      "simple_explanation": "In NCERT Class 6 Science (Sorting Materials into Groups), objects around us are made of different materials like wood, metal, plastic, and glass. Grouping materials by properties makes them easy to study and use. Key properties include appearance/lustre (shiny metals vs dull wood), hardness (hard iron vs soft sponge), solubility in water (soluble salt/sugar vs insoluble sand/oil), floating or sinking (wood floats, stone sinks), and transparency.",
+      "simple_explanation": "Objects around us are made of different materials like wood, metal, plastic, and glass. Grouping materials by properties makes them easy to study and use. Key properties include appearance/lustre (shiny metals vs dull wood), hardness (hard iron vs soft sponge), solubility in water (soluble salt/sugar vs insoluble sand/oil), floating or sinking (wood floats, stone sinks), and transparency.",
       "real_world_analogy": "A shopkeeper keeps biscuits in transparent glass jars so customers can see them, while heavy iron tools are grouped separately from plastic bottles.",
       "visual": {
         "scene": "c6-compare",
@@ -16946,7 +16946,7 @@
         ],
         "expected": "विलेय"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (वस्तुओं के समूह बनाना) के अनुसार हमारे आसपास की वस्तुएँ लकड़ी, धातु, प्लास्टिक और काँच जैसे अलग-अलग पदार्थों से बनी होती हैं। इन्हें इनके गुणों के आधार पर बाँटा जाता है: चमक या द्युति (धातु चमकती है, लकड़ी नहीं), कठोरता (लोहा कठोर है, स्पंज मुलायम), जल में विलेयता (नमक-चीनी पानी में घुलते हैं यानी विलेय, रेत-तेल नहीं घुलते यानी अविलेय), तैरना या डूबना, और पारदर्शिता।",
+      "simple_explanation": "हमारे आसपास की वस्तुएँ लकड़ी, धातु, प्लास्टिक और काँच जैसे अलग-अलग पदार्थों से बनी होती हैं। इन्हें इनके गुणों के आधार पर बाँटा जाता है: चमक या द्युति (धातु चमकती है, लकड़ी नहीं), कठोरता (लोहा कठोर है, स्पंज मुलायम), जल में विलेयता (नमक-चीनी पानी में घुलते हैं यानी विलेय, रेत-तेल नहीं घुलते यानी अविलेय), तैरना या डूबना, और पारदर्शिता।",
       "real_world_analogy": "दुकानदार बिस्कुट और टॉफ़ी को पारदर्शी काँच या प्लास्टिक के डिब्बों में रखते हैं ताकि वे बाहर से साफ दिखें, और चम्मच गिलास में डूब जाती है जबकि सूखी पत्ती तैरती है।",
       "visual": {
         "scene": "c6-compare",
@@ -17041,7 +17041,7 @@
         ],
         "expected": "irreversible"
       },
-      "simple_explanation": "In NCERT Class 6 Science (Changes Around Us), things around us keep changing through heating, cooling, mixing, or applying force. A reversible change is one that can be reversed back to its original state — like stretching a rubber band, melting ice, or folding paper. An irreversible change cannot be reversed back — like burning wood, souring milk into curd, ripening fruit, or baking dough into a roti.",
+      "simple_explanation": "Things around us keep changing through heating, cooling, mixing, or applying force. A reversible change is one that can be reversed back to its original state — like stretching a rubber band, melting ice, or folding paper. An irreversible change cannot be reversed back — like burning wood, souring milk into curd, ripening fruit, or baking dough into a roti.",
       "real_world_analogy": "Rolling dough into a round roti shape is reversible because you can roll it back into a ball, but once you bake that roti on a tawa, you cannot turn it back into raw dough (irreversible).",
       "visual": {
         "scene": "c6-compare",
@@ -17066,7 +17066,7 @@
         ],
         "expected": "अनुत्क्रमणीय"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (हमारे चारों ओर के परिवर्तन) के अनुसार गर्म करने, ठंडा करने, मिलाने या दबाव डालने से वस्तुओं में लगातार बदलाव होते रहते हैं। वे परिवर्तन जिन्हें वापस पहली अवस्था में लाया जा सके, उत्क्रमणीय (Reversible) कहलाते हैं — जैसे रबड़ खींचना, बर्फ पिघलना या कागज़ मोड़ना। जिन परिवर्तनों को वापस न बदला जा सके, वे अनुत्क्रमणीय (Irreversible) कहलाते हैं — जैसे दूध से दही बनना, फल पकना या कागज़ जलना।",
+      "simple_explanation": "गर्म करने, ठंडा करने, मिलाने या दबाव डालने से वस्तुओं में लगातार बदलाव होते रहते हैं। वे परिवर्तन जिन्हें वापस पहली अवस्था में लाया जा सके, उत्क्रमणीय (Reversible) कहलाते हैं — जैसे रबड़ खींचना, बर्फ पिघलना या कागज़ मोड़ना। जिन परिवर्तनों को वापस न बदला जा सके, वे अनुत्क्रमणीय (Irreversible) कहलाते हैं — जैसे दूध से दही बनना, फल पकना या कागज़ जलना।",
       "real_world_analogy": "गुँथे हुए आटे की लोई से रोटी बेलना उत्क्रमणीय परिवर्तन है क्योंकि उसे फिर से लोई बनाया जा सकता है, लेकिन तवे पर रोटी सेंकने के बाद उसे वापस कच्चा आटा नहीं बनाया जा सकता (अनुत्क्रमणीय)।",
       "visual": {
         "scene": "c6-compare",
@@ -17166,7 +17166,7 @@
         ],
         "expected": "roots"
       },
-      "simple_explanation": "NCERT Class 6 Science (Getting to Know Plants) classifies plants into herbs (soft green stems), shrubs (hard stems branching near the base), and trees (tall, thick woody trunks). A plant has two main parts: the root system (taproot or fibrous roots that anchor the plant and absorb water/minerals) and the shoot system (stem carrying water up and food down, leaves making food by photosynthesis and releasing water vapour via transpiration, and flowers containing petals, sepals, stamens, and pistil to form seeds).",
+      "simple_explanation": "Plants are classified into herbs (soft green stems), shrubs (hard stems branching near the base), and trees (tall, thick woody trunks). A plant has two main parts: the root system (taproot or fibrous roots that anchor the plant and absorb water/minerals) and the shoot system (stem carrying water up and food down, leaves making food by photosynthesis and releasing water vapour via transpiration, and flowers containing petals, sepals, stamens, and pistil to form seeds).",
       "real_world_analogy": "A coriander plant is a herb, a rose bush is a shrub, and a mango plant is a tree. In a hibiscus flower, the green sepals protect the bud while colourful petals attract bees for pollination.",
       "visual": {
         "scene": "c6-plant",
@@ -17188,7 +17188,7 @@
         ],
         "expected": "जड़"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (पौधों को जानिए) में पौधों को शाक (कोमल हरा तना), झाड़ी (नीचे से सख्त शाखाएँ) और वृक्ष (मोटा और ऊँचा तना) में बाँटा गया है। पौधे के मुख्य भाग हैं: जड़ें (मूसला या रेशेदार जड़) जो मिट्टी से पानी और खनिज सोखती हैं; तना जो पानी को ऊपर पहुँचाता है; पत्तियाँ जो प्रकाश संश्लेषण से भोजन बनाती हैं और वाष्पोत्सर्जन से पानी छोड़ती हैं; तथा फूल (बाह्यदल, पंखुड़ी, पुंकेसर, स्त्रीकेसर) जो बीज बनाते हैं।",
+      "simple_explanation": "पौधों को उनके तने और आकार के आधार पर शाक (कोमल हरा तना), झाड़ी (नीचे से सख्त शाखाएँ) और वृक्ष (मोटा और ऊँचा तना) में बाँटा गया है। पौधे के मुख्य भाग हैं: जड़ें (मूसला या रेशेदार जड़) जो मिट्टी से पानी और खनिज सोखती हैं; तना जो पानी को ऊपर पहुँचाता है; पत्तियाँ जो प्रकाश संश्लेषण से भोजन बनाती हैं और वाष्पोत्सर्जन से पानी छोड़ती हैं; तथा फूल (बाह्यदल, पंखुड़ी, पुंकेसर, स्त्रीकेसर) जो बीज बनाते हैं।",
       "real_world_analogy": "धनिया एक शाक है, गुलाब एक झाड़ी है और आम एक वृक्ष है। गुड़हल के फूल में हरी बाह्यदल कली की रक्षा करती हैं और रंगीन पंखुड़ियाँ मधुमक्खियों को आकर्षित करती हैं।",
       "visual": {
         "scene": "c6-plant",
@@ -17273,7 +17273,7 @@
         ],
         "expected": "respiration"
       },
-      "simple_explanation": "In NCERT Class 6 Science, all living organisms share seven key characteristics: (1) they need food for energy, (2) they grow in size over time, (3) they respire (breathe oxygen to release energy from food), (4) they respond to stimuli like light, heat, or touch, (5) they excrete waste from their body, (6) they reproduce to make young ones of their own kind, and (7) they show movement. Non-living things like stones or chairs do not show these life processes.",
+      "simple_explanation": "All living organisms share seven key characteristics: (1) they need food for energy, (2) they grow in size over time, (3) they respire (breathe oxygen to release energy from food), (4) they respond to stimuli like light, heat, or touch, (5) they excrete waste from their body, (6) they reproduce to make young ones of their own kind, and (7) they show movement. Non-living things like stones or chairs do not show these life processes.",
       "real_world_analogy": "When you touch a 'touch-me-not' (chhui-mui) plant, its leaves fold immediately (response to stimulus), and a tiny seed grows into a tall tree over years.",
       "visual": {
         "scene": "c6-compare",
@@ -17300,7 +17300,7 @@
         ],
         "expected": "श्वसन"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार सभी सजीवों में सात मुख्य लक्षण पाए जाते हैं: (1) उन्हें ऊर्जा के लिए भोजन चाहिए, (2) समय के साथ उनमें वृद्धि होती है, (3) वे श्वसन (साँस लेना) करते हैं, (4) प्रकाश, गर्मी या स्पर्श जैसे उद्दीपन के प्रति अनुक्रिया करते हैं, (5) शरीर से अपशिष्ट पदार्थ बाहर निकालते (उत्सर्जन) हैं, (6) अपने जैसे नए जीव उत्पन्न करते (प्रजनन) हैं, और (7) गति करते हैं। निर्जीव वस्तुओं में ये क्रियाएँ नहीं होतीं।",
+      "simple_explanation": "सभी सजीवों में सात मुख्य लक्षण पाए जाते हैं: (1) उन्हें ऊर्जा के लिए भोजन चाहिए, (2) समय के साथ उनमें वृद्धि होती है, (3) वे श्वसन (साँस लेना) करते हैं, (4) प्रकाश, गर्मी या स्पर्श जैसे उद्दीपन के प्रति अनुक्रिया करते हैं, (5) शरीर से अपशिष्ट पदार्थ बाहर निकालते (उत्सर्जन) हैं, (6) अपने जैसे नए जीव उत्पन्न करते (प्रजनन) हैं, और (7) गति करते हैं। निर्जीव वस्तुओं में ये क्रियाएँ नहीं होतीं।",
       "real_world_analogy": "छुई-मुई के पौधे की पत्तियों को छूने पर वे तुरंत सिकुड़ जाती हैं (उद्दीपन के प्रति अनुक्रिया), और एक छोटा-सा बीज धीरे-धीरे बढ़कर विशाल पेड़ बन जाता है।",
       "visual": {
         "scene": "c6-compare",
@@ -17400,7 +17400,7 @@
         ],
         "expected": "periodic"
       },
-      "simple_explanation": "NCERT Class 6 Science (Motion and Measurement of Distances) teaches why standard units matter: earlier people used handspan or cubit, which varied from person to person. Today the SI unit of length is the metre (1 m = 100 cm, 1 km = 1000 m). Always place the scale straight along the object and read from directly above to avoid parallax error. Objects show different motions: rectilinear (straight path), circular (fixed distance from a centre), and periodic (repeating after equal intervals of time).",
+      "simple_explanation": "Standard units matter in measurement because earlier people used handspan or cubit, which varied from person to person. Today the SI unit of length is the metre (1 m = 100 cm, 1 km = 1000 m). Always place the scale straight along the object and read from directly above to avoid parallax error. Objects show different motions: rectilinear (straight path), circular (fixed distance from a centre), and periodic (repeating after equal intervals of time).",
       "real_world_analogy": "A soldier marching on a straight road is rectilinear motion, a spinning bicycle wheel is circular motion, and the pendulum of a wall clock or a child on a swing is periodic motion.",
       "visual": {
         "scene": "c6-flow",
@@ -17426,7 +17426,7 @@
         ],
         "expected": "आवर्ती"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (गति एवं दूरियों का मापन) में बताया गया है कि पहले बालिश्त या कदम से मापने पर हर व्यक्ति के अनुसार अंतर आता था, इसलिए अब लंबाई का मानक SI मात्रक मीटर है (1 मीटर = 100 सेमी, 1 किमी = 1000 मीटर)। स्केल से मापते समय आँख को ठीक बिंदु के ऊपर रखना चाहिए। गति तीन प्रकार की होती है: सरल रेखीय (सीधी रेखा में), वर्तुल (केंद्र के चारों ओर गोल), और आवर्ती (निश्चित समय बाद दोहराना)।",
+      "simple_explanation": "अंतर आता था, इसलिए अब लंबाई का मानक SI मात्रक मीटर है (1 मीटर = 100 सेमी, 1 किमी = 1000 मीटर)। स्केल से मापते समय आँख को ठीक बिंदु के ऊपर रखना चाहिए। गति तीन प्रकार की होती है: सरल रेखीय (सीधी रेखा में), वर्तुल (केंद्र के चारों ओर गोल), और आवर्ती (निश्चित समय बाद दोहराना)।",
       "real_world_analogy": "सीधी सड़क पर परेड करते सैनिक सरल रेखीय गति, घूमता हुआ साइकिल का पहिया वर्तुल गति, और दीवार घड़ी का पेंडुलम या झूला आवर्ती गति के उदाहरण हैं।",
       "visual": {
         "scene": "c6-flow",
@@ -17525,7 +17525,7 @@
         ],
         "expected": "no"
       },
-      "simple_explanation": "In NCERT Class 6 Science (Electricity and Circuits), an electric cell produces electricity from chemicals stored inside it and has two terminals: positive (+) metal cap and negative (-) flat metal disc. Inside a bulb, a thin coiled wire called the filament glows when current passes through it. An electric circuit provides a complete closed path between the two terminals of the cell. A switch is a simple device that either breaks (opens) or completes (closes) the circuit.",
+      "simple_explanation": "An electric cell produces electricity from chemicals stored inside it and has two terminals: positive (+) metal cap and negative (-) flat metal disc. Inside a bulb, a thin coiled wire called the filament glows when current passes through it. An electric circuit provides a complete closed path between the two terminals of the cell. A switch is a simple device that either breaks (opens) or completes (closes) the circuit.",
       "real_world_analogy": "In a torch, two cells are connected positive-to-negative; sliding the switch touches the metal strips together, completing the closed circuit so the bulb lights up.",
       "visual": {
         "scene": "electric-circuit-symbols",
@@ -17545,7 +17545,7 @@
         ],
         "expected": "नहीं"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (विद्युत तथा परिपथ) के अनुसार विद्युत सेल में जमा रासायनिक पदार्थों से बिजली बनती है। सेल के दो टर्मिनल होते हैं: ऊपर की धातु की टोपी धन (+) टर्मिनल और नीचे की चपटी तश्तरी ऋण (-) टर्मिनल। बल्ब के अंदर एक पतला तार होता है जिसे तंतु (Filament) कहते हैं — धारा बहने पर यही चमकता है। विद्युत परिपथ सेल के दोनों टर्मिनलों के बीच पूरा बंद रास्ता होता है, और स्विच इस रास्ते को जोड़ने या तोड़ने का काम करता है।",
+      "simple_explanation": "विद्युत सेल में जमा रासायनिक पदार्थों से बिजली बनती है। सेल के दो टर्मिनल होते हैं: ऊपर की धातु की टोपी धन (+) टर्मिनल और नीचे की चपटी तश्तरी ऋण (-) टर्मिनल। बल्ब के अंदर एक पतला तार होता है जिसे तंतु (Filament) कहते हैं — धारा बहने पर यही चमकता है। विद्युत परिपथ सेल के दोनों टर्मिनलों के बीच पूरा बंद रास्ता होता है, और स्विच इस रास्ते को जोड़ने या तोड़ने का काम करता है।",
       "real_world_analogy": "टॉर्च में दो सेल धन से ऋण टर्मिनल जोड़कर रखे जाते हैं; स्विच ऑन करने पर परिपथ पूरा हो जाता है और बल्ब जल उठता है।",
       "visual": {
         "scene": "electric-circuit-symbols",
@@ -17623,7 +17623,7 @@
         ],
         "expected": "insulator"
       },
-      "simple_explanation": "NCERT Class 6 Science explains that materials which allow electric current to pass through them easily are called conductors — most metals like copper, aluminium, iron, and silver are good conductors. Materials that do not allow electric current to pass through them are called insulators — such as plastic, rubber, dry wood, glass, and air. Both are equally important: conductors carry electricity in wires, while insulators cover those wires and handles so we do not get an electric shock.",
+      "simple_explanation": "Materials that allow electric current to pass through them easily are called conductors — most metals like copper, aluminium, iron, and silver are good conductors. Materials that do not allow electric current to pass through them are called insulators — such as plastic, rubber, dry wood, glass, and air. Both are equally important: conductors carry electricity in wires, while insulators cover those wires and handles so we do not get an electric shock.",
       "real_world_analogy": "An electrician uses a screwdriver with a steel blade (conductor) and a plastic handle (insulator), and wears rubber gloves while repairing switches.",
       "visual": {
         "scene": "c6-compare",
@@ -17649,7 +17649,7 @@
         ],
         "expected": "विद्युत रोधक"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार जो पदार्थ अपने अंदर से विद्युत धारा को आसानी से गुजरने देते हैं, वे विद्युत चालक (Conductors) कहलाते हैं — जैसे ताँबा, एल्युमिनियम, लोहा और चाँदी। जो पदार्थ विद्युत धारा को नहीं गुजरने देते, वे विद्युत रोधक या कुचालक (Insulators) कहलाते हैं — जैसे प्लास्टिक, रबड़, सूखी लकड़ी, काँच और हवा। बिजली के तारों में अंदर चालक (ताँबा) होता है और बाहर सुरक्षा के लिए रोधक (प्लास्टिक) चढ़ा होता है।",
+      "simple_explanation": "जो पदार्थ अपने अंदर से विद्युत धारा को आसानी से गुजरने देते हैं, वे विद्युत चालक (Conductors) कहलाते हैं — जैसे ताँबा, एल्युमिनियम, लोहा और चाँदी। जो पदार्थ विद्युत धारा को नहीं गुजरने देते, वे विद्युत रोधक या कुचालक (Insulators) कहलाते हैं — जैसे प्लास्टिक, रबड़, सूखी लकड़ी, काँच और हवा। बिजली के तारों में अंदर चालक (ताँबा) होता है और बाहर सुरक्षा के लिए रोधक (प्लास्टिक) चढ़ा होता है।",
       "real_world_analogy": "बिजली मिस्त्री लोहे के पेचकस का उपयोग करते हैं जिसका हैंडल प्लास्टिक (विद्युत रोधक) का होता है, और करंट से बचने के लिए रबड़ के दस्ताने पहनते हैं।",
       "visual": {
         "scene": "c6-compare",
@@ -17744,7 +17744,7 @@
         ],
         "expected": "repel"
       },
-      "simple_explanation": "In NCERT Class 6 Science (Fun with Magnets), magnets come in different shapes like bar, horseshoe, cylindrical, and ball-ended magnets. Opposite poles attract (N attracts S) and like poles repel (N repels N). Magnets can lose their magnetic properties if they are heated strongly, hammered repeatedly, or dropped from a height. To store magnets safely, bar magnets should be kept in pairs with opposite poles on the same side and a piece of wood in between.",
+      "simple_explanation": "Magnets come in different shapes like bar, horseshoe, cylindrical, and ball-ended magnets. Opposite poles attract (N attracts S) and like poles repel (N repels N). Magnets can lose their magnetic properties if they are heated strongly, hammered repeatedly, or dropped from a height. To store magnets safely, bar magnets should be kept in pairs with opposite poles on the same side and a piece of wood in between.",
       "real_world_analogy": "A crane in a scrapyard uses a giant magnet to lift heavy iron scrap away from plastic waste, while refrigerator doors use magnet strips to stay shut.",
       "visual": {
         "scene": "c6-magnet",
@@ -17764,7 +17764,7 @@
         ],
         "expected": "प्रतिकर्षित"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान के अनुसार चुंबक छड़, नाल (घोड़े की नाल जैसे), बेलनाकार और गोलांत आकार के होते हैं। चुंबक के असमान ध्रुव आकर्षित और समान ध्रुव प्रतिकर्षित करते हैं। ध्यान रखें कि यदि चुंबक को आग में गर्म किया जाए, हथौड़े से पीटा जाए या ऊँचाई से गिराया जाए, तो उसका चुंबकत्व कम या नष्ट हो जाता है। इसलिए छड़ चुंबकों को जोड़े में (विपरीत ध्रुव आमने-सामने और बीच में लकड़ी रखकर) सुरक्षित रखा जाता है।",
+      "simple_explanation": "चुंबक छड़, नाल (घोड़े की नाल जैसे), बेलनाकार और गोलांत आकार के होते हैं। चुंबक के असमान ध्रुव आकर्षित और समान ध्रुव प्रतिकर्षित करते हैं। ध्यान रखें कि यदि चुंबक को आग में गर्म किया जाए, हथौड़े से पीटा जाए या ऊँचाई से गिराया जाए, तो उसका चुंबकत्व कम या नष्ट हो जाता है। इसलिए छड़ चुंबकों को जोड़े में (विपरीत ध्रुव आमने-सामने और बीच में लकड़ी रखकर) सुरक्षित रखा जाता है।",
       "real_world_analogy": "कबाड़खाने में बड़ी क्रेन चुंबक की मदद से लोहे के टुकड़ों को अलग करती है, और फ्रिज के दरवाज़े में लगी चुंबकीय पट्टी उसे अपने आप बंद रखती है।",
       "visual": {
         "scene": "c6-magnet",
@@ -17840,7 +17840,7 @@
         ],
         "expected": "rainwater harvesting"
       },
-      "simple_explanation": "In NCERT Class 6 Science (Water), most usable freshwater comes from rain, rivers, and groundwater, which is limited. Rainwater harvesting is a smart way to increase groundwater availability by collecting rainwater instead of letting it run off into drains. Two main methods are: (1) rooftop rainwater harvesting, where roof water is piped into a storage tank or underground recharge pit, and (2) roadside drains that let rainwater seep straight into the soil.",
+      "simple_explanation": "Most usable freshwater comes from rain, rivers, and groundwater, which is limited. Rainwater harvesting is a smart way to increase groundwater availability by collecting rainwater instead of letting it run off into drains. Two main methods are: (1) rooftop rainwater harvesting, where roof water is piped into a storage tank or underground recharge pit, and (2) roadside drains that let rainwater seep straight into the soil.",
       "real_world_analogy": "Many schools and houses connect their terrace drainpipes to an underground pit filled with gravel and sand so rainwater filters cleanly into the ground and keeps borewells from drying up.",
       "visual": {
         "scene": "c6-flow",
@@ -17865,7 +17865,7 @@
         ],
         "expected": "वर्षा जल संचयन"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (जल) के अनुसार पृथ्वी पर पीने योग्य मीठा पानी बहुत सीमित है और उसका बड़ा हिस्सा भूजल से मिलता है। बारिश के पानी को नालियों में बहकर बर्बाद होने से बचाने और ज़मीन के अंदर पहुँचाने की विधि को वर्षा जल संचयन (Rainwater Harvesting) कहते हैं। इसके दो मुख्य तरीके हैं: छत के बारिश के पानी को पाइप द्वारा टैंक या सोख्ता गड्ढे में भेजना, और सड़क के किनारों से पानी को सीधे मिट्टी में रिसने देना।",
+      "simple_explanation": "पृथ्वी पर पीने योग्य मीठा पानी बहुत सीमित है और उसका बड़ा हिस्सा भूजल से मिलता है। बारिश के पानी को नालियों में बहकर बर्बाद होने से बचाने और ज़मीन के अंदर पहुँचाने की विधि को वर्षा जल संचयन (Rainwater Harvesting) कहते हैं। इसके दो मुख्य तरीके हैं: छत के बारिश के पानी को पाइप द्वारा टैंक या सोख्ता गड्ढे में भेजना, और सड़क के किनारों से पानी को सीधे मिट्टी में रिसने देना।",
       "real_world_analogy": "कई स्कूलों में छत के पाइप को कंकड़-बालू से भरे गड्ढे से जोड़ा जाता है, जिससे बारिश का पानी छनकर भूजल स्तर बढ़ाता है और गर्मियों में हैंडपंप सूखते नहीं।",
       "visual": {
         "scene": "c6-flow",
@@ -17958,7 +17958,7 @@
         ],
         "expected": "wind"
       },
-      "simple_explanation": "According to NCERT Class 6 Science (Air Around Us), the thin blanket of air surrounding the Earth is called the atmosphere. Moving air is called wind. Air is present everywhere — even inside soil and dissolved in water! Soil organisms breathe air trapped between soil particles, and fish breathe oxygen dissolved in water using gills. Wind helps turn windmills to pump water or generate electricity, helps sailing boats move, and helps plants disperse seeds.",
+      "simple_explanation": "The thin blanket of air surrounding the Earth is called the atmosphere. Moving air is called wind. Air is present everywhere — even inside soil and dissolved in water! Soil organisms breathe air trapped between soil particles, and fish breathe oxygen dissolved in water using gills. Wind helps turn windmills to pump water or generate electricity, helps sailing boats move, and helps plants disperse seeds.",
       "real_world_analogy": "After heavy rain, earthworms come out of the soil because rainwater fills up the air spaces in the soil, making it hard for them to breathe underground.",
       "visual": {
         "scene": "c6-flow",
@@ -17983,7 +17983,7 @@
         ],
         "expected": "पवन"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (हमारे चारों ओर की वायु) के अनुसार पृथ्वी को घेरने वाली वायु की परत को वायुमंडल कहते हैं, और बहती हुई वायु को पवन कहते हैं। वायु हर जगह मौजूद है — मिट्टी के कणों के बीच भी और पानी में घुली हुई भी। मिट्टी के जीव ज़मीन के अंदर की हवा से और मछलियाँ पानी में घुली ऑक्सीजन से साँस लेती हैं। पवन पवनचक्की चलाकर बिजली बनाने, नाव चलाने, पक्षियों के उड़ने और बीजों के बिखरने में मदद करती है।",
+      "simple_explanation": "पृथ्वी को घेरने वाली वायु की परत को वायुमंडल कहते हैं, और बहती हुई वायु को पवन कहते हैं। वायु हर जगह मौजूद है — मिट्टी के कणों के बीच भी और पानी में घुली हुई भी। मिट्टी के जीव ज़मीन के अंदर की हवा से और मछलियाँ पानी में घुली ऑक्सीजन से साँस लेती हैं। पवन पवनचक्की चलाकर बिजली बनाने, नाव चलाने, पक्षियों के उड़ने और बीजों के बिखरने में मदद करती है।",
       "real_world_analogy": "तेज़ बारिश के बाद केंचुए ज़मीन से बाहर आ जाते हैं क्योंकि मिट्टी के खाली स्थानों में हवा की जगह पानी भर जाता है और उन्हें साँस लेने में दिक्कत होती है।",
       "visual": {
         "scene": "c6-flow",
@@ -18078,7 +18078,7 @@
         ],
         "expected": "redworms"
       },
-      "simple_explanation": "NCERT Class 6 Science (Garbage In, Garbage Out) teaches how to separate waste into two bins: green bins for biodegradable wet waste (vegetable peels, leftover food, dry leaves) and blue bins for recyclable dry waste (plastics, glass, metals). Wet waste can be turned into nutrient-rich manure using redworms — a process called vermicomposting. Since plastic does not rot and releases toxic fumes if burnt, we must follow the 3Rs: Reduce, Reuse, and Recycle.",
+      "simple_explanation": "Waste should be separated into two bins: green bins for biodegradable wet waste (vegetable peels, leftover food, dry leaves) and blue bins for recyclable dry waste (plastics, glass, metals). Wet waste can be turned into nutrient-rich manure using redworms — a process called vermicomposting. Since plastic does not rot and releases toxic fumes if burnt, we must follow the 3Rs: Reduce, Reuse, and Recycle.",
       "real_world_analogy": "Instead of throwing vegetable peels in plastic bags, putting them in a compost pit with redworms creates rich organic manure for plants while keeping the neighbourhood clean.",
       "visual": {
         "scene": "c6-flow",
@@ -18105,7 +18105,7 @@
         ],
         "expected": "लाल केंचुए"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (कचरा: संग्रहण एवं निपटान) में कचरे को दो अलग डिब्बों में रखने की सीख दी गई है: हरे डिब्बे में गलने वाला गीला कचरा (सब्ज़ी-फलों के छिलके, सूखे पत्ते) और नीले डिब्बे में पुनर्चक्रण योग्य सूखा कचरा (प्लास्टिक, काँच, धातु)। गीले कचरे को लाल केंचुओं की मदद से खाद में बदलने को वर्मीकंपोस्टिंग कहते हैं। प्लास्टिक सड़ता नहीं है और जलाने पर ज़हरीला धुआँ छोड़ता है, इसलिए हमें कम उपयोग, पुनः उपयोग और पुनर्चक्रण अपनाना चाहिए।",
+      "simple_explanation": "कचरे को दो अलग डिब्बों में रखना चाहिए: हरे डिब्बे में गलने वाला गीला कचरा (सब्ज़ी-फलों के छिलके, सूखे पत्ते) और नीले डिब्बे में पुनर्चक्रण योग्य सूखा कचरा (प्लास्टिक, काँच, धातु)। गीले कचरे को लाल केंचुओं की मदद से खाद में बदलने को वर्मीकंपोस्टिंग कहते हैं। प्लास्टिक सड़ता नहीं है और जलाने पर ज़हरीला धुआँ छोड़ता है, इसलिए हमें कम उपयोग, पुनः उपयोग और पुनर्चक्रण अपनाना चाहिए।",
       "real_world_analogy": "रसोई के छिलकों को पॉलिथीन में फेंकने के बजाय गड्ढे में लाल केंचुओं के साथ डालने से कुछ ही हफ़्तों में पौधों के लिए बेहतरीन खाद बन जाती है।",
       "visual": {
         "scene": "c6-flow",
@@ -18208,7 +18208,7 @@
         ],
         "expected": "jute"
       },
-      "simple_explanation": "In NCERT Class 6 Science (Fibre to Fabric), all clothes are made of fabrics, fabrics are made from yarns, and yarns are made by twisting thin strands called fibres. Natural fibres come from plants (cotton from cotton bolls, jute from the stem of the jute plant) and animals (wool from sheep/goat hair, silk from silkworm cocoons). Synthetic fibres like polyester, nylon, and acrylic are made from chemicals. Making yarn from fibres is spinning (using a takli or charkha), and interlocking two sets of yarns makes fabric (weaving).",
+      "simple_explanation": "All clothes are made of fabrics, fabrics are made from yarns, and yarns are made by twisting thin strands called fibres. Natural fibres come from plants (cotton from cotton bolls, jute from the stem of the jute plant) and animals (wool from sheep/goat hair, silk from silkworm cocoons). Synthetic fibres like polyester, nylon, and acrylic are made from chemicals. Making yarn from fibres is spinning (using a takli or charkha), and interlocking two sets of yarns makes fabric (weaving).",
       "real_world_analogy": "Cotton grows well in black soil and warm climate, while jute grows in the rainy season in West Bengal, Bihar, and Assam to make gunny bags and mats.",
       "visual": {
         "scene": "c6-flow",
@@ -18233,7 +18233,7 @@
         ],
         "expected": "जूट"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (तंतु से वस्त्र तक) के अनुसार कपड़े तागों (धागों) से बुने जाते हैं और तागे पतले तंतुओं से बनते हैं। प्राकृतिक तंतु पौधों (कपास से रुई, पटसन के तने से जूट) और जंतुओं (भेड़ से ऊन, रेशम कीट के कोकून से रेशम) से मिलते हैं, जबकि नायलॉन और पॉलिएस्टर मानव-निर्मित संश्लेषित तंतु हैं। रेशों से तागा बनाने की प्रक्रिया कताई (तकली या चरखे से) कहलाती है, और दो तागों को आपस में व्यवस्थित कर कपड़ा बनाने को बुनाई कहते हैं।",
+      "simple_explanation": "कपड़े तागों (धागों) से बुने जाते हैं और तागे पतले तंतुओं से बनते हैं। प्राकृतिक तंतु पौधों (कपास से रुई, पटसन के तने से जूट) और जंतुओं (भेड़ से ऊन, रेशम कीट के कोकून से रेशम) से मिलते हैं, जबकि नायलॉन और पॉलिएस्टर मानव-निर्मित संश्लेषित तंतु हैं। रेशों से तागा बनाने की प्रक्रिया कताई (तकली या चरखे से) कहलाती है, और दो तागों को आपस में व्यवस्थित कर कपड़ा बनाने को बुनाई कहते हैं।",
       "real_world_analogy": "कपास काली मिट्टी और गर्म जलवायु में उगता है, जबकि जूट (पटसन) बारिश के मौसम में बिहार, असम और पश्चिम बंगाल में उगाया जाता है जिससे बोरे और रस्सियाँ बनती हैं।",
       "visual": {
         "scene": "c6-flow",
@@ -18329,7 +18329,7 @@
         ],
         "expected": "hinge"
       },
-      "simple_explanation": "NCERT Class 6 Science (Body Movements) explains that we can bend our body only at places where two or more bones meet — called joints. There are four main types: (1) Ball-and-socket joint (shoulder and hip) allows rotation in all directions; (2) Pivotal joint (neck and head) lets us turn left/right and nod; (3) Hinge joint (elbow and knee) allows back-and-forth movement in one direction like a door hinge; (4) Fixed joints (upper jaw and skull bones) do not move at all. Muscles always work in pairs by contracting and relaxing to pull bones.",
+      "simple_explanation": "We can bend our body only at places where two or more bones meet — called joints. There are four main types: (1) Ball-and-socket joint (shoulder and hip) allows rotation in all directions; (2) Pivotal joint (neck and head) lets us turn left/right and nod; (3) Hinge joint (elbow and knee) allows back-and-forth movement in one direction like a door hinge; (4) Fixed joints (upper jaw and skull bones) do not move at all. Muscles always work in pairs by contracting and relaxing to pull bones.",
       "real_world_analogy": "Try swinging your whole arm in a circle at the shoulder (ball-and-socket joint), then bend your elbow (hinge joint) — notice the elbow only bends one way.",
       "visual": {
         "scene": "c6-flow",
@@ -18355,7 +18355,7 @@
         ],
         "expected": "कब्जा संधि"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 विज्ञान (शरीर में गति) के अनुसार हम शरीर को केवल उन्हीं स्थानों से मोड़ सकते हैं जहाँ हड्डियाँ आपस में जुड़ती हैं, जिन्हें संधि (Joint) कहते हैं। चार प्रमुख संधियाँ हैं: (1) कंदुक-खल्लिका संधि (कंधा और कूल्हा) जो चारों ओर घूमने देती है; (2) धुराग्र संधि (गर्दन) जो सिर को दाएँ-बाएँ और ऊपर-नीचे घुमाती है; (3) हिंज या कब्जा संधि (कोहनी और घुटना) जो दरवाज़े की तरह एक ही दिशा में मुड़ती है; और (4) अचल संधि (ऊपरी जबड़ा और खोपड़ी) जो बिल्कुल नहीं हिलती।",
+      "simple_explanation": "हम शरीर को केवल उन्हीं स्थानों से मोड़ सकते हैं जहाँ हड्डियाँ आपस में जुड़ती हैं, जिन्हें संधि (Joint) कहते हैं। चार प्रमुख संधियाँ हैं: (1) कंदुक-खल्लिका संधि (कंधा और कूल्हा) जो चारों ओर घूमने देती है; (2) धुराग्र संधि (गर्दन) जो सिर को दाएँ-बाएँ और ऊपर-नीचे घुमाती है; (3) हिंज या कब्जा संधि (कोहनी और घुटना) जो दरवाज़े की तरह एक ही दिशा में मुड़ती है; और (4) अचल संधि (ऊपरी जबड़ा और खोपड़ी) जो बिल्कुल नहीं हिलती।",
       "real_world_analogy": "अपना हाथ कंधे से गोल घुमाकर देखें (कंदुक-खल्लिका संधि) और फिर कोहनी को मोड़ें (कब्जा संधि) — कोहनी केवल एक तरफ ही मुड़ेगी।",
       "visual": {
         "scene": "c6-flow",
@@ -18447,7 +18447,7 @@
         ],
         "expected": "0"
       },
-      "simple_explanation": "In NCERT Class 6 Maths (Whole Numbers), the counting numbers 1, 2, 3, 4... are called Natural Numbers. When we include 0 with them, we get Whole Numbers: 0, 1, 2, 3, 4... Every natural number is a whole number, and 0 is the smallest whole number. Adding 1 to any whole number gives its successor (next number), while subtracting 1 gives its predecessor (previous number) — note that 0 has no whole-number predecessor.",
+      "simple_explanation": "The counting numbers 1, 2, 3, 4... are called Natural Numbers. When we include 0 with them, we get Whole Numbers: 0, 1, 2, 3, 4... Every natural number is a whole number, and 0 is the smallest whole number. Adding 1 to any whole number gives its successor (next number), while subtracting 1 gives its predecessor (previous number) — note that 0 has no whole-number predecessor.",
       "real_world_analogy": "On a number line starting at 0, jumping 1 step to the right from 24 gives its successor 25, and jumping 1 step to the left gives its predecessor 23.",
       "visual": {
         "scene": "c6-numline",
@@ -18475,7 +18475,7 @@
         ],
         "expected": "0"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित (पूर्ण संख्याएँ) के अनुसार गिनती की संख्याएँ 1, 2, 3, 4... प्राकृत संख्याएँ (Natural Numbers) कहलाती हैं। जब इनमें शून्य (0) को भी मिला लिया जाता है, तो 0, 1, 2, 3, 4... पूर्ण संख्याएँ (Whole Numbers) बनती हैं। सबसे छोटी पूर्ण संख्या 0 है। किसी संख्या में 1 जोड़ने पर उसका परवर्ती (अगली संख्या) और 1 घटाने पर पूर्ववर्ती (पिछली संख्या) प्राप्त होता है।",
+      "simple_explanation": "गिनती की संख्याएँ 1, 2, 3, 4... प्राकृत संख्याएँ (Natural Numbers) कहलाती हैं। जब इनमें शून्य (0) को भी मिला लिया जाता है, तो 0, 1, 2, 3, 4... पूर्ण संख्याएँ (Whole Numbers) बनती हैं। सबसे छोटी पूर्ण संख्या 0 है। किसी संख्या में 1 जोड़ने पर उसका परवर्ती (अगली संख्या) और 1 घटाने पर पूर्ववर्ती (पिछली संख्या) प्राप्त होता है।",
       "real_world_analogy": "संख्या रेखा पर 24 से एक कदम दाईं ओर जाने पर परवर्ती 25 मिलता है और एक कदम बाईं ओर जाने पर पूर्ववर्ती 23 मिलता है।",
       "visual": {
         "scene": "c6-numline",
@@ -18581,7 +18581,7 @@
         ],
         "expected": "2"
       },
-      "simple_explanation": "NCERT Class 6 Maths (Basic Geometrical Ideas) introduces the building blocks of geometry. A point marks an exact position with no length or width. A line segment is the shortest path between two fixed endpoints. Extending a line segment endlessly in both directions makes a line, while starting at one fixed point and going endlessly in one direction makes a ray. A closed figure made entirely of line segments is called a polygon (like a triangle or quadrilateral).",
+      "simple_explanation": "Geometry starts with simple building blocks. A point marks an exact position with no length or width. A line segment is the shortest path between two fixed endpoints. Extending a line segment endlessly in both directions makes a line, while starting at one fixed point and going endlessly in one direction makes a ray. A closed figure made entirely of line segments is called a polygon (like a triangle or quadrilateral).",
       "real_world_analogy": "A sharp pencil dot on paper is a point, the edge of a textbook is a line segment (2 endpoints), and a beam of light from a torch is a ray (1 starting point).",
       "visual": {
         "scene": "c6-flow",
@@ -18606,7 +18606,7 @@
         ],
         "expected": "2"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित (आधारभूत ज्यामितीय अवधारणाएँ) में ज्यामिति की मूल इकाइयाँ बताई गई हैं। बिंदु (Point) एक सटीक स्थिति दिखाता है जिसकी कोई लंबाई-चौड़ाई नहीं होती। दो निश्चित बिंदुओं को मिलाने वाला सबसे छोटा रास्ता रेखाखंड (Line Segment) कहलाता है। दोनों ओर अनंत तक बढ़ने वाली आकृति रेखा (Line) है, और एक बिंदु से शुरू होकर एक दिशा में अनंत तक जाने वाली आकृति किरण (Ray) है। केवल रेखाखंडों से बनी बंद आकृति बहुभुज कहलाती है।",
+      "simple_explanation": "ज्यामिति की शुरुआत मूल इकाइयों से होती है। बिंदु (Point) एक सटीक स्थिति दिखाता है जिसकी कोई लंबाई-चौड़ाई नहीं होती। दो निश्चित बिंदुओं को मिलाने वाला सबसे छोटा रास्ता रेखाखंड (Line Segment) कहलाता है। दोनों ओर अनंत तक बढ़ने वाली आकृति रेखा (Line) है, और एक बिंदु से शुरू होकर एक दिशा में अनंत तक जाने वाली आकृति किरण (Ray) है। केवल रेखाखंडों से बनी बंद आकृति बहुभुज कहलाती है।",
       "real_world_analogy": "कागज़ पर पेंसिल की नोक से बना निशान बिंदु है, किताब का किनारा रेखाखंड (2 अंत-बिंदु) है, और टॉर्च से निकलती रोशनी किरण (1 प्रारंभिक बिंदु) जैसी है।",
       "visual": {
         "scene": "c6-flow",
@@ -18701,7 +18701,7 @@
         ],
         "expected": "acute"
       },
-      "simple_explanation": "In NCERT Class 6 Maths (Understanding Elementary Shapes), we measure angles in degrees (°) using a protractor. One full revolution is 360°, half a turn is a 180° straight angle, and one-quarter turn is a 90° right angle. Angles smaller than 90° are acute angles; angles between 90° and 180° are obtuse angles; and angles larger than 180° (but less than 360°) are reflex angles. Two lines intersecting at 90° are called perpendicular lines.",
+      "simple_explanation": "We measure angles in degrees (°) using a protractor. One full revolution is 360°, half a turn is a 180° straight angle, and one-quarter turn is a 90° right angle. Angles smaller than 90° are acute angles; angles between 90° and 180° are obtuse angles; and angles larger than 180° (but less than 360°) are reflex angles. Two lines intersecting at 90° are called perpendicular lines.",
       "real_world_analogy": "Look at a wall clock: at 3 o'clock the hands form a 90° right angle (1/4 turn), at 2 o'clock an acute angle, at 4 o'clock an obtuse angle, and at 6 o'clock a 180° straight angle.",
       "visual": {
         "scene": "c6-angles",
@@ -18723,7 +18723,7 @@
         ],
         "expected": "न्यूनकोण"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित (प्रारंभिक आकारों को समझना) के अनुसार कोणों को चाँदे (Protractor) से डिग्री (°) में मापा जाता है। एक पूरा चक्कर 360° (संपूर्ण कोण), आधा चक्कर 180° (ऋजुकोण) और चौथाई चक्कर 90° (समकोण) होता है। 90° से छोटे कोण को न्यूनकोण, 90° से 180° के बीच के कोण को अधिककोण और 180° से बड़े कोण को प्रतिवर्ती कोण कहते हैं। 90° पर काटने वाली दो रेखाएँ लंब रेखाएँ कहलाती हैं।",
+      "simple_explanation": "कोणों को चाँदे (Protractor) से डिग्री (°) में मापा जाता है। एक पूरा चक्कर 360° (संपूर्ण कोण), आधा चक्कर 180° (ऋजुकोण) और चौथाई चक्कर 90° (समकोण) होता है। 90° से छोटे कोण को न्यूनकोण, 90° से 180° के बीच के कोण को अधिककोण और 180° से बड़े कोण को प्रतिवर्ती कोण कहते हैं। 90° पर काटने वाली दो रेखाएँ लंब रेखाएँ कहलाती हैं।",
       "real_world_analogy": "दीवार घड़ी में 3 बजे सुइयाँ 90° का समकोण बनाती हैं, 2 बजे न्यूनकोण, 4 बजे अधिककोण और 6 बजे 180° का ऋजुकोण बनाती हैं।",
       "visual": {
         "scene": "c6-angles",
@@ -18805,7 +18805,7 @@
         ],
         "expected": "equilateral"
       },
-      "simple_explanation": "NCERT Class 6 Maths classifies polygons by sides: a 3-sided polygon is a triangle and a 4-sided polygon is a quadrilateral. By sides, triangles are Equilateral (all 3 sides equal), Isosceles (2 sides equal), or Scalene (all 3 different). By angles, triangles are Acute-angled, Right-angled (one 90° angle), or Obtuse-angled. Common quadrilaterals include Rectangle (opposite sides equal, four 90° angles), Square (all sides equal, four 90° angles), Parallelogram, Rhombus, and Trapezium.",
+      "simple_explanation": "Polygons are classified by sides: a 3-sided polygon is a triangle and a 4-sided polygon is a quadrilateral. By sides, triangles are Equilateral (all 3 sides equal), Isosceles (2 sides equal), or Scalene (all 3 different). By angles, triangles are Acute-angled, Right-angled (one 90° angle), or Obtuse-angled. Common quadrilaterals include Rectangle (opposite sides equal, four 90° angles), Square (all sides equal, four 90° angles), Parallelogram, Rhombus, and Trapezium.",
       "real_world_analogy": "A samosa or yield road sign is shaped like a triangle, while a classroom blackboard is a rectangle and a chessboard is a square (both are quadrilaterals).",
       "visual": {
         "scene": "c6-triangle",
@@ -18826,7 +18826,7 @@
         ],
         "expected": "समबाहु"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार 3 भुजाओं का बहुभुज त्रिभुज और 4 भुजाओं का बहुभुज चतुर्भुज कहलाता है। भुजाओं के आधार पर त्रिभुज तीन प्रकार के होते हैं: समबाहु (तीनों भुजाएँ बराबर), समद्विबाहु (2 भुजाएँ बराबर) और विषमबाहु (तीनों अलग)। कोणों के आधार पर न्यूनकोण, समकोण (एक कोण 90°) और अधिककोण त्रिभुज होते हैं। प्रमुख चतुर्भुज हैं: आयत, वर्ग, समांतर चतुर्भुज, समचतुर्भुज और समलंब।",
+      "simple_explanation": "3 भुजाओं का बहुभुज त्रिभुज और 4 भुजाओं का बहुभुज चतुर्भुज कहलाता है। भुजाओं के आधार पर त्रिभुज तीन प्रकार के होते हैं: समबाहु (तीनों भुजाएँ बराबर), समद्विबाहु (2 भुजाएँ बराबर) और विषमबाहु (तीनों अलग)। कोणों के आधार पर न्यूनकोण, समकोण (एक कोण 90°) और अधिककोण त्रिभुज होते हैं। प्रमुख चतुर्भुज हैं: आयत, वर्ग, समांतर चतुर्भुज, समचतुर्भुज और समलंब।",
       "real_world_analogy": "सड़क का त्रिकोणीय संकेत समबाहु त्रिभुज जैसा होता है, क्लासरूम का ब्लैकबोर्ड आयत है और शतरंज का बोर्ड वर्ग (चतुर्भुज) होता है।",
       "visual": {
         "scene": "c6-triangle",
@@ -18908,7 +18908,7 @@
         ],
         "expected": "10"
       },
-      "simple_explanation": "In NCERT Class 6 Maths, a circle is a closed curve where every point on the edge is at the exact same distance from a fixed centre point. The fixed distance from the centre to the boundary is the radius (r). A line segment joining any two points on the circle is a chord, and a chord passing through the centre is the diameter (d = 2 × r) — the longest chord. The total length around the circle is its circumference, and part of the boundary is an arc.",
+      "simple_explanation": "A circle is a closed curve where every point on the edge is at the exact same distance from a fixed centre point. The fixed distance from the centre to the boundary is the radius (r). A line segment joining any two points on the circle is a chord, and a chord passing through the centre is the diameter (d = 2 × r) — the longest chord. The total length around the circle is its circumference, and part of the boundary is an arc.",
       "real_world_analogy": "If a bicycle wheel has a radius of 20 cm from the axle (centre) to the tyre edge, its full diameter across the wheel is 2 × 20 = 40 cm.",
       "visual": {
         "scene": "circle-area-circumference",
@@ -18930,7 +18930,7 @@
         ],
         "expected": "10"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित के अनुसार वृत्त वह बंद वक्र है जिसकी सीमा (परिधि) पर स्थित हर बिंदु केंद्र से बराबर दूरी पर होता है। केंद्र से परिधि तक की दूरी त्रिज्या (r) कहलाती है। वृत्त के किन्हीं दो बिंदुओं को मिलाने वाला रेखाखंड जीवा (Chord) होता है, और केंद्र से होकर जाने वाली सबसे बड़ी जीवा व्यास (d = 2 × r) कहलाती है। वृत्त के चारों ओर की पूरी लंबाई उसकी परिधि और परिधि का कोई छोटा हिस्सा चाप (Arc) कहलाता है।",
+      "simple_explanation": "वृत्त वह बंद वक्र है जिसकी सीमा (परिधि) पर स्थित हर बिंदु केंद्र से बराबर दूरी पर होता है। केंद्र से परिधि तक की दूरी त्रिज्या (r) कहलाती है। वृत्त के किन्हीं दो बिंदुओं को मिलाने वाला रेखाखंड जीवा (Chord) होता है, और केंद्र से होकर जाने वाली सबसे बड़ी जीवा व्यास (d = 2 × r) कहलाती है। वृत्त के चारों ओर की पूरी लंबाई उसकी परिधि और परिधि का कोई छोटा हिस्सा चाप (Arc) कहलाता है।",
       "real_world_analogy": "यदि साइकिल के पहिये की त्रिज्या केंद्र से टायर तक 20 सेमी है, तो पहिये का पूरा व्यास 2 × 20 = 40 सेमी होगा।",
       "visual": {
         "scene": "circle-area-circumference",
@@ -19012,7 +19012,7 @@
         ],
         "expected": "40"
       },
-      "simple_explanation": "NCERT Class 6 Maths (Data Handling) explains how to collect, organize, and read information. Raw data is first arranged in a table using tally marks, where four vertical lines crossed by a fifth diagonal line represent a bundle of 5. A pictograph uses pictures or symbols with a clear scale to represent data visually. A bar graph uses uniform-width vertical or horizontal bars of different heights/lengths to compare numbers quickly at a glance.",
+      "simple_explanation": "Data handling helps us collect, organize, and read information. Raw data is first arranged in a table using tally marks, where four vertical lines crossed by a fifth diagonal line represent a bundle of 5. A pictograph uses pictures or symbols with a clear scale to represent data visually. A bar graph uses uniform-width vertical or horizontal bars of different heights/lengths to compare numbers quickly at a glance.",
       "real_world_analogy": "In a class survey of favourite fruits, if 1 apple symbol stands for 5 students, then 4 symbols quickly tell you 4 × 5 = 20 students chose apples.",
       "visual": {
         "scene": "c6-bar",
@@ -19046,7 +19046,7 @@
         ],
         "expected": "40"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित (आँकड़ों का प्रबंधन) में सूचनाओं को व्यवस्थित करने और पढ़ने के तरीके बताए गए हैं। पहले आँकड़ों को मिलान चिह्नों (Tally Marks) से सारणी में लिखते हैं, जहाँ 4 खड़ी रेखाओं को 5वीं तिरछी रेखा से काटकर 5 का समूह बनाया जाता है। चित्रालेख (Pictograph) में चित्रों व पैमाने से जानकारी दिखाई जाती है, और दंड आलेख (Bar Graph) में समान चौड़ाई के स्तंभों की ऊँचाई से संख्याओं की तुरंत तुलना होती है।",
+      "simple_explanation": "आँकड़ों का प्रबंधन सूचनाओं को व्यवस्थित करने और पढ़ने का तरीका है। पहले आँकड़ों को मिलान चिह्नों (Tally Marks) से सारणी में लिखते हैं, जहाँ 4 खड़ी रेखाओं को 5वीं तिरछी रेखा से काटकर 5 का समूह बनाया जाता है। चित्रालेख (Pictograph) में चित्रों व पैमाने से जानकारी दिखाई जाती है, और दंड आलेख (Bar Graph) में समान चौड़ाई के स्तंभों की ऊँचाई से संख्याओं की तुरंत तुलना होती है।",
       "real_world_analogy": "यदि किसी चित्रालेख में 1 सेब का चित्र = 5 छात्र है, तो 4 चित्र देखते ही पता चल जाता है कि 4 × 5 = 20 छात्रों को सेब पसंद है।",
       "visual": {
         "scene": "c6-bar",
@@ -19166,7 +19166,7 @@
         ],
         "expected": "24"
       },
-      "simple_explanation": "In NCERT Class 6 Maths (Mensuration), perimeter is the length of the outer boundary of a closed shape. Key perimeter formulas are: Rectangle = 2 × (length + breadth), Square = 4 × side, and Equilateral Triangle = 3 × side. Area is the amount of surface enclosed inside a shape, measured in square units. On squared grid paper, count full squares as 1, half squares as 1/2, and use Area of Rectangle = length × breadth, Area of Square = side × side.",
+      "simple_explanation": "Perimeter is the length of the outer boundary of a closed shape. Key perimeter formulas are: Rectangle = 2 × (length + breadth), Square = 4 × side, and Equilateral Triangle = 3 × side. Area is the amount of surface enclosed inside a shape, measured in square units. On squared grid paper, count full squares as 1, half squares as 1/2, and use Area of Rectangle = length × breadth, Area of Square = side × side.",
       "real_world_analogy": "A square field of side 6 m has a boundary length (Perimeter) of 4 × 6 = 24 m, and a floor surface (Area) of 6 × 6 = 36 square metres.",
       "visual": {
         "scene": "c6-rect",
@@ -19188,7 +19188,7 @@
         ],
         "expected": "24"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित (क्षेत्रमिति) के अनुसार किसी बंद आकृति की बाहरी सीमा की कुल लंबाई परिमाप होती है। मुख्य सूत्र हैं: आयत का परिमाप = 2 × (लंबाई + चौड़ाई), वर्ग का परिमाप = 4 × भुजा, और समबाहु त्रिभुज का परिमाप = 3 × भुजा। आकृति के अंदर घिरी सतह क्षेत्रफल कहलाती है, जिसे वर्ग इकाई में मापते हैं: आयत का क्षेत्रफल = लंबाई × चौड़ाई और वर्ग का क्षेत्रफल = भुजा × भुजा।",
+      "simple_explanation": "किसी बंद आकृति की बाहरी सीमा की कुल लंबाई परिमाप होती है। मुख्य सूत्र हैं: आयत का परिमाप = 2 × (लंबाई + चौड़ाई), वर्ग का परिमाप = 4 × भुजा, और समबाहु त्रिभुज का परिमाप = 3 × भुजा। आकृति के अंदर घिरी सतह क्षेत्रफल कहलाती है, जिसे वर्ग इकाई में मापते हैं: आयत का क्षेत्रफल = लंबाई × चौड़ाई और वर्ग का क्षेत्रफल = भुजा × भुजा।",
       "real_world_analogy": "6 मीटर भुजा वाले वर्गाकार खेत के चारों ओर बाड़ लगाने के लिए परिमाप = 4 × 6 = 24 मीटर और अंदर फसल बोने का क्षेत्रफल = 6 × 6 = 36 वर्ग मीटर होगा।",
       "visual": {
         "scene": "c6-rect",
@@ -19270,7 +19270,7 @@
         ],
         "expected": "15n"
       },
-      "simple_explanation": "NCERT Class 6 Maths (Algebra) introduces variables using letters like x, y, n, or l. A variable does not have a fixed value — it can stand for different numbers depending on the situation, whereas fixed numbers like 2, 10, or 15 are called constants. Using variables, we can write general rules and formulas for patterns, perimeter, and everyday word problems concisely.",
+      "simple_explanation": "In algebra, variables are represented using letters like x, y, n, or l. A variable does not have a fixed value — it can stand for different numbers depending on the situation, whereas fixed numbers like 2, 10, or 15 are called constants. Using variables, we can write general rules and formulas for patterns, perimeter, and everyday word problems concisely.",
       "real_world_analogy": "To make 1 letter L with matchsticks you need 2 sticks, for 2 Ls you need 4 sticks, and for n Ls you need 2n sticks. Similarly, if 1 notebook costs ₹15, n notebooks cost ₹15n.",
       "visual": {
         "scene": "c6-numline",
@@ -19296,7 +19296,7 @@
         ],
         "expected": "15n"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित (बीजगणित) में x, y, n या l जैसे अक्षरों का उपयोग करके चर (Variables) सिखाए जाते हैं। चर का मान स्थिर नहीं होता — यह स्थिति के अनुसार अलग-अलग संख्याओं का मान ले सकता है, जबकि 2, 10 या 15 जैसी निश्चित संख्याएँ अचर (Constants) कहलाती हैं। चर की मदद से हम पैटर्न, परिमाप और रोज़मर्रा के सवालों के सामान्य नियम व सूत्र आसानी से लिख सकते हैं।",
+      "simple_explanation": "बीजगणित में x, y, n या l जैसे अक्षरों से चर (Variables) दिखाए जाते हैं। चर का मान स्थिर नहीं होता — यह स्थिति के अनुसार अलग-अलग संख्याओं का मान ले सकता है, जबकि 2, 10 या 15 जैसी निश्चित संख्याएँ अचर (Constants) कहलाती हैं। चर की मदद से हम पैटर्न, परिमाप और रोज़मर्रा के सवालों के सामान्य नियम व सूत्र आसानी से लिख सकते हैं।",
       "real_world_analogy": "माचिस की तीलियों से 1 अक्षर L बनाने में 2 तीलियाँ और n अक्षर L बनाने में 2n तीलियाँ लगती हैं। इसी तरह 1 कॉपी ₹15 की है तो n कॉपियाँ ₹15n की होंगी।",
       "visual": {
         "scene": "c6-numline",
@@ -19389,7 +19389,7 @@
         ],
         "expected": "4"
       },
-      "simple_explanation": "In NCERT Class 6 Maths (Symmetry), a figure has line symmetry if there is a fold line (line of symmetry) along which one half folds onto and covers the other half completely. Shapes can have zero, one, two, or many lines of symmetry: an isosceles triangle has 1, a rectangle has 2, an equilateral triangle has 3, a square has 4, and a circle has countless (infinite) lines of symmetry. Symmetry is closely linked to mirror reflection.",
+      "simple_explanation": "A figure has line symmetry if there is a fold line (line of symmetry) along which one half folds onto and covers the other half completely. Shapes can have zero, one, two, or many lines of symmetry: an isosceles triangle has 1, a rectangle has 2, an equilateral triangle has 3, a square has 4, and a circle has countless (infinite) lines of symmetry. Symmetry is closely linked to mirror reflection.",
       "real_world_analogy": "Fold a rectangular sheet of paper vertically or horizontally down the middle and both halves match exactly (2 lines of symmetry), but folding along a diagonal does not match!",
       "visual": {
         "scene": "c6-symmetry",
@@ -19409,7 +19409,7 @@
         ],
         "expected": "4"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित (सममिति) के अनुसार यदि किसी आकृति को एक रेखा से मोड़ने पर उसका एक आधा हिस्सा दूसरे आधे हिस्से को बिल्कुल पूरा ढक ले, तो उस रेखा को सममिति की रेखा (Line of Symmetry) कहते हैं। अलग-अलग आकृतियों में सममिति रेखाएँ अलग होती हैं: समद्विबाहु त्रिभुज में 1, आयत में 2, समबाहु त्रिभुज में 3, वर्ग में 4 और वृत्त में अनगिनत सममिति रेखाएँ होती हैं।",
+      "simple_explanation": "यदि किसी आकृति को एक रेखा से मोड़ने पर उसका एक आधा हिस्सा दूसरे आधे हिस्से को बिल्कुल पूरा ढक ले, तो उस रेखा को सममिति की रेखा (Line of Symmetry) कहते हैं। अलग-अलग आकृतियों में सममिति रेखाएँ अलग होती हैं: समद्विबाहु त्रिभुज में 1, आयत में 2, समबाहु त्रिभुज में 3, वर्ग में 4 और वृत्त में अनगिनत सममिति रेखाएँ होती हैं।",
       "real_world_analogy": "कागज़ की आयताकार शीट को बीच से लंबाई या चौड़ाई में मोड़ने पर दोनों हिस्से बराबर ढकते हैं (2 सममिति रेखाएँ), लेकिन तिरछे (विकर्ण से) मोड़ने पर नहीं ढकते।",
       "visual": {
         "scene": "c6-symmetry",
@@ -19487,7 +19487,7 @@
         ],
         "expected": "compass"
       },
-      "simple_explanation": "NCERT Class 6 Maths (Practical Geometry) teaches accurate drawing using geometry box tools: a ruler for straight lines and measuring length, a compass for drawing circles and equal arcs, a divider for comparing lengths, set squares for parallel/perpendicular lines, and a protractor for measuring or drawing angles from 0° to 180°. Using just a ruler and compass, you can construct perpendicular bisectors, copies of line segments, and angle bisectors.",
+      "simple_explanation": "Accurate geometric drawing uses geometry box tools: a ruler for straight lines and measuring length, a compass for drawing circles and equal arcs, a divider for comparing lengths, set squares for parallel/perpendicular lines, and a protractor for measuring or drawing angles from 0° to 180°. Using just a ruler and compass, you can construct perpendicular bisectors, copies of line segments, and angle bisectors.",
       "real_world_analogy": "To divide a 60° angle into two exact 30° halves without a protractor, keep the compass tip at the vertex and draw intersecting arcs from both arms.",
       "visual": {
         "scene": "c6-flow",
@@ -19512,7 +19512,7 @@
         ],
         "expected": "परकार"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित (प्रायोगिक ज्यामिति) में ज्यामिति बॉक्स के उपकरणों से सटीक रचना करना सिखाया जाता है: रूलर (स्केल) से सीधी रेखा व लंबाई मापना, परकार (Compass) से वृत्त व बराबर चाप खींचना, डिवाइडर से लंबाई की तुलना, सेट स्क्वेयर से लंब व समांतर रेखाएँ खींचना, और चाँदे (Protractor) से 0° से 180° तक कोण मापना व बनाना। केवल स्केल और परकार से कोण व रेखाखंड का समद्विभाजन किया जा सकता है।",
+      "simple_explanation": "ज्यामिति बॉक्स के उपकरणों से सटीक रचना की जाती है: रूलर (स्केल) से सीधी रेखा व लंबाई मापना, परकार (Compass) से वृत्त व बराबर चाप खींचना, डिवाइडर से लंबाई की तुलना, सेट स्क्वेयर से लंब व समांतर रेखाएँ खींचना, और चाँदे (Protractor) से 0° से 180° तक कोण मापना व बनाना। केवल स्केल और परकार से कोण व रेखाखंड का समद्विभाजन किया जा सकता है।",
       "real_world_analogy": "बिना चाँदे के 60° के कोण को ठीक दो बराबर 30°-30° भागों में बाँटने के लिए परकार की नोक को शीर्ष पर रखकर दोनों भुजाओं से काटते हुए चाप लगाते हैं।",
       "visual": {
         "scene": "c6-flow",
@@ -19604,7 +19604,7 @@
         ],
         "expected": "0.75"
       },
-      "simple_explanation": "In NCERT Class 6 Maths (Decimals), decimals help express parts smaller than 1 in tenths (1/10 = 0.1), hundredths (1/100 = 0.01), and thousandths (1/1000 = 0.001). They are used every day in money (100 paise = ₹1, so 1 paisa = ₹0.01), length (100 cm = 1 m, so 1 cm = 0.01 m), and weight (1000 g = 1 kg). Always align the decimal points vertically one below the other before adding or subtracting decimals.",
+      "simple_explanation": "Decimals help express parts smaller than 1 in tenths (1/10 = 0.1), hundredths (1/100 = 0.01), and thousandths (1/1000 = 0.001). They are used every day in money (100 paise = ₹1, so 1 paisa = ₹0.01), length (100 cm = 1 m, so 1 cm = 0.01 m), and weight (1000 g = 1 kg). Always align the decimal points vertically one below the other before adding or subtracting decimals.",
       "real_world_analogy": "To add ₹12.50 and ₹4.75, write the decimal points strictly one below the other and add column by column to get ₹17.25.",
       "visual": {
         "scene": "c6-numline",
@@ -19632,7 +19632,7 @@
         ],
         "expected": "0.75"
       },
-      "simple_explanation": "एनसीईआरटी कक्षा 6 गणित (दशमलव) के अनुसार दशमलव संख्याएँ 1 से छोटे भागों को दिखाती हैं: दशमलव बिंदु के बाद पहला स्थान दशांश (1/10 = 0.1), दूसरा शतांश (1/100 = 0.01) और तीसरा सहस्रांश (1/1000 = 0.001) होता है। इनका उपयोग रोज़मर्रा के जीवन में रुपये-पैसे (100 पैसे = ₹1, इसलिए 75 पैसे = ₹0.75), लंबाई (100 सेमी = 1 मीटर) और वज़न (1000 ग्राम = 1 किग्रा) में होता है। जोड़ते या घटाते समय दशमलव बिंदुओं को एक सीध में रखना ज़रूरी है।",
+      "simple_explanation": "दशमलव संख्याएँ 1 से छोटे भागों को दिखाती हैं: दशमलव बिंदु के बाद पहला स्थान दशांश (1/10 = 0.1), दूसरा शतांश (1/100 = 0.01) और तीसरा सहस्रांश (1/1000 = 0.001) होता है। इनका उपयोग रोज़मर्रा के जीवन में रुपये-पैसे (100 पैसे = ₹1, इसलिए 75 पैसे = ₹0.75), लंबाई (100 सेमी = 1 मीटर) और वज़न (1000 ग्राम = 1 किग्रा) में होता है। जोड़ते या घटाते समय दशमलव बिंदुओं को एक सीध में रखना ज़रूरी है।",
       "real_world_analogy": "₹12.50 और ₹4.75 को जोड़ने के लिए दोनों के दशमलव बिंदुओं को ठीक एक-दूसरे के नीचे लिखकर जोड़ें — सही उत्तर ₹17.25 मिलेगा।",
       "visual": {
         "scene": "c6-numline",
