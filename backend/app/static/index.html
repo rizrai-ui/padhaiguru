@@ -227,7 +227,7 @@ const TXT = {
       nosr:'या ब्राउझरमध्ये आवाज ओळखला जात नाही. Chrome वापरा किंवा टाइप करा.',offline:'सर्व्हरशी संपर्क होऊ शकला नाही.',switching:'ब्राउझर माइकवर स्विच करत आहे.'}
 };
 const store = {get:k=>{try{return localStorage.getItem(k)}catch{return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
-let health = null, lang = store.get('lang') || 'hi', cls = +(store.get('cls') || 8);
+let health = null, lang = store.get('lang') || 'hi', cls = 6;
 let answer = null, audio = null, mode = null, rate = 1, pace = 'normal', ttsTimer = null, lastSegs = [], lastLang = 'en', curSegs = [], curLang = 'en', curIdx = 0, resumeAt = null, answerSegs = [], cache = {}, speakId = 0, stopFn = null, listening = false;
 const t = k => (TXT[lang] || TXT.en)[k] || TXT.en[k];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -899,7 +899,7 @@ const READY_LANGS = ['hi', 'en'];
 async function init() {
   if (!READY_LANGS.includes(lang)) lang = 'hi';
   $('lang').innerHTML = READY_LANGS.map(c => `<option value="${c}">${NATIVE[c] || c}</option>`).join('');
-  $('cls').innerHTML = [6, 7, 8, 9, 10].map(n => `<option value="${n}">Class ${n}</option>`).join('');
+  $('cls').innerHTML = '<option value="6">Class 6</option>';
   $('lang').value = lang; $('cls').value = cls;
   $('lang').onchange = e => {
     if (!READY_LANGS.includes(e.target.value)) { $('lang').value = lang; return; }

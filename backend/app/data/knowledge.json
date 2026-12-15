@@ -15751,5 +15751,2027 @@
         "latex": "\\text{Area} = \\frac{1}{2} \\times b \\times h"
       }
     }
+  },
+  {
+    "id": "food-where-does-it-come-from",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "food",
+      "herbivore",
+      "carnivore",
+      "omnivore",
+      "bhojan",
+      "shakahari",
+      "mansahari",
+      "sarvahari",
+      "शाकाहारी",
+      "मांसाहारी",
+      "सर्वाहारी",
+      "भोजन"
+    ],
+    "en": {
+      "topic": "Food: Herbivores, Carnivores, Omnivores",
+      "explanation": "Animals are grouped by what they eat. Herbivores eat only plants, carnivores eat other animals, and omnivores eat both plants and animals.",
+      "example": "A cow eats grass (herbivore), a lion eats deer (carnivore), and a crow or human eats both grains and meat (omnivore).",
+      "key_takeaway": "Herbivores = plants only, Carnivores = animals only, Omnivores = both.",
+      "quiz": {
+        "question": "What do we call animals that eat both plants and animals?",
+        "answer": "omnivores",
+        "accept": [
+          "omnivore",
+          "omnivores",
+          "sarvahari",
+          "सर्वाहारी"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "भोजन: शाकाहारी, मांसाहारी और सर्वाहारी",
+      "explanation": "भोजन के आधार पर जंतुओं को तीन भागों में बाँटा जाता है। शाकाहारी केवल पौधे खाते हैं, मांसाहारी दूसरे जंतुओं को खाते हैं, और सर्वाहारी पौधे व जंतु दोनों खाते हैं।",
+      "example": "गाय केवल घास खाती है (शाकाहारी), शेर हिरण खाता है (मांसाहारी), और कौवा या मनुष्य दोनों खाते हैं (सर्वाहारी)।",
+      "key_takeaway": "शाकाहारी = केवल पौधे, मांसाहारी = केवल मांस, सर्वाहारी = दोनों।",
+      "quiz": {
+        "question": "जो जंतु पौधे और जंतु दोनों खाते हैं, उन्हें क्या कहते हैं?",
+        "answer": "सर्वाहारी",
+        "accept": [
+          "सर्वाहारी",
+          "sarvahari",
+          "omnivores",
+          "omnivore"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಆಹಾರ: ಸಸ್ಯಾಹಾರಿ, ಮಾಂಸಾಹಾರಿ, ಸರ್ವಹಾರಿ",
+      "explanation": "Animals are grouped by what they eat. Herbivores eat only plants, carnivores eat other animals, and omnivores eat both plants and animals.",
+      "example": "A cow eats grass (herbivore), a lion eats deer (carnivore), and a crow or human eats both grains and meat (omnivore).",
+      "key_takeaway": "Herbivores = plants only, Carnivores = animals only, Omnivores = both.",
+      "quiz": {
+        "question": "What do we call animals that eat both plants and animals?",
+        "answer": "omnivores",
+        "accept": [
+          "omnivore",
+          "omnivores",
+          "sarvahari",
+          "सर्वाहारी"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "अन्न: शाकाहारी, मांसाहारी आणि सर्वभक्षी",
+      "explanation": "भोजन के आधार पर जंतुओं को तीन भागों में बाँटा जाता है। शाकाहारी केवल पौधे खाते हैं, मांसाहारी दूसरे जंतुओं को खाते हैं, और सर्वाहारी पौधे व जंतु दोनों खाते हैं।",
+      "example": "गाय केवल घास खाती है (शाकाहारी), शेर हिरण खाता है (मांसाहारी), और कौवा या मनुष्य दोनों खाते हैं (सर्वाहारी)।",
+      "key_takeaway": "शाकाहारी = केवल पौधे, मांसाहारी = केवल मांस, सर्वाहारी = दोनों।",
+      "quiz": {
+        "question": "जो जंतु पौधे और जंतु दोनों खाते हैं, उन्हें क्या कहते हैं?",
+        "answer": "सर्वाहारी",
+        "accept": [
+          "सर्वाहारी",
+          "sarvahari",
+          "omnivores",
+          "omnivore"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sorting-materials-into-groups",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "sorting",
+      "materials",
+      "soluble",
+      "insoluble",
+      "lustre",
+      "padarth",
+      "ghulansheel",
+      "viley",
+      "aviley",
+      "विलेय",
+      "अविलेय",
+      "पदार्थ"
+    ],
+    "en": {
+      "topic": "Sorting Materials: Soluble & Insoluble",
+      "explanation": "Materials are grouped by properties like shine (lustre), hardness, transparency, and solubility. Substances that dissolve completely in water are called soluble.",
+      "example": "Sugar and salt dissolve in water (soluble), while sand and chalk powder settle down (insoluble).",
+      "key_takeaway": "Soluble substances dissolve in water; insoluble ones do not.",
+      "quiz": {
+        "question": "Is salt soluble or insoluble in water?",
+        "answer": "soluble",
+        "accept": [
+          "soluble",
+          "yes",
+          "dissolves",
+          "viley",
+          "विलेय",
+          "घुलनशील"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "वस्तुओं के समूह बनाना: विलेय और अविलेय",
+      "explanation": "पदार्थों को उनकी चमक, कठोरता, पारदर्शिता और पानी में घुलने के गुण के आधार पर बाँटा जाता है। जो पदार्थ पानी में पूरी तरह घुल जाते हैं, उन्हें विलेय कहते हैं।",
+      "example": "नमक और चीनी पानी में घुल जाते हैं (विलेय), जबकि रेत और चॉक का चूरा पानी में नहीं घुलते (अविलेय)।",
+      "key_takeaway": "विलेय पदार्थ पानी में घुल जाते हैं; अविलेय पदार्थ नहीं घुलते।",
+      "quiz": {
+        "question": "क्या नमक पानी में विलेय है या अविलेय?",
+        "answer": "विलेय",
+        "accept": [
+          "विलेय",
+          "घुलनशील",
+          "viley",
+          "soluble"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ವಸ್ತುಗಳ ವರ್ಗೀಕರಣ",
+      "explanation": "Materials are grouped by properties like shine (lustre), hardness, transparency, and solubility. Substances that dissolve completely in water are called soluble.",
+      "example": "Sugar and salt dissolve in water (soluble), while sand and chalk powder settle down (insoluble).",
+      "key_takeaway": "Soluble substances dissolve in water; insoluble ones do not.",
+      "quiz": {
+        "question": "Is salt soluble or insoluble in water?",
+        "answer": "soluble",
+        "accept": [
+          "soluble",
+          "yes",
+          "dissolves",
+          "viley",
+          "विलेय",
+          "घुलनशील"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "वस्तूंचे गट करणे",
+      "explanation": "पदार्थों को उनकी चमक, कठोरता, पारदर्शिता और पानी में घुलने के गुण के आधार पर बाँटा जाता है। जो पदार्थ पानी में पूरी तरह घुल जाते हैं, उन्हें विलेय कहते हैं।",
+      "example": "नमक और चीनी पानी में घुल जाते हैं (विलेय), जबकि रेत और चॉक का चूरा पानी में नहीं घुलते (अविलेय)।",
+      "key_takeaway": "विलेय पदार्थ पानी में घुल जाते हैं; अविलेय पदार्थ नहीं घुलते।",
+      "quiz": {
+        "question": "क्या नमक पानी में विलेय है या अविलेय?",
+        "answer": "विलेय",
+        "accept": [
+          "विलेय",
+          "घुलनशील",
+          "viley",
+          "soluble"
+        ]
+      }
+    }
+  },
+  {
+    "id": "changes-around-us",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "changes",
+      "reversible",
+      "irreversible",
+      "parivartan",
+      "utkramaniya",
+      "परिवर्तन",
+      "उत्क्रमणीय",
+      "अनुत्क्रमणीय"
+    ],
+    "en": {
+      "topic": "Changes Around Us: Reversible & Irreversible",
+      "explanation": "A reversible change can go back to its original form, while an irreversible change cannot be undone once it happens.",
+      "example": "Melting ice into water or folding a paper airplane is reversible, while burning paper or baking a roti is irreversible.",
+      "key_takeaway": "Reversible changes can be undone; irreversible changes are permanent.",
+      "quiz": {
+        "question": "Is burning a piece of paper a reversible or irreversible change?",
+        "answer": "irreversible",
+        "accept": [
+          "irreversible",
+          "no",
+          "permanent",
+          "अनुत्क्रमणीय"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "हमारे चारों ओर के परिवर्तन",
+      "explanation": "वे परिवर्तन जिन्हें वापस पहली स्थिति में लाया जा सकता है, उत्क्रमणीय (reversible) कहलाते हैं। जिन्हें वापस नहीं बदला जा सकता, वे अनुत्क्रमणीय (irreversible) कहलाते हैं।",
+      "example": "बर्फ का पानी बनना या कागज़ की नाव बनाना उत्क्रमणीय है, लेकिन कागज़ का जलना या दूध से दही बनना अनुत्क्रमणीय है।",
+      "key_takeaway": "उत्क्रमणीय परिवर्तन वापस बदल सकते हैं; अनुत्क्रमणीय परिवर्तन स्थायी होते हैं।",
+      "quiz": {
+        "question": "कागज़ का जलना उत्क्रमणीय परिवर्तन है या अनुत्क्रमणीय?",
+        "answer": "अनुत्क्रमणीय",
+        "accept": [
+          "अनुत्क्रमणीय",
+          "irreversible",
+          "nahi"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ನಮ್ಮ ಸುತ್ತಲಿನ ಬದಲಾವಣೆಗಳು",
+      "explanation": "A reversible change can go back to its original form, while an irreversible change cannot be undone once it happens.",
+      "example": "Melting ice into water or folding a paper airplane is reversible, while burning paper or baking a roti is irreversible.",
+      "key_takeaway": "Reversible changes can be undone; irreversible changes are permanent.",
+      "quiz": {
+        "question": "Is burning a piece of paper a reversible or irreversible change?",
+        "answer": "irreversible",
+        "accept": [
+          "irreversible",
+          "no",
+          "permanent",
+          "अनुत्क्रमणीय"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "आपल्या सभोवतालचे बदल",
+      "explanation": "वे परिवर्तन जिन्हें वापस पहली स्थिति में लाया जा सकता है, उत्क्रमणीय (reversible) कहलाते हैं। जिन्हें वापस नहीं बदला जा सकता, वे अनुत्क्रमणीय (irreversible) कहलाते हैं।",
+      "example": "बर्फ का पानी बनना या कागज़ की नाव बनाना उत्क्रमणीय है, लेकिन कागज़ का जलना या दूध से दही बनना अनुत्क्रमणीय है।",
+      "key_takeaway": "उत्क्रमणीय परिवर्तन वापस बदल सकते हैं; अनुत्क्रमणीय परिवर्तन स्थायी होते हैं।",
+      "quiz": {
+        "question": "कागज़ का जलना उत्क्रमणीय परिवर्तन है या अनुत्क्रमणीय?",
+        "answer": "अनुत्क्रमणीय",
+        "accept": [
+          "अनुत्क्रमणीय",
+          "irreversible",
+          "nahi"
+        ]
+      }
+    }
+  },
+  {
+    "id": "getting-to-know-plants",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "plants",
+      "root",
+      "stem",
+      "leaf",
+      "flower",
+      "paudhe",
+      "jad",
+      "tana",
+      "patti",
+      "phool",
+      "पौधे",
+      "जड़",
+      "तना",
+      "पत्ती",
+      "फूल"
+    ],
+    "en": {
+      "topic": "Getting to Know Plants (Parts of a Plant)",
+      "explanation": "A plant has two main systems: roots below the soil that absorb water and minerals, and the shoot above (stem, leaves, flowers) that supports the plant and makes food.",
+      "example": "In a mustard or hibiscus plant, taproots hold the soil, the stem carries water up, leaves make food, and flowers form seeds.",
+      "key_takeaway": "Roots absorb water; stem transports it; leaves make food; flowers make seeds.",
+      "quiz": {
+        "question": "Which part of the plant absorbs water and minerals from the soil?",
+        "answer": "roots",
+        "accept": [
+          "root",
+          "roots",
+          "jad",
+          "जड़",
+          "जड़ें"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "पौधों को जानिए (पौधे के भाग)",
+      "explanation": "पौधे के मुख्य भाग जड़, तना, पत्ती और फूल होते हैं। जड़ें मिट्टी से पानी और खनिज सोखती हैं, तना उन्हें ऊपर ले जाता है, और पत्तियाँ भोजन बनाती हैं।",
+      "example": "सरसों या गुड़हल के पौधे में मूसला जड़ मिट्टी को पकड़ती है, तना पानी पहुँचाता है और फूल से बीज बनते हैं।",
+      "key_takeaway": "जड़ पानी सोखती है, तना ऊपर ले जाता है, पत्ती भोजन बनाती है और फूल बीज बनाता है।",
+      "quiz": {
+        "question": "पौधे का कौन-सा भाग मिट्टी से पानी और खनिज सोखता है?",
+        "answer": "जड़",
+        "accept": [
+          "जड़",
+          "जड़ें",
+          "jad",
+          "root",
+          "roots"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಸಸ್ಯಗಳನ್ನು ತಿಳಿಯುವುದು",
+      "explanation": "A plant has two main systems: roots below the soil that absorb water and minerals, and the shoot above (stem, leaves, flowers) that supports the plant and makes food.",
+      "example": "In a mustard or hibiscus plant, taproots hold the soil, the stem carries water up, leaves make food, and flowers form seeds.",
+      "key_takeaway": "Roots absorb water; stem transports it; leaves make food; flowers make seeds.",
+      "quiz": {
+        "question": "Which part of the plant absorbs water and minerals from the soil?",
+        "answer": "roots",
+        "accept": [
+          "root",
+          "roots",
+          "jad",
+          "जड़",
+          "जड़ें"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "वनस्पतींची ओळख",
+      "explanation": "पौधे के मुख्य भाग जड़, तना, पत्ती और फूल होते हैं। जड़ें मिट्टी से पानी और खनिज सोखती हैं, तना उन्हें ऊपर ले जाता है, और पत्तियाँ भोजन बनाती हैं।",
+      "example": "सरसों या गुड़हल के पौधे में मूसला जड़ मिट्टी को पकड़ती है, तना पानी पहुँचाता है और फूल से बीज बनते हैं।",
+      "key_takeaway": "जड़ पानी सोखती है, तना ऊपर ले जाता है, पत्ती भोजन बनाती है और फूल बीज बनाता है।",
+      "quiz": {
+        "question": "पौधे का कौन-सा भाग मिट्टी से पानी और खनिज सोखता है?",
+        "answer": "जड़",
+        "accept": [
+          "जड़",
+          "जड़ें",
+          "jad",
+          "root",
+          "roots"
+        ]
+      }
+    }
+  },
+  {
+    "id": "living-organisms-characteristics",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "living",
+      "nonliving",
+      "sajeev",
+      "nirjeev",
+      "breathing",
+      "growth",
+      "reproduction",
+      "सजीव",
+      "निर्जीव",
+      "श्वसन"
+    ],
+    "en": {
+      "topic": "Living vs Non-Living Things",
+      "explanation": "Living organisms need food, grow, respire (breathe), respond to stimuli, excrete waste, reproduce, and show movement.",
+      "example": "A puppy grows into a dog and breathes air, while a wooden table or stone never grows or reproduces.",
+      "key_takeaway": "Living things grow, breathe, eat, respond, and reproduce; non-living things do not.",
+      "quiz": {
+        "question": "Name one process that all living things do to get energy from food.",
+        "answer": "respiration",
+        "accept": [
+          "respiration",
+          "breathing",
+          "respire",
+          "breathe",
+          "shwasan",
+          "श्वसन",
+          "साँस"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "सजीव और निर्जीव की विशेषताएँ",
+      "explanation": "सजीव वस्तुओं को भोजन की आवश्यकता होती है, वे बढ़ती हैं, श्वसन (साँस लेना) करती हैं, उद्दीपन के प्रति अनुक्रिया करती हैं और प्रजनन करती हैं।",
+      "example": "एक छोटा पौधा बड़ा होकर पेड़ बनता है और एक पिल्ला बड़ा होकर कुत्ता बनता है, जबकि पत्थर या मेज़ कभी नहीं बढ़ते।",
+      "key_takeaway": "सजीव बढ़ते हैं, साँस लेते हैं और प्रजनन करते हैं; निर्जीव नहीं।",
+      "quiz": {
+        "question": "सजीव भोजन से ऊर्जा पाने के लिए कौन-सी क्रिया करते हैं?",
+        "answer": "श्वसन",
+        "accept": [
+          "श्वसन",
+          "साँस",
+          "सांस",
+          "respiration",
+          "breathing"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಜೀವಿಗಳು ಮತ್ತು ನಿರ್ಜೀವ ವಸ್ತುಗಳು",
+      "explanation": "Living organisms need food, grow, respire (breathe), respond to stimuli, excrete waste, reproduce, and show movement.",
+      "example": "A puppy grows into a dog and breathes air, while a wooden table or stone never grows or reproduces.",
+      "key_takeaway": "Living things grow, breathe, eat, respond, and reproduce; non-living things do not.",
+      "quiz": {
+        "question": "Name one process that all living things do to get energy from food.",
+        "answer": "respiration",
+        "accept": [
+          "respiration",
+          "breathing",
+          "respire",
+          "breathe",
+          "shwasan",
+          "श्वसन",
+          "साँस"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "सजीव आणि निर्जीव",
+      "explanation": "सजीव वस्तुओं को भोजन की आवश्यकता होती है, वे बढ़ती हैं, श्वसन (साँस लेना) करती हैं, उद्दीपन के प्रति अनुक्रिया करती हैं और प्रजनन करती हैं।",
+      "example": "एक छोटा पौधा बड़ा होकर पेड़ बनता है और एक पिल्ला बड़ा होकर कुत्ता बनता है, जबकि पत्थर या मेज़ कभी नहीं बढ़ते।",
+      "key_takeaway": "सजीव बढ़ते हैं, साँस लेते हैं और प्रजनन करते हैं; निर्जीव नहीं।",
+      "quiz": {
+        "question": "सजीव भोजन से ऊर्जा पाने के लिए कौन-सी क्रिया करते हैं?",
+        "answer": "श्वसन",
+        "accept": [
+          "श्वसन",
+          "साँस",
+          "सांस",
+          "respiration",
+          "breathing"
+        ]
+      }
+    }
+  },
+  {
+    "id": "motion-and-measurement",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "measurement",
+      "motion",
+      "rectilinear",
+      "circular",
+      "periodic",
+      "gati",
+      "mapan",
+      "metre",
+      "गति",
+      "मापन",
+      "दूरी"
+    ],
+    "en": {
+      "topic": "Motion and Measurement of Distances",
+      "explanation": "The standard SI unit of length is the metre (m). Objects move in different ways: straight line (rectilinear), round (circular), or repeating (periodic).",
+      "example": "A car on a straight road shows rectilinear motion, a fan blade shows circular motion, and a swing shows periodic motion.",
+      "key_takeaway": "SI unit of length = metre; motion can be rectilinear, circular, or periodic.",
+      "quiz": {
+        "question": "What type of motion does a child on a playground swing show?",
+        "answer": "periodic",
+        "accept": [
+          "periodic",
+          "periodic motion",
+          "aavarti",
+          "आवर्ती"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "गति एवं दूरियों का मापन",
+      "explanation": "लंबाई का मानक मात्रक (SI unit) मीटर है। गति तीन प्रमुख प्रकार की होती है: सरल रेखीय (सीधी रेखा), वर्तुल (गोल घूमना) और आवर्ती (बार-बार दोहराना)।",
+      "example": "सीधी सड़क पर चलती कार सरल रेखीय गति, चलता पंखा वर्तुल गति, और झूला आवर्ती गति का उदाहरण है।",
+      "key_takeaway": "लंबाई का मानक मात्रक मीटर है; गति सरल रेखीय, वर्तुल या आवर्ती हो सकती है।",
+      "quiz": {
+        "question": "झूले की गति किस प्रकार की गति है?",
+        "answer": "आवर्ती",
+        "accept": [
+          "आवर्ती",
+          "आवर्ती गति",
+          "periodic"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಚಲನೆ ಮತ್ತು ದೂರಗಳ ಅಳತೆ",
+      "explanation": "The standard SI unit of length is the metre (m). Objects move in different ways: straight line (rectilinear), round (circular), or repeating (periodic).",
+      "example": "A car on a straight road shows rectilinear motion, a fan blade shows circular motion, and a swing shows periodic motion.",
+      "key_takeaway": "SI unit of length = metre; motion can be rectilinear, circular, or periodic.",
+      "quiz": {
+        "question": "What type of motion does a child on a playground swing show?",
+        "answer": "periodic",
+        "accept": [
+          "periodic",
+          "periodic motion",
+          "aavarti",
+          "आवर्ती"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "गती आणि अंतराचे मापन",
+      "explanation": "लंबाई का मानक मात्रक (SI unit) मीटर है। गति तीन प्रमुख प्रकार की होती है: सरल रेखीय (सीधी रेखा), वर्तुल (गोल घूमना) और आवर्ती (बार-बार दोहराना)।",
+      "example": "सीधी सड़क पर चलती कार सरल रेखीय गति, चलता पंखा वर्तुल गति, और झूला आवर्ती गति का उदाहरण है।",
+      "key_takeaway": "लंबाई का मानक मात्रक मीटर है; गति सरल रेखीय, वर्तुल या आवर्ती हो सकती है।",
+      "quiz": {
+        "question": "झूले की गति किस प्रकार की गति है?",
+        "answer": "आवर्ती",
+        "accept": [
+          "आवर्ती",
+          "आवर्ती गति",
+          "periodic"
+        ]
+      }
+    }
+  },
+  {
+    "id": "electricity-and-circuits",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "electricity",
+      "circuit",
+      "bulb",
+      "cell",
+      "switch",
+      "vidyut",
+      "paripath",
+      "bijli",
+      "विद्युत",
+      "परिपथ",
+      "बल्ब",
+      "सेल"
+    ],
+    "en": {
+      "topic": "Electricity and Circuits",
+      "explanation": "An electric circuit is a complete closed path from the positive terminal of a cell, through a bulb and switch, back to the negative terminal.",
+      "example": "In a torch, sliding the switch closes the circuit so electric current flows and the bulb glows.",
+      "key_takeaway": "Current flows only in a closed circuit; an open switch breaks the path.",
+      "quiz": {
+        "question": "Will a torch bulb glow if the electric circuit is open or broken?",
+        "answer": "no",
+        "accept": [
+          "no",
+          "will not glow",
+          "nahi",
+          "नहीं"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "विद्युत तथा परिपथ",
+      "explanation": "विद्युत परिपथ वह पूरा बंद रास्ता है जिसमें विद्युत सेल के धन टर्मिनल से बल्ब और स्विच से होते हुए ऋण टर्मिनल तक धारा बहती है।",
+      "example": "टॉर्च का स्विच ऑन करने पर परिपथ पूरा (बंद) हो जाता है और बल्ब जल उठता है।",
+      "key_takeaway": "विद्युत धारा केवल पूरे (बंद) परिपथ में बहती है; टूटे परिपथ में बल्ब नहीं जलता।",
+      "quiz": {
+        "question": "क्या टूटे या खुले परिपथ में बल्ब जलेगा?",
+        "answer": "नहीं",
+        "accept": [
+          "नहीं",
+          "nahi",
+          "no"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ವಿದ್ಯುತ್ ಮತ್ತು ಮಂಡಲಗಳು",
+      "explanation": "An electric circuit is a complete closed path from the positive terminal of a cell, through a bulb and switch, back to the negative terminal.",
+      "example": "In a torch, sliding the switch closes the circuit so electric current flows and the bulb glows.",
+      "key_takeaway": "Current flows only in a closed circuit; an open switch breaks the path.",
+      "quiz": {
+        "question": "Will a torch bulb glow if the electric circuit is open or broken?",
+        "answer": "no",
+        "accept": [
+          "no",
+          "will not glow",
+          "nahi",
+          "नहीं"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "विद्युत आणि परिपथ",
+      "explanation": "विद्युत परिपथ वह पूरा बंद रास्ता है जिसमें विद्युत सेल के धन टर्मिनल से बल्ब और स्विच से होते हुए ऋण टर्मिनल तक धारा बहती है।",
+      "example": "टॉर्च का स्विच ऑन करने पर परिपथ पूरा (बंद) हो जाता है और बल्ब जल उठता है।",
+      "key_takeaway": "विद्युत धारा केवल पूरे (बंद) परिपथ में बहती है; टूटे परिपथ में बल्ब नहीं जलता।",
+      "quiz": {
+        "question": "क्या टूटे या खुले परिपथ में बल्ब जलेगा?",
+        "answer": "नहीं",
+        "accept": [
+          "नहीं",
+          "nahi",
+          "no"
+        ]
+      }
+    }
+  },
+  {
+    "id": "conductors-and-insulators",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "conductor",
+      "insulator",
+      "vidyut",
+      "chalak",
+      "rodhak",
+      "plastic",
+      "copper",
+      "विद्युत चालक",
+      "विद्युत रोधक"
+    ],
+    "en": {
+      "topic": "Conductors and Insulators",
+      "explanation": "Materials that allow electric current to pass through them are conductors, while materials that block electric current are insulators.",
+      "example": "Copper wire and iron keys are conductors; plastic wire covers and rubber gloves are insulators that keep us safe.",
+      "key_takeaway": "Metals like copper are conductors; plastic, wood, and rubber are insulators.",
+      "quiz": {
+        "question": "Is plastic a conductor or an insulator of electricity?",
+        "answer": "insulator",
+        "accept": [
+          "insulator",
+          "rodhak",
+          "कुचालक",
+          "विद्युत रोधक"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "विद्युत चालक तथा विद्युत रोधक",
+      "explanation": "जो पदार्थ अपने अंदर से विद्युत धारा को आसानी से बहने देते हैं, वे विद्युत चालक कहलाते हैं। जो धारा को रोकते हैं, वे विद्युत रोधक (कुचालक) कहलाते हैं।",
+      "example": "ताँबे का तार और लोहा विद्युत चालक हैं, जबकि प्लास्टिक, लकड़ी और रबड़ विद्युत रोधक हैं जो हमें करंट से बचाते हैं।",
+      "key_takeaway": "धातुएँ विद्युत चालक होती हैं; प्लास्टिक, लकड़ी और रबड़ विद्युत रोधक हैं।",
+      "quiz": {
+        "question": "प्लास्टिक विद्युत चालक है या विद्युत रोधक?",
+        "answer": "विद्युत रोधक",
+        "accept": [
+          "विद्युत रोधक",
+          "रोधक",
+          "कुचालक",
+          "insulator"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ವಿದ್ಯುತ್ ವಾಹಕಗಳು ಮತ್ತು ಅವಾಹಕಗಳು",
+      "explanation": "Materials that allow electric current to pass through them are conductors, while materials that block electric current are insulators.",
+      "example": "Copper wire and iron keys are conductors; plastic wire covers and rubber gloves are insulators that keep us safe.",
+      "key_takeaway": "Metals like copper are conductors; plastic, wood, and rubber are insulators.",
+      "quiz": {
+        "question": "Is plastic a conductor or an insulator of electricity?",
+        "answer": "insulator",
+        "accept": [
+          "insulator",
+          "rodhak",
+          "कुचालक",
+          "विद्युत रोधक"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "विद्युत वाहक आणि निरोधक",
+      "explanation": "जो पदार्थ अपने अंदर से विद्युत धारा को आसानी से बहने देते हैं, वे विद्युत चालक कहलाते हैं। जो धारा को रोकते हैं, वे विद्युत रोधक (कुचालक) कहलाते हैं।",
+      "example": "ताँबे का तार और लोहा विद्युत चालक हैं, जबकि प्लास्टिक, लकड़ी और रबड़ विद्युत रोधक हैं जो हमें करंट से बचाते हैं।",
+      "key_takeaway": "धातुएँ विद्युत चालक होती हैं; प्लास्टिक, लकड़ी और रबड़ विद्युत रोधक हैं।",
+      "quiz": {
+        "question": "प्लास्टिक विद्युत चालक है या विद्युत रोधक?",
+        "answer": "विद्युत रोधक",
+        "accept": [
+          "विद्युत रोधक",
+          "रोधक",
+          "कुचालक",
+          "insulator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fun-with-magnets-uses",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "magnet",
+      "attract",
+      "repel",
+      "poles",
+      "chumbak",
+      "akarshan",
+      "pratikarshan",
+      "चुंबक",
+      "ध्रुव",
+      "आकर्षण"
+    ],
+    "en": {
+      "topic": "Fun with Magnets: Attraction & Repulsion",
+      "explanation": "Magnets attract magnetic materials like iron, nickel, and cobalt. Opposite poles (N-S) attract each other, while like poles (N-N or S-S) repel.",
+      "example": "A magnet picks up iron nails from a heap of sand, and two North poles push each other away.",
+      "key_takeaway": "Unlike poles attract; like poles repel. Heating or hammering weakens a magnet.",
+      "quiz": {
+        "question": "Do two North poles of magnets attract or repel each other?",
+        "answer": "repel",
+        "accept": [
+          "repel",
+          "push away",
+          "pratikarshan",
+          "प्रतिकर्षण"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "चुंबकों द्वारा मनोरंजन: आकर्षण और प्रतिकर्षण",
+      "explanation": "चुंबक लोहा, निकिल और कोबाल्ट जैसी वस्तुओं को खींचता है। चुंबक के विपरीत ध्रुव (उत्तरी-दक्षिणी) एक-दूसरे को आकर्षित करते हैं और समान ध्रुव प्रतिकर्षित करते हैं।",
+      "example": "चुंबक रेत में से लोहे की कीलें खींच लेता है, लेकिन दो उत्तरी ध्रुव पास लाने पर एक-दूसरे को दूर धकेलते हैं।",
+      "key_takeaway": "असमान ध्रुव आकर्षित करते हैं और समान ध्रुव प्रतिकर्षित करते हैं।",
+      "quiz": {
+        "question": "दो चुंबकों के उत्तरी ध्रुव आपस में आकर्षित होंगे या प्रतिकर्षित?",
+        "answer": "प्रतिकर्षित",
+        "accept": [
+          "प्रतिकर्षित",
+          "प्रतिकर्षण",
+          "repel"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಅಯಸ್ಕಾಂತಗಳೊಂದಿಗೆ ಮೋಜು",
+      "explanation": "Magnets attract magnetic materials like iron, nickel, and cobalt. Opposite poles (N-S) attract each other, while like poles (N-N or S-S) repel.",
+      "example": "A magnet picks up iron nails from a heap of sand, and two North poles push each other away.",
+      "key_takeaway": "Unlike poles attract; like poles repel. Heating or hammering weakens a magnet.",
+      "quiz": {
+        "question": "Do two North poles of magnets attract or repel each other?",
+        "answer": "repel",
+        "accept": [
+          "repel",
+          "push away",
+          "pratikarshan",
+          "प्रतिकर्षण"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "चुंबकाची गंमत",
+      "explanation": "चुंबक लोहा, निकिल और कोबाल्ट जैसी वस्तुओं को खींचता है। चुंबक के विपरीत ध्रुव (उत्तरी-दक्षिणी) एक-दूसरे को आकर्षित करते हैं और समान ध्रुव प्रतिकर्षित करते हैं।",
+      "example": "चुंबक रेत में से लोहे की कीलें खींच लेता है, लेकिन दो उत्तरी ध्रुव पास लाने पर एक-दूसरे को दूर धकेलते हैं।",
+      "key_takeaway": "असमान ध्रुव आकर्षित करते हैं और समान ध्रुव प्रतिकर्षित करते हैं।",
+      "quiz": {
+        "question": "दो चुंबकों के उत्तरी ध्रुव आपस में आकर्षित होंगे या प्रतिकर्षित?",
+        "answer": "प्रतिकर्षित",
+        "accept": [
+          "प्रतिकर्षित",
+          "प्रतिकर्षण",
+          "repel"
+        ]
+      }
+    }
+  },
+  {
+    "id": "rainwater-harvesting-water",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "rainwater",
+      "harvesting",
+      "water conservation",
+      "jal sanrakshan",
+      "varsha jal",
+      "जल संरक्षण",
+      "वर्षा जल"
+    ],
+    "en": {
+      "topic": "Rainwater Harvesting & Saving Water",
+      "explanation": "Rainwater harvesting means collecting and storing rainwater from rooftops or open ground so it can recharge groundwater instead of flowing away wasted.",
+      "example": "Pipes carry rainwater from a school roof into an underground tank or recharge pit, keeping wells full in summer.",
+      "key_takeaway": "Catching rain where it falls refills groundwater and prevents summer water shortage.",
+      "quiz": {
+        "question": "What is collecting rooftop rainwater to refill groundwater called?",
+        "answer": "rainwater harvesting",
+        "accept": [
+          "rainwater harvesting",
+          "harvesting",
+          "जल संचयन",
+          "वर्षा जल संचयन"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "जल संरक्षण और वर्षा जल संचयन",
+      "explanation": "छतों और ज़मीन से बारिश के पानी को इकट्ठा करके टैंक या गड्ढे में भेजना वर्षा जल संचयन कहलाता है। इससे भूजल स्तर बढ़ता है और पानी की कमी नहीं होती।",
+      "example": "स्कूल या घर की छत का बारिश का पानी पाइप के ज़रिए ज़मीन के नीचे बने सोख्ता गड्ढे में भेजा जाता है।",
+      "key_takeaway": "वर्षा जल संचयन से बारिश का पानी बर्बाद नहीं होता और भूजल रिचार्ज होता है।",
+      "quiz": {
+        "question": "बारिश के पानी को इकट्ठा करके भूजल बढ़ाने की विधि को क्या कहते हैं?",
+        "answer": "वर्षा जल संचयन",
+        "accept": [
+          "वर्षा जल संचयन",
+          "जल संचयन",
+          "rainwater harvesting"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಮಳೆನೀರು ಕೊಯ್ಲು",
+      "explanation": "Rainwater harvesting means collecting and storing rainwater from rooftops or open ground so it can recharge groundwater instead of flowing away wasted.",
+      "example": "Pipes carry rainwater from a school roof into an underground tank or recharge pit, keeping wells full in summer.",
+      "key_takeaway": "Catching rain where it falls refills groundwater and prevents summer water shortage.",
+      "quiz": {
+        "question": "What is collecting rooftop rainwater to refill groundwater called?",
+        "answer": "rainwater harvesting",
+        "accept": [
+          "rainwater harvesting",
+          "harvesting",
+          "जल संचयन",
+          "वर्षा जल संचयन"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "पावसाचे पाणी साठवणूक",
+      "explanation": "छतों और ज़मीन से बारिश के पानी को इकट्ठा करके टैंक या गड्ढे में भेजना वर्षा जल संचयन कहलाता है। इससे भूजल स्तर बढ़ता है और पानी की कमी नहीं होती।",
+      "example": "स्कूल या घर की छत का बारिश का पानी पाइप के ज़रिए ज़मीन के नीचे बने सोख्ता गड्ढे में भेजा जाता है।",
+      "key_takeaway": "वर्षा जल संचयन से बारिश का पानी बर्बाद नहीं होता और भूजल रिचार्ज होता है।",
+      "quiz": {
+        "question": "बारिश के पानी को इकट्ठा करके भूजल बढ़ाने की विधि को क्या कहते हैं?",
+        "answer": "वर्षा जल संचयन",
+        "accept": [
+          "वर्षा जल संचयन",
+          "जल संचयन",
+          "rainwater harvesting"
+        ]
+      }
+    }
+  },
+  {
+    "id": "air-around-us-uses",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "air",
+      "wind",
+      "windmill",
+      "atmosphere",
+      "vayu",
+      "hawa",
+      "वायु",
+      "हवा",
+      "पवनचक्की"
+    ],
+    "en": {
+      "topic": "Air Around Us & Its Uses",
+      "explanation": "Air is invisible, occupies space, and surrounds Earth as the atmosphere. Moving air is called wind, which turns windmills, helps birds fly, and disperses seeds.",
+      "example": "When you dip an empty inverted bottle into water, air bubbles come out — proving the bottle was full of air.",
+      "key_takeaway": "Air is everywhere, takes up space, and moving air (wind) powers windmills.",
+      "quiz": {
+        "question": "What is moving air called?",
+        "answer": "wind",
+        "accept": [
+          "wind",
+          "pawan",
+          "पवन",
+          "हवा"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "हमारे चारों ओर की वायु",
+      "explanation": "वायु दिखाई नहीं देती, लेकिन यह स्थान घेरती है और पृथ्वी के चारों ओर वायुमंडल बनाती है। बहती हुई वायु को पवन कहते हैं, जो पवनचक्की चलाती है।",
+      "example": "पानी की बाल्टी में खाली बोतल को उल्टा डुबोने पर बुलबुले निकलते हैं — इससे साबित होता है कि बोतल में हवा भरी थी।",
+      "key_takeaway": "वायु हर जगह है, स्थान घेरती है और बहती वायु (पवन) ऊर्जा देती है।",
+      "quiz": {
+        "question": "बहती हुई वायु को क्या कहते हैं?",
+        "answer": "पवन",
+        "accept": [
+          "पवन",
+          "हवा",
+          "wind"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ನಮ್ಮ ಸುತ್ತಲಿನ ಗಾಳಿ",
+      "explanation": "Air is invisible, occupies space, and surrounds Earth as the atmosphere. Moving air is called wind, which turns windmills, helps birds fly, and disperses seeds.",
+      "example": "When you dip an empty inverted bottle into water, air bubbles come out — proving the bottle was full of air.",
+      "key_takeaway": "Air is everywhere, takes up space, and moving air (wind) powers windmills.",
+      "quiz": {
+        "question": "What is moving air called?",
+        "answer": "wind",
+        "accept": [
+          "wind",
+          "pawan",
+          "पवन",
+          "हवा"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "आपल्या सभोवतालची हवा",
+      "explanation": "वायु दिखाई नहीं देती, लेकिन यह स्थान घेरती है और पृथ्वी के चारों ओर वायुमंडल बनाती है। बहती हुई वायु को पवन कहते हैं, जो पवनचक्की चलाती है।",
+      "example": "पानी की बाल्टी में खाली बोतल को उल्टा डुबोने पर बुलबुले निकलते हैं — इससे साबित होता है कि बोतल में हवा भरी थी।",
+      "key_takeaway": "वायु हर जगह है, स्थान घेरती है और बहती वायु (पवन) ऊर्जा देती है।",
+      "quiz": {
+        "question": "बहती हुई वायु को क्या कहते हैं?",
+        "answer": "पवन",
+        "accept": [
+          "पवन",
+          "हवा",
+          "wind"
+        ]
+      }
+    }
+  },
+  {
+    "id": "garbage-in-garbage-out",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "garbage",
+      "compost",
+      "vermicomposting",
+      "recycle",
+      "kachra",
+      "khad",
+      "कचरा",
+      "खाद",
+      "पुनर्चक्रण"
+    ],
+    "en": {
+      "topic": "Garbage In, Garbage Out (Composting & 3Rs)",
+      "explanation": "Kitchen and plant waste rots naturally to form compost, and redworms speed this up in vermicomposting. Plastic cannot rot, so we follow the 3Rs: Reduce, Reuse, Recycle.",
+      "example": "Vegetable peels put into a soil pit with redworms turn into rich manure for garden plants in a few weeks.",
+      "key_takeaway": "Compost wet waste with redworms; Reduce, Reuse, and Recycle dry plastic waste.",
+      "quiz": {
+        "question": "Which worms are used in vermicomposting to turn kitchen waste into manure?",
+        "answer": "redworms",
+        "accept": [
+          "redworms",
+          "redworm",
+          "earthworms",
+          "kenchua",
+          "केंचुआ",
+          "लाल केंचुए"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "कचरा: संग्रहण एवं निपटान (कंपोस्ट)",
+      "explanation": "सब्ज़ी-फलों के छिलके सड़कर खाद (कंपोस्ट) बन जाते हैं। लाल केंचुओं की मदद से खाद बनाने को वर्मीकंपोस्टिंग कहते हैं। प्लास्टिक नहीं गलता, इसलिए कम उपयोग, पुनः उपयोग और पुनर्चक्रण ज़रूरी है।",
+      "example": "रसोई के गीले कचरे और सूखे पत्तों को गड्ढे में लाल केंचुओं के साथ डालने पर कुछ हफ़्तों में उपजाऊ खाद बन जाती है।",
+      "key_takeaway": "गीले कचरे से लाल केंचुओं द्वारा खाद बनाएँ और प्लास्टिक का उपयोग कम करें।",
+      "quiz": {
+        "question": "वर्मीकंपोस्टिंग में खाद बनाने के लिए किस जीव का उपयोग होता है?",
+        "answer": "लाल केंचुए",
+        "accept": [
+          "लाल केंचुए",
+          "केंचुआ",
+          "केंचुए",
+          "redworms",
+          "earthworms"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಕಸ ಒಳಗೆ, ಕಸ ಹೊರಗೆ",
+      "explanation": "Kitchen and plant waste rots naturally to form compost, and redworms speed this up in vermicomposting. Plastic cannot rot, so we follow the 3Rs: Reduce, Reuse, Recycle.",
+      "example": "Vegetable peels put into a soil pit with redworms turn into rich manure for garden plants in a few weeks.",
+      "key_takeaway": "Compost wet waste with redworms; Reduce, Reuse, and Recycle dry plastic waste.",
+      "quiz": {
+        "question": "Which worms are used in vermicomposting to turn kitchen waste into manure?",
+        "answer": "redworms",
+        "accept": [
+          "redworms",
+          "redworm",
+          "earthworms",
+          "kenchua",
+          "केंचुआ",
+          "लाल केंचुए"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "कचरा व्यवस्थापन",
+      "explanation": "सब्ज़ी-फलों के छिलके सड़कर खाद (कंपोस्ट) बन जाते हैं। लाल केंचुओं की मदद से खाद बनाने को वर्मीकंपोस्टिंग कहते हैं। प्लास्टिक नहीं गलता, इसलिए कम उपयोग, पुनः उपयोग और पुनर्चक्रण ज़रूरी है।",
+      "example": "रसोई के गीले कचरे और सूखे पत्तों को गड्ढे में लाल केंचुओं के साथ डालने पर कुछ हफ़्तों में उपजाऊ खाद बन जाती है।",
+      "key_takeaway": "गीले कचरे से लाल केंचुओं द्वारा खाद बनाएँ और प्लास्टिक का उपयोग कम करें।",
+      "quiz": {
+        "question": "वर्मीकंपोस्टिंग में खाद बनाने के लिए किस जीव का उपयोग होता है?",
+        "answer": "लाल केंचुए",
+        "accept": [
+          "लाल केंचुए",
+          "केंचुआ",
+          "केंचुए",
+          "redworms",
+          "earthworms"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fibre-to-fabric",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "fibre",
+      "fabric",
+      "cotton",
+      "jute",
+      "spinning",
+      "weaving",
+      "tantu",
+      "vastra",
+      "kapas",
+      "तंतु",
+      "वस्त्र",
+      "कपास",
+      "जूट"
+    ],
+    "en": {
+      "topic": "Fibre to Fabric (Natural & Synthetic)",
+      "explanation": "Cloth (fabric) is woven from yarns, and yarns are spun from thin fibres. Natural fibres come from plants and animals, while synthetic fibres are man-made.",
+      "example": "Cotton and jute come from plants, wool and silk come from animals, while nylon and polyester are synthetic fibres.",
+      "key_takeaway": "Fibres are spun into yarn, then woven or knitted into fabric.",
+      "quiz": {
+        "question": "Name a natural plant fibre used to make gunny bags and ropes.",
+        "answer": "jute",
+        "accept": [
+          "jute",
+          "cotton",
+          "patasan",
+          "जूट",
+          "पटसन",
+          "कपास"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "तंतु से वस्त्र तक",
+      "explanation": "पतले तंतुओं (धागों) को कातकर तागा बनाया जाता है, और तागों की बुनाई से वस्त्र (कपड़ा) बनता है। कपास और जूट पादप तंतु हैं, जबकि नायलॉन संश्लेषित (कृत्रिम) तंतु है।",
+      "example": "कपास के पौधे से रुई मिलती है, ऊन भेड़ से मिलता है और जूट (पटसन) से बोरे व रस्सियाँ बनती हैं।",
+      "key_takeaway": "तंतु से कताई द्वारा तागा बनता है और बुनाई से कपड़ा तैयार होता है।",
+      "quiz": {
+        "question": "बोरे और रस्सियाँ बनाने के लिए किस पादप तंतु का उपयोग होता है?",
+        "answer": "जूट",
+        "accept": [
+          "जूट",
+          "पटसन",
+          "jute"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ನೂಲಿನಿಂದ ಬಟ್ಟೆ",
+      "explanation": "Cloth (fabric) is woven from yarns, and yarns are spun from thin fibres. Natural fibres come from plants and animals, while synthetic fibres are man-made.",
+      "example": "Cotton and jute come from plants, wool and silk come from animals, while nylon and polyester are synthetic fibres.",
+      "key_takeaway": "Fibres are spun into yarn, then woven or knitted into fabric.",
+      "quiz": {
+        "question": "Name a natural plant fibre used to make gunny bags and ropes.",
+        "answer": "jute",
+        "accept": [
+          "jute",
+          "cotton",
+          "patasan",
+          "जूट",
+          "पटसन",
+          "कपास"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "धाग्यापासून कापड",
+      "explanation": "पतले तंतुओं (धागों) को कातकर तागा बनाया जाता है, और तागों की बुनाई से वस्त्र (कपड़ा) बनता है। कपास और जूट पादप तंतु हैं, जबकि नायलॉन संश्लेषित (कृत्रिम) तंतु है।",
+      "example": "कपास के पौधे से रुई मिलती है, ऊन भेड़ से मिलता है और जूट (पटसन) से बोरे व रस्सियाँ बनती हैं।",
+      "key_takeaway": "तंतु से कताई द्वारा तागा बनता है और बुनाई से कपड़ा तैयार होता है।",
+      "quiz": {
+        "question": "बोरे और रस्सियाँ बनाने के लिए किस पादप तंतु का उपयोग होता है?",
+        "answer": "जूट",
+        "accept": [
+          "जूट",
+          "पटसन",
+          "jute"
+        ]
+      }
+    }
+  },
+  {
+    "id": "body-movements-joints",
+    "subject": "Science",
+    "class": 6,
+    "keywords": [
+      "joints",
+      "ball and socket",
+      "hinge",
+      "pivot",
+      "skeleton",
+      "sandhi",
+      "jod",
+      "संधि",
+      "जोड़",
+      "कंकाल"
+    ],
+    "en": {
+      "topic": "Body Movements: Types of Joints",
+      "explanation": "Joints are places where two bones meet so we can bend and move. Different joints allow different movements: ball-and-socket, hinge, pivotal, and fixed joints.",
+      "example": "Your shoulder has a ball-and-socket joint (moves in all directions), while your elbow and knee have hinge joints (bend like a door).",
+      "key_takeaway": "Shoulder/hip = ball-and-socket; elbow/knee = hinge joint; neck = pivotal joint.",
+      "quiz": {
+        "question": "Which type of joint is found in your elbow and knee?",
+        "answer": "hinge",
+        "accept": [
+          "hinge",
+          "hinge joint",
+          "कब्जा संधि",
+          "कब्जा"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "शरीर में गति: संधियों के प्रकार",
+      "explanation": "जहाँ दो हड्डियाँ आपस में जुड़ती हैं, उसे संधि (Joint) कहते हैं। मुख्य संधियाँ हैं: कंदुक-खल्लिका संधि (कंधा), हिंज/कब्जा संधि (कोहनी, घुटना) और धुराग्र संधि (गर्दन)।",
+      "example": "कंधे की संधि से हाथ चारों तरफ घूमता है, जबकि कोहनी और घुटने की कब्जा संधि दरवाज़े की तरह एक ही दिशा में मुड़ती है।",
+      "key_takeaway": "कंधा = कंदुक-खल्लिका संधि; कोहनी और घुटना = कब्जा (हिंज) संधि।",
+      "quiz": {
+        "question": "कोहनी और घुटने में कौन-सी संधि पाई जाती है?",
+        "answer": "कब्जा संधि",
+        "accept": [
+          "कब्जा संधि",
+          "कब्जा",
+          "हिंज",
+          "hinge"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ದೇಹದ ಚಲನೆಗಳು",
+      "explanation": "Joints are places where two bones meet so we can bend and move. Different joints allow different movements: ball-and-socket, hinge, pivotal, and fixed joints.",
+      "example": "Your shoulder has a ball-and-socket joint (moves in all directions), while your elbow and knee have hinge joints (bend like a door).",
+      "key_takeaway": "Shoulder/hip = ball-and-socket; elbow/knee = hinge joint; neck = pivotal joint.",
+      "quiz": {
+        "question": "Which type of joint is found in your elbow and knee?",
+        "answer": "hinge",
+        "accept": [
+          "hinge",
+          "hinge joint",
+          "कब्जा संधि",
+          "कब्जा"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "शरीरातील हालचाली",
+      "explanation": "जहाँ दो हड्डियाँ आपस में जुड़ती हैं, उसे संधि (Joint) कहते हैं। मुख्य संधियाँ हैं: कंदुक-खल्लिका संधि (कंधा), हिंज/कब्जा संधि (कोहनी, घुटना) और धुराग्र संधि (गर्दन)।",
+      "example": "कंधे की संधि से हाथ चारों तरफ घूमता है, जबकि कोहनी और घुटने की कब्जा संधि दरवाज़े की तरह एक ही दिशा में मुड़ती है।",
+      "key_takeaway": "कंधा = कंदुक-खल्लिका संधि; कोहनी और घुटना = कब्जा (हिंज) संधि।",
+      "quiz": {
+        "question": "कोहनी और घुटने में कौन-सी संधि पाई जाती है?",
+        "answer": "कब्जा संधि",
+        "accept": [
+          "कब्जा संधि",
+          "कब्जा",
+          "हिंज",
+          "hinge"
+        ]
+      }
+    }
+  },
+  {
+    "id": "whole-numbers-properties",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "whole numbers",
+      "natural numbers",
+      "successor",
+      "predecessor",
+      "poorn sankhya",
+      "पूर्ण संख्याएँ",
+      "प्राकृत संख्याएँ"
+    ],
+    "en": {
+      "topic": "Whole Numbers (Predecessor & Successor)",
+      "explanation": "Natural numbers start from 1 (1, 2, 3...). Adding 0 gives Whole Numbers (0, 1, 2, 3...). Adding 1 gives the successor, and subtracting 1 gives the predecessor.",
+      "example": "0 is the smallest whole number. For 99, the successor is 100 and the predecessor is 98.",
+      "key_takeaway": "Smallest natural number = 1; smallest whole number = 0.",
+      "quiz": {
+        "question": "What is the smallest whole number?",
+        "answer": "0",
+        "accept": [
+          "0",
+          "zero",
+          "shunya",
+          "शून्य"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "पूर्ण संख्याएँ (पूर्ववर्ती और परवर्ती)",
+      "explanation": "गिनती की संख्याएँ 1, 2, 3... प्राकृत संख्याएँ कहलाती हैं। इनमें शून्य (0) मिलाने पर पूर्ण संख्याएँ (0, 1, 2, 3...) बनती हैं। किसी संख्या में 1 जोड़ने पर परवर्ती और 1 घटाने पर पूर्ववर्ती मिलता है।",
+      "example": "सबसे छोटी पूर्ण संख्या 0 है। 99 का परवर्ती 100 और पूर्ववर्ती 98 होता है।",
+      "key_takeaway": "सबसे छोटी प्राकृत संख्या = 1; सबसे छोटी पूर्ण संख्या = 0।",
+      "quiz": {
+        "question": "सबसे छोटी पूर्ण संख्या कौन-सी है?",
+        "answer": "0",
+        "accept": [
+          "0",
+          "शून्य",
+          "zero"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಪೂರ್ಣ ಸಂಖ್ಯೆಗಳು",
+      "explanation": "Natural numbers start from 1 (1, 2, 3...). Adding 0 gives Whole Numbers (0, 1, 2, 3...). Adding 1 gives the successor, and subtracting 1 gives the predecessor.",
+      "example": "0 is the smallest whole number. For 99, the successor is 100 and the predecessor is 98.",
+      "key_takeaway": "Smallest natural number = 1; smallest whole number = 0.",
+      "quiz": {
+        "question": "What is the smallest whole number?",
+        "answer": "0",
+        "accept": [
+          "0",
+          "zero",
+          "shunya",
+          "शून्य"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "पूर्ण संख्या",
+      "explanation": "गिनती की संख्याएँ 1, 2, 3... प्राकृत संख्याएँ कहलाती हैं। इनमें शून्य (0) मिलाने पर पूर्ण संख्याएँ (0, 1, 2, 3...) बनती हैं। किसी संख्या में 1 जोड़ने पर परवर्ती और 1 घटाने पर पूर्ववर्ती मिलता है।",
+      "example": "सबसे छोटी पूर्ण संख्या 0 है। 99 का परवर्ती 100 और पूर्ववर्ती 98 होता है।",
+      "key_takeaway": "सबसे छोटी प्राकृत संख्या = 1; सबसे छोटी पूर्ण संख्या = 0।",
+      "quiz": {
+        "question": "सबसे छोटी पूर्ण संख्या कौन-सी है?",
+        "answer": "0",
+        "accept": [
+          "0",
+          "शून्य",
+          "zero"
+        ]
+      }
+    }
+  },
+  {
+    "id": "basic-geometrical-ideas",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "geometry",
+      "point",
+      "line",
+      "line segment",
+      "ray",
+      "polygon",
+      "bindu",
+      "rekha",
+      "kiran",
+      "बिंदु",
+      "रेखा",
+      "रेखाखंड",
+      "किरण"
+    ],
+    "en": {
+      "topic": "Basic Geometrical Ideas (Point, Line, Ray)",
+      "explanation": "A point shows an exact location. A line segment has two fixed endpoints, a ray starts at one point and goes on forever, and a line extends endlessly both ways.",
+      "example": "A pencil tip marks a point, a ruler edge is a line segment, and sunlight coming from a torch is like a ray.",
+      "key_takeaway": "Line segment = 2 endpoints; Ray = 1 endpoint; Line = no endpoints.",
+      "quiz": {
+        "question": "How many endpoints does a line segment have?",
+        "answer": "2",
+        "accept": [
+          "2",
+          "two",
+          "do",
+          "दो"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "आधारभूत ज्यामितीय अवधारणाएँ (बिंदु, रेखा, किरण)",
+      "explanation": "बिंदु एक सटीक स्थिति दिखाता है। रेखाखंड के दो अंत-बिंदु होते हैं, किरण एक बिंदु से शुरू होकर अनंत तक जाती है, और रेखा दोनों ओर अनंत तक बढ़ती है।",
+      "example": "पेंसिल की नोक एक बिंदु है, स्केल का किनारा रेखाखंड है और टॉर्च से निकलती रोशनी किरण जैसी है।",
+      "key_takeaway": "रेखाखंड = 2 अंत-बिंदु, किरण = 1 अंत-बिंदु, रेखा = कोई अंत-बिंदु नहीं।",
+      "quiz": {
+        "question": "एक रेखाखंड के कितने अंत-बिंदु होते हैं?",
+        "answer": "2",
+        "accept": [
+          "2",
+          "दो",
+          "two"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಮೂಲಭೂತ ರೇಖಾಗಣಿತ",
+      "explanation": "A point shows an exact location. A line segment has two fixed endpoints, a ray starts at one point and goes on forever, and a line extends endlessly both ways.",
+      "example": "A pencil tip marks a point, a ruler edge is a line segment, and sunlight coming from a torch is like a ray.",
+      "key_takeaway": "Line segment = 2 endpoints; Ray = 1 endpoint; Line = no endpoints.",
+      "quiz": {
+        "question": "How many endpoints does a line segment have?",
+        "answer": "2",
+        "accept": [
+          "2",
+          "two",
+          "do",
+          "दो"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "मूलभूत भूमितीय कल्पना",
+      "explanation": "बिंदु एक सटीक स्थिति दिखाता है। रेखाखंड के दो अंत-बिंदु होते हैं, किरण एक बिंदु से शुरू होकर अनंत तक जाती है, और रेखा दोनों ओर अनंत तक बढ़ती है।",
+      "example": "पेंसिल की नोक एक बिंदु है, स्केल का किनारा रेखाखंड है और टॉर्च से निकलती रोशनी किरण जैसी है।",
+      "key_takeaway": "रेखाखंड = 2 अंत-बिंदु, किरण = 1 अंत-बिंदु, रेखा = कोई अंत-बिंदु नहीं।",
+      "quiz": {
+        "question": "एक रेखाखंड के कितने अंत-बिंदु होते हैं?",
+        "answer": "2",
+        "accept": [
+          "2",
+          "दो",
+          "two"
+        ]
+      }
+    }
+  },
+  {
+    "id": "understanding-elementary-shapes",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "shapes",
+      "angles",
+      "acute",
+      "obtuse",
+      "right angle",
+      "kon",
+      "nyunkon",
+      "samkon",
+      "न्यूनकोण",
+      "समकोण",
+      "अधिककोण"
+    ],
+    "en": {
+      "topic": "Elementary Shapes: Acute, Right & Obtuse Angles",
+      "explanation": "A right angle is exactly 90°. An acute angle is less than 90°, an obtuse angle is between 90° and 180°, and a straight angle is 180°.",
+      "example": "The corner of a notebook is a 90° right angle; clock hands at 2 o'clock make an acute angle, and at 4 o'clock make an obtuse angle.",
+      "key_takeaway": "Acute < 90°, Right = 90°, Obtuse = 90° to 180°, Straight = 180°.",
+      "quiz": {
+        "question": "What do we call an angle that is less than 90°?",
+        "answer": "acute",
+        "accept": [
+          "acute",
+          "acute angle",
+          "nyunkon",
+          "न्यूनकोण"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "प्रारंभिक आकार: न्यूनकोण, समकोण और अधिककोण",
+      "explanation": "90° के कोण को समकोण कहते हैं। 90° से छोटे कोण को न्यूनकोण, 90° से बड़े व 180° से छोटे कोण को अधिककोण और 180° के कोण को ऋजुकोण कहते हैं।",
+      "example": "किताब का कोना 90° का समकोण होता है; घड़ी में 2 बजे सुइयाँ न्यूनकोण और 4 बजे अधिककोण बनाती हैं।",
+      "key_takeaway": "न्यूनकोण < 90°, समकोण = 90°, अधिककोण 90° और 180° के बीच।",
+      "quiz": {
+        "question": "90 डिग्री से छोटे कोण को क्या कहते हैं?",
+        "answer": "न्यूनकोण",
+        "accept": [
+          "न्यूनकोण",
+          "nyunkon",
+          "acute",
+          "acute angle"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಪ್ರಾಥಮಿಕ ಆಕಾರಗಳು",
+      "explanation": "A right angle is exactly 90°. An acute angle is less than 90°, an obtuse angle is between 90° and 180°, and a straight angle is 180°.",
+      "example": "The corner of a notebook is a 90° right angle; clock hands at 2 o'clock make an acute angle, and at 4 o'clock make an obtuse angle.",
+      "key_takeaway": "Acute < 90°, Right = 90°, Obtuse = 90° to 180°, Straight = 180°.",
+      "quiz": {
+        "question": "What do we call an angle that is less than 90°?",
+        "answer": "acute",
+        "accept": [
+          "acute",
+          "acute angle",
+          "nyunkon",
+          "न्यूनकोण"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "प्रारंभिक आकार",
+      "explanation": "90° के कोण को समकोण कहते हैं। 90° से छोटे कोण को न्यूनकोण, 90° से बड़े व 180° से छोटे कोण को अधिककोण और 180° के कोण को ऋजुकोण कहते हैं।",
+      "example": "किताब का कोना 90° का समकोण होता है; घड़ी में 2 बजे सुइयाँ न्यूनकोण और 4 बजे अधिककोण बनाती हैं।",
+      "key_takeaway": "न्यूनकोण < 90°, समकोण = 90°, अधिककोण 90° और 180° के बीच।",
+      "quiz": {
+        "question": "90 डिग्री से छोटे कोण को क्या कहते हैं?",
+        "answer": "न्यूनकोण",
+        "accept": [
+          "न्यूनकोण",
+          "nyunkon",
+          "acute",
+          "acute angle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "triangles-and-quadrilaterals",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "triangle",
+      "quadrilateral",
+      "equilateral",
+      "isosceles",
+      "scalene",
+      "tribhuj",
+      "chaturbhuj",
+      "त्रिभुज",
+      "चतुर्भुज"
+    ],
+    "en": {
+      "topic": "Types of Triangles and Quadrilaterals",
+      "explanation": "A triangle has 3 sides: equilateral (all 3 equal), isosceles (2 equal), or scalene (all different). A quadrilateral has 4 sides, like a square or rectangle.",
+      "example": "A traffic yield sign with 3 equal sides is an equilateral triangle; a blackboard with 4 right angles is a rectangle.",
+      "key_takeaway": "3 equal sides = equilateral; 2 equal = isosceles; 4 sides = quadrilateral.",
+      "quiz": {
+        "question": "What is a triangle with all three sides equal called?",
+        "answer": "equilateral",
+        "accept": [
+          "equilateral",
+          "equilateral triangle",
+          "sambahu",
+          "समबाहु"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "त्रिभुज और चतुर्भुज के प्रकार",
+      "explanation": "3 भुजाओं की बंद आकृति त्रिभुज है: समबाहु (तीनों भुजाएँ बराबर), समद्विबाहु (दो बराबर) और विषमबाहु (तीनों अलग)। 4 भुजाओं की आकृति चतुर्भुज कहलाती है, जैसे आयत और वर्ग।",
+      "example": "बराबर भुजाओं वाला सड़क का निशान समबाहु त्रिभुज है, और क्लासरूम का ब्लैकबोर्ड एक आयत (चतुर्भुज) है।",
+      "key_takeaway": "समबाहु = 3 बराबर भुजाएँ; समद्विबाहु = 2 बराबर भुजाएँ; चतुर्भुज = 4 भुजाएँ।",
+      "quiz": {
+        "question": "जिस त्रिभुज की तीनों भुजाएँ बराबर हों, उसे क्या कहते हैं?",
+        "answer": "समबाहु",
+        "accept": [
+          "समबाहु",
+          "समबाहु त्रिभुज",
+          "sambahu",
+          "equilateral"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ತ್ರಿಭುಜಗಳು ಮತ್ತು ಚತುರ್ಭುಜಗಳು",
+      "explanation": "A triangle has 3 sides: equilateral (all 3 equal), isosceles (2 equal), or scalene (all different). A quadrilateral has 4 sides, like a square or rectangle.",
+      "example": "A traffic yield sign with 3 equal sides is an equilateral triangle; a blackboard with 4 right angles is a rectangle.",
+      "key_takeaway": "3 equal sides = equilateral; 2 equal = isosceles; 4 sides = quadrilateral.",
+      "quiz": {
+        "question": "What is a triangle with all three sides equal called?",
+        "answer": "equilateral",
+        "accept": [
+          "equilateral",
+          "equilateral triangle",
+          "sambahu",
+          "समबाहु"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "त्रिकोण आणि चौकोन",
+      "explanation": "3 भुजाओं की बंद आकृति त्रिभुज है: समबाहु (तीनों भुजाएँ बराबर), समद्विबाहु (दो बराबर) और विषमबाहु (तीनों अलग)। 4 भुजाओं की आकृति चतुर्भुज कहलाती है, जैसे आयत और वर्ग।",
+      "example": "बराबर भुजाओं वाला सड़क का निशान समबाहु त्रिभुज है, और क्लासरूम का ब्लैकबोर्ड एक आयत (चतुर्भुज) है।",
+      "key_takeaway": "समबाहु = 3 बराबर भुजाएँ; समद्विबाहु = 2 बराबर भुजाएँ; चतुर्भुज = 4 भुजाएँ।",
+      "quiz": {
+        "question": "जिस त्रिभुज की तीनों भुजाएँ बराबर हों, उसे क्या कहते हैं?",
+        "answer": "समबाहु",
+        "accept": [
+          "समबाहु",
+          "समबाहु त्रिभुज",
+          "sambahu",
+          "equilateral"
+        ]
+      }
+    }
+  },
+  {
+    "id": "circles-parts-class6",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "circle",
+      "radius",
+      "diameter",
+      "chord",
+      "arc",
+      "vritt",
+      "trijya",
+      "vyas",
+      "वृत्त",
+      "त्रिज्या",
+      "व्यास",
+      "जीवा"
+    ],
+    "en": {
+      "topic": "Parts of a Circle (Radius, Diameter, Chord)",
+      "explanation": "The distance from the centre to the edge of a circle is the radius. A line passing through the centre from edge to edge is the diameter (2 × radius).",
+      "example": "If a bicycle wheel has a radius of 20 cm, its diameter is 2 × 20 = 40 cm.",
+      "key_takeaway": "Diameter = 2 × Radius; the diameter is the longest chord of a circle.",
+      "quiz": {
+        "question": "If a circle's radius is 5 cm, what is its diameter?",
+        "answer": "10",
+        "accept": [
+          "10",
+          "10 cm",
+          "ten",
+          "दस"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "वृत्त के भाग: त्रिज्या, व्यास और जीवा",
+      "explanation": "वृत्त के केंद्र से परिधि तक की दूरी त्रिज्या कहलाती है। केंद्र से होकर जाने वाली सबसे बड़ी जीवा व्यास कहलाती है, जो त्रिज्या की दोगुनी होती है।",
+      "example": "यदि साइकिल के पहिये की त्रिज्या 20 सेमी है, तो उसका व्यास 2 × 20 = 40 सेमी होगा।",
+      "key_takeaway": "व्यास = 2 × त्रिज्या; व्यास वृत्त की सबसे लंबी जीवा होती है।",
+      "quiz": {
+        "question": "यदि किसी वृत्त की त्रिज्या 5 सेमी है, तो उसका व्यास कितना होगा?",
+        "answer": "10",
+        "accept": [
+          "10",
+          "10 सेमी",
+          "10 cm",
+          "दस"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ವೃತ್ತದ ಭಾಗಗಳು",
+      "explanation": "The distance from the centre to the edge of a circle is the radius. A line passing through the centre from edge to edge is the diameter (2 × radius).",
+      "example": "If a bicycle wheel has a radius of 20 cm, its diameter is 2 × 20 = 40 cm.",
+      "key_takeaway": "Diameter = 2 × Radius; the diameter is the longest chord of a circle.",
+      "quiz": {
+        "question": "If a circle's radius is 5 cm, what is its diameter?",
+        "answer": "10",
+        "accept": [
+          "10",
+          "10 cm",
+          "ten",
+          "दस"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "वर्तुळाचे भाग",
+      "explanation": "वृत्त के केंद्र से परिधि तक की दूरी त्रिज्या कहलाती है। केंद्र से होकर जाने वाली सबसे बड़ी जीवा व्यास कहलाती है, जो त्रिज्या की दोगुनी होती है।",
+      "example": "यदि साइकिल के पहिये की त्रिज्या 20 सेमी है, तो उसका व्यास 2 × 20 = 40 सेमी होगा।",
+      "key_takeaway": "व्यास = 2 × त्रिज्या; व्यास वृत्त की सबसे लंबी जीवा होती है।",
+      "quiz": {
+        "question": "यदि किसी वृत्त की त्रिज्या 5 सेमी है, तो उसका व्यास कितना होगा?",
+        "answer": "10",
+        "accept": [
+          "10",
+          "10 सेमी",
+          "10 cm",
+          "दस"
+        ]
+      }
+    }
+  },
+  {
+    "id": "data-handling-pictograph-bar",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "data",
+      "pictograph",
+      "bar graph",
+      "tally",
+      "aankde",
+      "chitralekh",
+      "dand alekh",
+      "आँकड़े",
+      "चित्रालेख",
+      "दंड आलेख"
+    ],
+    "en": {
+      "topic": "Data Handling: Tally Marks, Pictograph & Bar Graph",
+      "explanation": "Data is a collection of numbers/facts. We organize it using tally marks (in groups of 5), pictographs (using pictures), and bar graphs (equal-width bars).",
+      "example": "If one fruit picture stands for 5 students, then 3 pictures mean 3 × 5 = 15 students like mangoes.",
+      "key_takeaway": "Tally marks group by 5; pictographs use symbols; bar graphs use bars.",
+      "quiz": {
+        "question": "In a pictograph, if 1 star equals 10 marks, how many marks do 4 stars show?",
+        "answer": "40",
+        "accept": [
+          "40",
+          "forty",
+          "चालीस"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "आँकड़ों का प्रबंधन (चित्रालेख और दंड आलेख)",
+      "explanation": "संख्यात्मक सूचनाओं को आँकड़े (Data) कहते हैं। इन्हें मिलान चिह्नों (5 के समूह), चित्रालेख (चित्रों द्वारा) और दंड आलेख (बराबर चौड़ाई के स्तंभ) से आसानी से समझा जाता है।",
+      "example": "यदि चित्रालेख में 1 आम का चित्र = 5 छात्र है, तो 3 चित्रों का मतलब 3 × 5 = 15 छात्र हुआ।",
+      "key_takeaway": "मिलान चिह्न 5 के समूह में बनते हैं; चित्रालेख में चित्र और दंड आलेख में स्तंभ होते हैं।",
+      "quiz": {
+        "question": "यदि 1 तारा = 10 अंक है, तो 4 तारे कितने अंक दिखाएँगे?",
+        "answer": "40",
+        "accept": [
+          "40",
+          "चालीस",
+          "forty"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ದತ್ತಾಂಶ ನಿರ್ವಹಣೆ",
+      "explanation": "Data is a collection of numbers/facts. We organize it using tally marks (in groups of 5), pictographs (using pictures), and bar graphs (equal-width bars).",
+      "example": "If one fruit picture stands for 5 students, then 3 pictures mean 3 × 5 = 15 students like mangoes.",
+      "key_takeaway": "Tally marks group by 5; pictographs use symbols; bar graphs use bars.",
+      "quiz": {
+        "question": "In a pictograph, if 1 star equals 10 marks, how many marks do 4 stars show?",
+        "answer": "40",
+        "accept": [
+          "40",
+          "forty",
+          "चालीस"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "माहिती व्यवस्थापन",
+      "explanation": "संख्यात्मक सूचनाओं को आँकड़े (Data) कहते हैं। इन्हें मिलान चिह्नों (5 के समूह), चित्रालेख (चित्रों द्वारा) और दंड आलेख (बराबर चौड़ाई के स्तंभ) से आसानी से समझा जाता है।",
+      "example": "यदि चित्रालेख में 1 आम का चित्र = 5 छात्र है, तो 3 चित्रों का मतलब 3 × 5 = 15 छात्र हुआ।",
+      "key_takeaway": "मिलान चिह्न 5 के समूह में बनते हैं; चित्रालेख में चित्र और दंड आलेख में स्तंभ होते हैं।",
+      "quiz": {
+        "question": "यदि 1 तारा = 10 अंक है, तो 4 तारे कितने अंक दिखाएँगे?",
+        "answer": "40",
+        "accept": [
+          "40",
+          "चालीस",
+          "forty"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mensuration-perimeter-area",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "mensuration",
+      "perimeter",
+      "area",
+      "parimap",
+      "kshetrafal",
+      "rectangle",
+      "square",
+      "क्षेत्रमिति",
+      "परिमाप",
+      "क्षेत्रफल"
+    ],
+    "en": {
+      "topic": "Mensuration: Perimeter and Area",
+      "explanation": "Perimeter is the total boundary length around a shape. Area is the surface covered inside it. For a rectangle: Perimeter = 2 × (l + b) and Area = l × b.",
+      "example": "To fence a garden of 10 m by 5 m, you need perimeter = 2 × (10 + 5) = 30 m of wire; its grass area = 10 × 5 = 50 m².",
+      "key_takeaway": "Perimeter = outer boundary; Area = space inside (l × b for rectangle).",
+      "quiz": {
+        "question": "What is the perimeter of a square with side 6 cm?",
+        "answer": "24",
+        "accept": [
+          "24",
+          "24 cm",
+          "twenty four",
+          "चौबीस"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "क्षेत्रमिति: परिमाप और क्षेत्रफल",
+      "explanation": "किसी बंद आकृति की बाहरी सीमा की कुल लंबाई परिमाप कहलाती है, और उसके अंदर घिरी जगह क्षेत्रफल कहलाती है। आयत का परिमाप = 2 × (लंबाई + चौड़ाई) और क्षेत्रफल = लंबाई × चौड़ाई।",
+      "example": "10 मी लंबे और 5 मी चौड़े बगीचे के चारों ओर बाड़ लगाने के लिए 2 × (10 + 5) = 30 मी तार लगेगा, और क्षेत्रफल 10 × 5 = 50 वर्ग मी होगा।",
+      "key_takeaway": "परिमाप = बाहरी घेरा; क्षेत्रफल = अंदर की जगह (वर्ग का परिमाप = 4 × भुजा)।",
+      "quiz": {
+        "question": "6 सेमी भुजा वाले वर्ग का परिमाप कितना होगा?",
+        "answer": "24",
+        "accept": [
+          "24",
+          "24 सेमी",
+          "24 cm",
+          "चौबीस"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಕ್ಷೇತ್ರಗಣಿತ: ಸುತ್ತಳತೆ ಮತ್ತು ವಿಸ್ತೀರ್ಣ",
+      "explanation": "Perimeter is the total boundary length around a shape. Area is the surface covered inside it. For a rectangle: Perimeter = 2 × (l + b) and Area = l × b.",
+      "example": "To fence a garden of 10 m by 5 m, you need perimeter = 2 × (10 + 5) = 30 m of wire; its grass area = 10 × 5 = 50 m².",
+      "key_takeaway": "Perimeter = outer boundary; Area = space inside (l × b for rectangle).",
+      "quiz": {
+        "question": "What is the perimeter of a square with side 6 cm?",
+        "answer": "24",
+        "accept": [
+          "24",
+          "24 cm",
+          "twenty four",
+          "चौबीस"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "महत्त्वमापन: परिमिती आणि क्षेत्रफळ",
+      "explanation": "किसी बंद आकृति की बाहरी सीमा की कुल लंबाई परिमाप कहलाती है, और उसके अंदर घिरी जगह क्षेत्रफल कहलाती है। आयत का परिमाप = 2 × (लंबाई + चौड़ाई) और क्षेत्रफल = लंबाई × चौड़ाई।",
+      "example": "10 मी लंबे और 5 मी चौड़े बगीचे के चारों ओर बाड़ लगाने के लिए 2 × (10 + 5) = 30 मी तार लगेगा, और क्षेत्रफल 10 × 5 = 50 वर्ग मी होगा।",
+      "key_takeaway": "परिमाप = बाहरी घेरा; क्षेत्रफल = अंदर की जगह (वर्ग का परिमाप = 4 × भुजा)।",
+      "quiz": {
+        "question": "6 सेमी भुजा वाले वर्ग का परिमाप कितना होगा?",
+        "answer": "24",
+        "accept": [
+          "24",
+          "24 सेमी",
+          "24 cm",
+          "चौबीस"
+        ]
+      }
+    }
+  },
+  {
+    "id": "algebra-intro-variables",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "algebra",
+      "variable",
+      "constant",
+      "expression",
+      "beejganit",
+      "char",
+      "achar",
+      "बीजगणित",
+      "चर",
+      "अचर"
+    ],
+    "en": {
+      "topic": "Introduction to Algebra (Variables)",
+      "explanation": "In algebra, letters like x or n are called variables because their value can change, while fixed numbers like 5 are constants.",
+      "example": "If 1 matchstick L needs 2 sticks, then n Ls need 2n sticks. Here n is a variable.",
+      "key_takeaway": "A variable (like x or n) stands for an unknown or changing number.",
+      "quiz": {
+        "question": "If one notebook costs ₹15, what is the cost of n notebooks?",
+        "answer": "15n",
+        "accept": [
+          "15n",
+          "15*n",
+          "15 x n"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "बीजगणित की शुरुआत (चर और अचर)",
+      "explanation": "बीजगणित में x, y या n जैसे अक्षरों को चर (Variable) कहते हैं क्योंकि इनका मान बदल सकता है, जबकि 5 या 10 जैसी निश्चित संख्याएँ अचर कहलाती हैं।",
+      "example": "अगर एक अक्षर L बनाने में 2 तीलियाँ लगती हैं, तो n अक्षर L बनाने में 2n तीलियाँ लगेंगी। यहाँ n एक चर है।",
+      "key_takeaway": "चर (जैसे x या n) बदलती हुई या अज्ञात संख्या को दर्शाता है।",
+      "quiz": {
+        "question": "यदि 1 कॉपी की कीमत 15 रुपये है, तो n कॉपियों की कीमत क्या होगी?",
+        "answer": "15n",
+        "accept": [
+          "15n",
+          "15 n",
+          "15×n"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಬೀಜಗಣಿತದ ಪರಿಚಯ",
+      "explanation": "In algebra, letters like x or n are called variables because their value can change, while fixed numbers like 5 are constants.",
+      "example": "If 1 matchstick L needs 2 sticks, then n Ls need 2n sticks. Here n is a variable.",
+      "key_takeaway": "A variable (like x or n) stands for an unknown or changing number.",
+      "quiz": {
+        "question": "If one notebook costs ₹15, what is the cost of n notebooks?",
+        "answer": "15n",
+        "accept": [
+          "15n",
+          "15*n",
+          "15 x n"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "बीजगणिताची ओळख",
+      "explanation": "बीजगणित में x, y या n जैसे अक्षरों को चर (Variable) कहते हैं क्योंकि इनका मान बदल सकता है, जबकि 5 या 10 जैसी निश्चित संख्याएँ अचर कहलाती हैं।",
+      "example": "अगर एक अक्षर L बनाने में 2 तीलियाँ लगती हैं, तो n अक्षर L बनाने में 2n तीलियाँ लगेंगी। यहाँ n एक चर है।",
+      "key_takeaway": "चर (जैसे x या n) बदलती हुई या अज्ञात संख्या को दर्शाता है।",
+      "quiz": {
+        "question": "यदि 1 कॉपी की कीमत 15 रुपये है, तो n कॉपियों की कीमत क्या होगी?",
+        "answer": "15n",
+        "accept": [
+          "15n",
+          "15 n",
+          "15×n"
+        ]
+      }
+    }
+  },
+  {
+    "id": "symmetry-line-of-symmetry",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "symmetry",
+      "mirror",
+      "reflection",
+      "sammiti",
+      "darpan",
+      "सममिति",
+      "दर्पण"
+    ],
+    "en": {
+      "topic": "Symmetry (Line of Symmetry)",
+      "explanation": "When a shape is folded along a line and both halves match each other exactly, that fold line is called a line of symmetry.",
+      "example": "A butterfly, the letter A, and a square show symmetry. A square has 4 lines of symmetry, while a rectangle has 2.",
+      "key_takeaway": "A line of symmetry divides a figure into two exact mirror halves.",
+      "quiz": {
+        "question": "How many lines of symmetry does a square have?",
+        "answer": "4",
+        "accept": [
+          "4",
+          "four",
+          "char",
+          "चार"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "सममिति (सममिति की रेखा)",
+      "explanation": "जब किसी आकृति को एक रेखा से मोड़ने पर उसके दोनों हिस्से एक-दूसरे को पूरा-पूरा ढक लें, तो वह रेखा सममिति की रेखा कहलाती है।",
+      "example": "तितली, अंग्रेज़ी का अक्षर A और वर्ग में सममिति होती है। एक वर्ग में 4 सममिति रेखाएँ होती हैं।",
+      "key_takeaway": "सममिति की रेखा किसी आकृति को दो बिल्कुल एक जैसे दर्पण हिस्सों में बाँटती है।",
+      "quiz": {
+        "question": "एक वर्ग (Square) में कितनी सममिति रेखाएँ होती हैं?",
+        "answer": "4",
+        "accept": [
+          "4",
+          "चार",
+          "four"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಸಮ್ಮಿತಿ",
+      "explanation": "When a shape is folded along a line and both halves match each other exactly, that fold line is called a line of symmetry.",
+      "example": "A butterfly, the letter A, and a square show symmetry. A square has 4 lines of symmetry, while a rectangle has 2.",
+      "key_takeaway": "A line of symmetry divides a figure into two exact mirror halves.",
+      "quiz": {
+        "question": "How many lines of symmetry does a square have?",
+        "answer": "4",
+        "accept": [
+          "4",
+          "four",
+          "char",
+          "चार"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "सममिती",
+      "explanation": "जब किसी आकृति को एक रेखा से मोड़ने पर उसके दोनों हिस्से एक-दूसरे को पूरा-पूरा ढक लें, तो वह रेखा सममिति की रेखा कहलाती है।",
+      "example": "तितली, अंग्रेज़ी का अक्षर A और वर्ग में सममिति होती है। एक वर्ग में 4 सममिति रेखाएँ होती हैं।",
+      "key_takeaway": "सममिति की रेखा किसी आकृति को दो बिल्कुल एक जैसे दर्पण हिस्सों में बाँटती है।",
+      "quiz": {
+        "question": "एक वर्ग (Square) में कितनी सममिति रेखाएँ होती हैं?",
+        "answer": "4",
+        "accept": [
+          "4",
+          "चार",
+          "four"
+        ]
+      }
+    }
+  },
+  {
+    "id": "practical-geometry-constructions",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "practical geometry",
+      "compass",
+      "protractor",
+      "bisector",
+      "rachna",
+      "prakar",
+      "chaanda",
+      "रचना",
+      "परकार",
+      "चाँदा"
+    ],
+    "en": {
+      "topic": "Practical Geometry: Tools & Constructions",
+      "explanation": "We use a ruler to draw straight lines, a compass to draw circles and equal arcs, and a protractor to measure angles accurately.",
+      "example": "To bisect a 60° angle into two 30° halves without a protractor, draw arcs with a compass.",
+      "key_takeaway": "Ruler = straight lines; Compass = circles & arcs; Protractor = measuring angles.",
+      "quiz": {
+        "question": "Which geometry tool is used to draw a circle accurately?",
+        "answer": "compass",
+        "accept": [
+          "compass",
+          "prakar",
+          "परकार"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "प्रायोगिक ज्यामिति (परकार और चाँदा)",
+      "explanation": "ज्यामिति में सीधी रेखा खींचने के लिए रूलर (स्केल), वृत्त व चाप बनाने के लिए परकार (Compass), और कोण मापने के लिए चाँदा (Protractor) का उपयोग होता है।",
+      "example": "परकार की मदद से हम 60° के कोण को बिना चाँदे के ठीक आधे-आधे (30°-30°) में बाँट सकते हैं।",
+      "key_takeaway": "स्केल = सीधी रेखा; परकार = वृत्त और चाप; चाँदा = कोण मापना।",
+      "quiz": {
+        "question": "सही वृत्त (गोला) बनाने के लिए किस उपकरण का उपयोग होता है?",
+        "answer": "परकार",
+        "accept": [
+          "परकार",
+          "compass",
+          "prakar"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ಪ್ರಾಯೋಗಿಕ ರೇಖಾಗಣಿತ",
+      "explanation": "We use a ruler to draw straight lines, a compass to draw circles and equal arcs, and a protractor to measure angles accurately.",
+      "example": "To bisect a 60° angle into two 30° halves without a protractor, draw arcs with a compass.",
+      "key_takeaway": "Ruler = straight lines; Compass = circles & arcs; Protractor = measuring angles.",
+      "quiz": {
+        "question": "Which geometry tool is used to draw a circle accurately?",
+        "answer": "compass",
+        "accept": [
+          "compass",
+          "prakar",
+          "परकार"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "प्रायोगिक भूमिती",
+      "explanation": "ज्यामिति में सीधी रेखा खींचने के लिए रूलर (स्केल), वृत्त व चाप बनाने के लिए परकार (Compass), और कोण मापने के लिए चाँदा (Protractor) का उपयोग होता है।",
+      "example": "परकार की मदद से हम 60° के कोण को बिना चाँदे के ठीक आधे-आधे (30°-30°) में बाँट सकते हैं।",
+      "key_takeaway": "स्केल = सीधी रेखा; परकार = वृत्त और चाप; चाँदा = कोण मापना।",
+      "quiz": {
+        "question": "सही वृत्त (गोला) बनाने के लिए किस उपकरण का उपयोग होता है?",
+        "answer": "परकार",
+        "accept": [
+          "परकार",
+          "compass",
+          "prakar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "decimals-everyday-use",
+    "subject": "Maths",
+    "class": 6,
+    "keywords": [
+      "decimal",
+      "tenths",
+      "hundredths",
+      "dashamlav",
+      "rupees",
+      "paise",
+      "दशमलव",
+      "दशांश",
+      "रुपये"
+    ],
+    "en": {
+      "topic": "Decimals in Everyday Life",
+      "explanation": "A decimal point separates whole numbers from parts smaller than 1: the first digit after the point is tenths (1/10) and the second is hundredths (1/100).",
+      "example": "50 paise = ₹0.50, and 2 metres 35 cm = 2.35 m. Always align the decimal points while adding or subtracting.",
+      "key_takeaway": "Line up the decimal points vertically before adding or subtracting decimals.",
+      "quiz": {
+        "question": "How do you write 75 paise in rupees using a decimal?",
+        "answer": "0.75",
+        "accept": [
+          "0.75",
+          "₹0.75",
+          "rs 0.75",
+          ".75"
+        ]
+      }
+    },
+    "hi": {
+      "topic": "दैनिक जीवन में दशमलव",
+      "explanation": "दशमलव बिंदु पूर्ण संख्या को 1 से छोटे भागों से अलग करता है: बिंदु के बाद पहला अंक दशांश (1/10) और दूसरा शतांश (1/100) होता है।",
+      "example": "50 पैसे = ₹0.50 और 2 मीटर 35 सेमी = 2.35 मीटर। दशमलव जोड़ते या घटाते समय दशमलव बिंदु के नीचे बिंदु रखें।",
+      "key_takeaway": "दशमलव जोड़ने या घटाने से पहले दशमलव बिंदुओं को एक सीध में रखें।",
+      "quiz": {
+        "question": "75 पैसे को दशमलव में कितने रुपये लिखेंगे?",
+        "answer": "0.75",
+        "accept": [
+          "0.75",
+          "₹0.75",
+          ".75"
+        ]
+      }
+    },
+    "kn": {
+      "topic": "ದಶಮಾಂಶಗಳು",
+      "explanation": "A decimal point separates whole numbers from parts smaller than 1: the first digit after the point is tenths (1/10) and the second is hundredths (1/100).",
+      "example": "50 paise = ₹0.50, and 2 metres 35 cm = 2.35 m. Always align the decimal points while adding or subtracting.",
+      "key_takeaway": "Line up the decimal points vertically before adding or subtracting decimals.",
+      "quiz": {
+        "question": "How do you write 75 paise in rupees using a decimal?",
+        "answer": "0.75",
+        "accept": [
+          "0.75",
+          "₹0.75",
+          "rs 0.75",
+          ".75"
+        ]
+      }
+    },
+    "mr": {
+      "topic": "दशांश अपूर्णांक",
+      "explanation": "दशमलव बिंदु पूर्ण संख्या को 1 से छोटे भागों से अलग करता है: बिंदु के बाद पहला अंक दशांश (1/10) और दूसरा शतांश (1/100) होता है।",
+      "example": "50 पैसे = ₹0.50 और 2 मीटर 35 सेमी = 2.35 मीटर। दशमलव जोड़ते या घटाते समय दशमलव बिंदु के नीचे बिंदु रखें।",
+      "key_takeaway": "दशमलव जोड़ने या घटाने से पहले दशमलव बिंदुओं को एक सीध में रखें।",
+      "quiz": {
+        "question": "75 पैसे को दशमलव में कितने रुपये लिखेंगे?",
+        "answer": "0.75",
+        "accept": [
+          "0.75",
+          "₹0.75",
+          ".75"
+        ]
+      }
+    }
   }
 ]
