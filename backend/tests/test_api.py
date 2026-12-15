@@ -203,3 +203,15 @@ def test_ollama_config_and_grounded_refusal(monkeypatch):
 def test_out_of_scope_questions_refuse_honestly(query):
     body = client.post("/api/ask", json={"question": query, "lang": "en"}).json()
     assert body["found"] is False and body["reason"] == "not_found"
+
+
+def test_all_class6_hindi_and_english_topics_resolve_with_visuals():
+    from app import db
+    c6 = [item for item in db.load_lessons() if item.get("class") == 6]
+    assert len(c6) == 50
+    for lang in ("hi", "en"):
+        for item in c6:
+            body = client.post("/api/ask", json={"question": item[lang]["topic"], "class_level": 6, "lang": lang}).json()
+            assert body["found"] is True, f"Failed {lang}/{item['id']}"
+            assert body["sources"][0]["id"] == item["id"]
+            assert (body.get("visual") or {}).get("scene"), f"Missing scene for {lang}/{item['id']}"

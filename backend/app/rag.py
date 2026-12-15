@@ -84,6 +84,13 @@ def _expand(tokens: list) -> set:
 
 def search(query: str, k: int = 2) -> list:
     """Return up to k (score, chunk) pairs, best first, above MIN_SCORE."""
+    qn = " ".join(query.lower().split())
+    if qn:
+        for chunk in CHUNKS:
+            for code in ("en", "hi", "kn", "mr"):
+                t = (chunk.get(code) or {}).get("topic", "")
+                if t and " ".join(t.lower().split()) == qn:
+                    return [(100.0, chunk)]
     q_tokens = _expand(tokenize(query))
     n = len(CHUNKS)
     scored = []

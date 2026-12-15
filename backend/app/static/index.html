@@ -106,9 +106,8 @@ h1{font-size:2.1rem;font-weight:800;letter-spacing:-.5px;line-height:1.1;margin:
 #dockMic{justify-self:start}.fbg{flex-direction:column;justify-self:end;gap:8px}#dock .fbg button{width:40px;height:40px}
 #brand{position:sticky;top:0;z-index:8;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0;background:var(--bg)}
 #brand img{height:54px;width:auto;border-radius:14px;display:block}#brand h1{margin:0}
-body.answered #brand{flex-direction:row;justify-content:center;gap:10px;height:52px;padding:0}
-body.answered #brand img{height:34px;border-radius:9px}body.answered #brand h1{font-size:1.35rem}
-body.answered .bar{top:52px}
+body.answered #brand{display:none}
+body.answered .bar{top:0}
 #brand{gap:12px}#brand img{box-shadow:0 4px 12px rgba(29,59,63,.14)}
 body.answered #brand{gap:14px}h1{letter-spacing:-.2px}
 .pill{display:inline-flex;align-items:center;gap:8px;margin:14px auto 0;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);color:var(--mute);font-size:.82rem;cursor:pointer}
@@ -540,6 +539,182 @@ const SCENES = {
         <circle cx="42" cy="60" r="6" fill="var(--margin)"/><circle cx="56" cy="60" r="6" fill="var(--margin)"/><circle cx="42" cy="74" r="6" fill="var(--margin)"/><circle cx="56" cy="74" r="6" fill="var(--margin)"/>
         <circle cx="126" cy="86" r="6" fill="var(--ok)"/><circle cx="144" cy="92" r="6" fill="var(--ok)"/><circle cx="156" cy="78" r="6" fill="var(--ok)"/><circle cx="136" cy="70" r="6" fill="var(--ok)"/>
         <circle cx="206" cy="46" r="5" fill="var(--acc)"/><circle cx="242" cy="54" r="5" fill="var(--acc)"/><circle cx="215" cy="96" r="5" fill="var(--acc)"/><circle cx="244" cy="102" r="5" fill="var(--acc)"/>
+      </svg>`;
+    }
+  },
+  'c6-plant': {
+    steps: [
+      {seg: 1, cap: ['Roots absorb water and minerals from soil', 'जड़ें मिट्टी से पानी और खनिज सोखती हैं']},
+      {seg: 2, cap: ['Stem carries water; leaves make food', 'तना पानी ऊपर ले जाता है; पत्तियाँ भोजन बनाती हैं']},
+      {seg: 3, cap: ['Flower helps make seeds and fruits', 'फूल से बीज और फल बनते हैं']}
+    ],
+    svg(s) {
+      return `<svg class="vis-svg" viewBox="0 0 260 185" role="img" aria-label="Parts of a plant">
+        <rect x="20" y="130" width="220" height="42" rx="8" fill="#f3e1c3" stroke="var(--line)"/>
+        <path d="M130 130 Q112 148 96 164 M130 130 Q130 152 130 168 M130 130 Q148 148 164 164" fill="none" stroke="${s === 0 ? 'var(--acc)' : '#8d6e63'}" stroke-width="${s === 0 ? 3.5 : 2.5}"/>
+        <line x1="130" y1="130" x2="130" y2="52" stroke="${s === 1 ? 'var(--ok)' : 'var(--margin)'}" stroke-width="${s === 1 ? 5 : 4}"/>
+        <ellipse cx="98" cy="92" rx="26" ry="12" transform="rotate(-20 98 92)" fill="${s === 1 ? 'var(--ok)' : 'var(--margin)'}" opacity=".85"/>
+        <ellipse cx="162" cy="82" rx="26" ry="12" transform="rotate(20 162 82)" fill="${s === 1 ? 'var(--ok)' : 'var(--margin)'}" opacity=".85"/>
+        <circle cx="130" cy="40" r="18" fill="${s === 2 ? 'var(--acc)' : '#f8d28a'}" stroke="var(--ink)" stroke-width="1.5"/>
+        <circle cx="130" cy="40" r="7" fill="var(--ink)"/>
+        <text x="196" y="45" font-size="11" font-weight="700">${visHi ? 'फूल' : 'Flower'}</text>
+        <text x="196" y="88" font-size="11" font-weight="700">${visHi ? 'पत्ती' : 'Leaf'}</text>
+        <text x="196" y="116" font-size="11" font-weight="700">${visHi ? 'तना' : 'Stem'}</text>
+        <text x="196" y="156" font-size="11" font-weight="700">${visHi ? 'जड़' : 'Roots'}</text>
+      </svg>`;
+    }
+  },
+  'c6-angles': {
+    steps: [
+      {seg: 1, cap: ['Acute angle: less than 90°', 'न्यूनकोण: 90° से कम']},
+      {seg: 2, cap: ['Right angle: exactly 90°', 'समकोण: ठीक 90°']},
+      {seg: 3, cap: ['Obtuse angle: between 90° and 180°', 'अधिककोण: 90° और 180° के बीच']}
+    ],
+    svg(s) {
+      const box = (x, title, active) => `<rect x="${x}" y="18" width="76" height="122" rx="10" fill="var(--card)" stroke="${active ? 'var(--acc)' : 'var(--line)'}" stroke-width="${active ? 2.5 : 1.5}"/><text x="${x + 38}" y="128" text-anchor="middle" font-size="10.5" font-weight="700">${title}</text>`;
+      return `<svg class="vis-svg" viewBox="0 0 280 155" role="img" aria-label="Types of angles">
+        ${box(14, visHi ? 'न्यून <90°' : 'Acute <90°', s === 0)}${box(102, visHi ? 'समकोण 90°' : 'Right 90°', s === 1)}${box(190, visHi ? 'अधिक >90°' : 'Obtuse >90°', s === 2)}
+        <path d="M30 96 L72 96 M30 96 L60 56" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M48 96 A18 18 0 0 0 41 81" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+        <path d="M122 96 L162 96 M122 96 L122 54" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>
+        <rect x="122" y="82" width="14" height="14" fill="none" stroke="var(--ok)" stroke-width="2"/>
+        <path d="M224 96 L256 96 M224 96 L202 60" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M240 96 A16 16 0 0 0 214 82" fill="none" stroke="var(--acc)" stroke-width="2.5"/>
+      </svg>`;
+    }
+  },
+  'c6-triangle': {
+    steps: [
+      {seg: 1, cap: ['Equilateral: all 3 sides equal', 'समबाहु: तीनों भुजाएँ बराबर']},
+      {seg: 2, cap: ['Isosceles: 2 sides equal', 'समद्विबाहु: दो भुजाएँ बराबर']},
+      {seg: 3, cap: ['Scalene: all 3 sides different', 'विषमबाहु: तीनों भुजाएँ अलग']}
+    ],
+    svg(s) {
+      const box = (x, title, active) => `<rect x="${x}" y="16" width="78" height="126" rx="10" fill="var(--card)" stroke="${active ? 'var(--acc)' : 'var(--line)'}" stroke-width="${active ? 2.5 : 1.5}"/><text x="${x + 39}" y="128" text-anchor="middle" font-size="10.5" font-weight="700">${title}</text>`;
+      return `<svg class="vis-svg" viewBox="0 0 280 155" role="img" aria-label="Types of triangles">
+        ${box(12, visHi ? 'समबाहु' : 'Equilateral', s === 0)}${box(101, visHi ? 'समद्विबाहु' : 'Isosceles', s === 1)}${box(190, visHi ? 'विषमबाहु' : 'Scalene', s === 2)}
+        <polygon points="51,38 28,96 74,96" fill="color-mix(in srgb,var(--acc) 22%,transparent)" stroke="var(--ink)" stroke-width="2.2"/>
+        <polygon points="140,34 122,96 158,96" fill="color-mix(in srgb,var(--margin) 28%,transparent)" stroke="var(--ink)" stroke-width="2.2"/>
+        <polygon points="212,42 202,96 256,96" fill="color-mix(in srgb,var(--ok) 22%,transparent)" stroke="var(--ink)" stroke-width="2.2"/>
+      </svg>`;
+    }
+  },
+  'c6-rect': {
+    steps: [
+      {seg: 1, cap: ['Perimeter = outer boundary 2 × (l + b)', 'परिमाप = बाहरी घेरा 2 × (लं. + चौ.)']},
+      {seg: 2, cap: ['Area = inside surface l × b', 'क्षेत्रफल = अंदर की जगह लं. × चौ.']}
+    ],
+    svg(s) {
+      return `<svg class="vis-svg" viewBox="0 0 260 165" role="img" aria-label="Perimeter and area">
+        <rect x="45" y="34" width="170" height="86" rx="6" fill="${s >= 1 ? 'color-mix(in srgb,var(--margin) 35%,var(--card))' : 'var(--card)'}" stroke="${s === 0 ? 'var(--acc)' : 'var(--ink)'}" stroke-width="${s === 0 ? 4.5 : 2.5}"/>
+        <text x="130" y="25" text-anchor="middle" font-size="12" font-weight="700">l</text>
+        <text x="30" y="82" text-anchor="middle" font-size="12" font-weight="700">b</text>
+        <text x="130" y="82" text-anchor="middle" font-size="13" font-weight="800">${s === 0 ? (visHi ? 'परिमाप = घेरा' : 'Perimeter') : (visHi ? 'क्षेत्रफल = l × b' : 'Area = l × b')}</text>
+        <text x="130" y="146" text-anchor="middle" font-size="11.5" fill="var(--mute)">P = 2(l + b) · A = l × b</text>
+      </svg>`;
+    }
+  },
+  'c6-symmetry': {
+    steps: [
+      {seg: 1, cap: ['A line of symmetry splits a shape in half', 'सममिति की रेखा आकृति को दो बराबर भागों में बाँटती है']},
+      {seg: 2, cap: ['Both halves match like a mirror image', 'दोनों हिस्से दर्पण की तरह बिल्कुल एक जैसे होते हैं']}
+    ],
+    svg(s) {
+      return `<svg class="vis-svg" viewBox="0 0 260 165" role="img" aria-label="Line of symmetry">
+        <path d="M130 36 C90 22 52 52 72 86 C54 114 92 138 130 118" fill="color-mix(in srgb,var(--acc) 32%,var(--card))" stroke="var(--ink)" stroke-width="2.5"/>
+        <path d="M130 36 C170 22 208 52 188 86 C206 114 168 138 130 118" fill="${s >= 1 ? 'color-mix(in srgb,var(--margin) 35%,var(--card))' : 'var(--card)'}" stroke="var(--ink)" stroke-width="2.5"/>
+        <line x1="130" y1="18" x2="130" y2="146" stroke="var(--acc)" stroke-width="2.5" stroke-dasharray="6,4"/>
+        <text x="130" y="158" text-anchor="middle" font-size="11.5" font-weight="700">${visHi ? 'सममिति की रेखा' : 'Line of Symmetry'}</text>
+      </svg>`;
+    }
+  },
+  'c6-magnet': {
+    steps: [
+      {seg: 1, cap: ['Opposite poles (N and S) attract each other', 'विपरीत ध्रुव (N और S) एक-दूसरे को खींचते हैं']},
+      {seg: 2, cap: ['Same poles (N and N) push away (repel)', 'समान ध्रुव (N और N) एक-दूसरे को दूर धकेलते हैं']}
+    ],
+    svg(s) {
+      const mag = (x, y, a, b) => `<rect x="${x}" y="${y}" width="44" height="28" rx="4" fill="#d9534f"/><rect x="${x + 44}" y="${y}" width="44" height="28" rx="4" fill="#3a6ea5"/><text x="${x + 22}" y="${y + 19}" text-anchor="middle" font-size="13" font-weight="800" style="fill:#fff">${a}</text><text x="${x + 66}" y="${y + 19}" text-anchor="middle" font-size="13" font-weight="800" style="fill:#fff">${b}</text>`;
+      return `<svg class="vis-svg" viewBox="0 0 280 150" role="img" aria-label="Magnet poles">
+        ${mag(20, 32, 'N', 'S')}${mag(172, 32, 'N', 'S')}
+        <text x="140" y="51" text-anchor="middle" font-size="13" font-weight="800" fill="${s === 0 ? 'var(--ok)' : 'var(--mute)'}">→ ←</text>
+        <text x="140" y="75" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ok)">${visHi ? 'आकर्षण (Attract)' : 'Attract (S ↔ N)'}</text>
+        ${mag(20, 96, 'S', 'N')}${mag(172, 96, 'N', 'S')}
+        <text x="140" y="115" text-anchor="middle" font-size="13" font-weight="800" fill="${s === 1 ? 'var(--bad)' : 'var(--mute)'}">← →</text>
+        <text x="140" y="139" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bad)">${visHi ? 'प्रतिकर्षण (Repel)' : 'Repel (N ↔ N)'}</text>
+      </svg>`;
+    }
+  },
+  'c6-bar': {
+    steps: [
+      {seg: 1, cap: ['Compare quantities using bar heights', 'स्तंभों की ऊँचाई से मात्रा की तुलना करें']},
+      {seg: 2, cap: ['Taller bar means a larger value', 'ऊँचा स्तंभ बड़ी संख्या दिखाता है']}
+    ],
+    svg(s) {
+      const items = (visData && visData.visual && visData.visual.items) || [['A', 70], ['B', 45], ['C', 25]];
+      const cols = ['var(--acc)', 'var(--margin)', 'var(--ok)'];
+      return `<svg class="vis-svg" viewBox="0 0 280 150" role="img" aria-label="Bar chart">
+        <line x1="32" y1="118" x2="252" y2="118" stroke="var(--ink)" stroke-width="2"/>
+        ${items.slice(0, 3).map((it, i) => {
+          const h = Math.max(12, Math.min(86, it[1] * 0.9)), x = 52 + i * 70, y = 118 - h;
+          return `<rect x="${x}" y="${y}" width="40" height="${h}" rx="5" fill="${cols[i]}" opacity="${s === 0 || i === 0 ? 1 : 0.75}"/>` +
+            `<text x="${x + 20}" y="${y - 6}" text-anchor="middle" font-size="10.5" font-weight="700">${it[1]}</text>` +
+            `<text x="${x + 20}" y="134" text-anchor="middle" font-size="11" font-weight="700">${esc(it[0])}</text>`;
+        }).join('')}
+      </svg>`;
+    }
+  },
+  'c6-numline': {
+    steps: [
+      {seg: 1, cap: ['Read values left to right in order', 'मान को बाएँ से दाएँ क्रम में देखें']},
+      {seg: 2, cap: ['Moving right increases the value', 'दाईं ओर जाने पर मान बढ़ता है']}
+    ],
+    svg(s) {
+      const items = (visData && visData.visual && visData.visual.items) || ['0', '1', '2', '3', '4'];
+      const n = items.length, step = 210 / Math.max(1, n - 1);
+      return `<svg class="vis-svg" viewBox="0 0 280 120" role="img" aria-label="Number line">
+        <line x1="22" y1="58" x2="258" y2="58" stroke="var(--ink)" stroke-width="2.5"/>
+        <polygon points="262,58 252,52 252,64" fill="var(--ink)"/>
+        ${items.map((lbl, i) => {
+          const x = 35 + i * step, on = (s === 0 && i === 0) || (s >= 1 && i === Math.min(2, n - 1));
+          return `<circle cx="${x}" cy="58" r="${on ? 7 : 4.5}" fill="${on ? 'var(--acc)' : 'var(--margin)'}" stroke="var(--ink)" stroke-width="1.5"/>` +
+            `<text x="${x}" y="86" text-anchor="middle" font-size="11.5" font-weight="${on ? 800 : 600}">${esc(lbl)}</text>`;
+        }).join('')}
+      </svg>`;
+    }
+  },
+  'c6-compare': {
+    steps: [
+      {seg: 1, cap: ['First group or property', 'पहला समूह या गुण']},
+      {seg: 2, cap: ['Compare with the opposite property', 'दूसरे या विपरीत गुण से तुलना करें']}
+    ],
+    svg(s) {
+      const items = (visData && visData.visual && visData.visual.items) || ['A', 'vs', 'B'];
+      return `<svg class="vis-svg" viewBox="0 0 280 130" role="img" aria-label="Comparison">
+        <rect x="14" y="28" width="106" height="72" rx="12" fill="${s === 0 ? 'color-mix(in srgb,var(--acc) 28%,var(--card))' : 'var(--card)'}" stroke="${s === 0 ? 'var(--acc)' : 'var(--line)'}" stroke-width="${s === 0 ? 2.5 : 1.5}"/>
+        <text x="67" y="68" text-anchor="middle" font-size="10.5" font-weight="700">${esc(items[0])}</text>
+        <circle cx="140" cy="64" r="16" fill="var(--bg2)" stroke="var(--line)"/>
+        <text x="140" y="68" text-anchor="middle" font-size="10" font-weight="700">${esc(items[1])}</text>
+        <rect x="160" y="28" width="106" height="72" rx="12" fill="${s >= 1 ? 'color-mix(in srgb,var(--margin) 28%,var(--card))' : 'var(--card)'}" stroke="${s >= 1 ? 'var(--margin)' : 'var(--line)'}" stroke-width="${s >= 1 ? 2.5 : 1.5}"/>
+        <text x="213" y="68" text-anchor="middle" font-size="10.5" font-weight="700">${esc(items[2])}</text>
+      </svg>`;
+    }
+  },
+  'c6-flow': {
+    steps: [
+      {seg: 1, cap: ['Step 1 of the concept', 'अवधारणा का पहला चरण']},
+      {seg: 2, cap: ['Step 2: how it transforms', 'दूसरा चरण: परिवर्तन या प्रक्रिया']},
+      {seg: 3, cap: ['Step 3: final result', 'तीसरा चरण: अंतिम परिणाम']}
+    ],
+    svg(s) {
+      const items = (visData && visData.visual && visData.visual.items) || ['Start', 'Process', 'Result'];
+      return `<svg class="vis-svg" viewBox="0 0 280 120" role="img" aria-label="Concept flow">
+        ${items.slice(0, 3).map((lbl, i) => {
+          const x = 10 + i * 92, on = s === i;
+          return `<rect x="${x}" y="28" width="76" height="62" rx="12" fill="${on ? 'color-mix(in srgb,var(--acc) 30%,var(--card))' : 'var(--card)'}" stroke="${on ? 'var(--acc)' : 'var(--line)'}" stroke-width="${on ? 2.5 : 1.5}"/>` +
+            `<text x="${x + 38}" y="63" text-anchor="middle" font-size="10.5" font-weight="${on ? 800 : 600}">${esc(lbl)}</text>` +
+            (i < 2 ? `<text x="${x + 84}" y="63" text-anchor="middle" font-size="13" fill="var(--mute)">→</text>` : '');
+        }).join('')}
       </svg>`;
     }
   }
